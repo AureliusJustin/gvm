@@ -72,6 +72,10 @@ benchmark_args=(
 	--trust-remote-code
 	--result-dir "$result_dir"
 	--result-filename "$result_filename"
+	# Trace replay speed (benchmark default 200). A slower GPU can replay the
+	# same trace window more slowly: GVM_TIME_SCALE=120 with a duration
+	# scaled by 200/120.
+	--time-scale "${GVM_TIME_SCALE:-200}"
 )
 if [ "$mode" == "text" ]; then
 	python3 $project_dir/apps/benchmark/benchmark_serving.py \
