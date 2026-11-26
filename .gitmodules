@@ -1,6 +1,7 @@
 [submodule "gvm-gpu-kernel-modules"]
 	path = gvm-gpu-kernel-modules
-	url = https://github.com/easonycliu/gvm-nvidia-driver-modules.git
+	url = https://github.com/AureliusJustin/gvm-nvidia-driver-modules.git
+	branch = repro-fixes
 [submodule "gvm-cuda-driver"]
 	path = gvm-cuda-driver
 	url = https://github.com/easonycliu/gvm-cuda-driver.git

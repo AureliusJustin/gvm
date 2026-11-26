@@ -1,5 +1,20 @@
 # GVM
 
+> **Fork notes (reproduction fixes).** This fork points `gvm-gpu-kernel-modules`
+> at [AureliusJustin/gvm-nvidia-driver-modules@repro-fixes](https://github.com/AureliusJustin/gvm-nvidia-driver-modules/tree/repro-fixes),
+> which fixes two eviction bugs in `nvidia-uvm/uvm_pmm_gpu.c`:
+>
+> 1. Root chunks kept a stale entry on GVM's global used list
+>    (`va_block_used_global`) after being returned to PMA. Under real
+>    oversubscription without memory limits (the GPreempt, XSched and TGS
+>    baselines) eviction could pick that memory although RM had reused it.
+>    The symptom was Xid 13 "Out Of Range Address" / Xid 31 `FAULT_PDE` while
+>    the BE workload loaded its model, leaving the GPU faulty until a reboot.
+> 2. An ownerless allocated chunk was dereferenced during eviction (kernel NULL
+>    Oops, then a GPU hang), seen in GVMAC.
+>
+> It also documents a precompiled build of `VllmACVenv` (see "Setup GVMAC").
+
 GVM is a GPU sharing and scheduling research prototype for colocating a
 latency-critical (LC) vLLM service with a best-effort (BE) diffusion or
 LLaMA-Factory workload. This repository includes the modified NVIDIA kernel
@@ -193,6 +208,18 @@ deactivate
 `NVTOOLSEXT_PATH` lets the adapted CMake configuration find NVTX3 from the pip
 package; otherwise recent CUDA toolkits can fail with a missing
 `CUDA::nvToolsExt` target. Reduce `MAX_JOBS` if compilation exhausts host RAM.
+
+Faster alternative (this fork): the adapted tree changes only Python files
+(no `csrc/`), so the compiled kernels of its upstream base commit
+`396ee941803d0382603f567bba41116bb3d04dda` (built for PyTorch 2.7.1/cu128) can
+be reused instead of compiling for 1-2 hours. Replace the editable install
+above with:
+
+```bash
+export VLLM_USE_PRECOMPILED=1
+export VLLM_PRECOMPILED_WHEEL_LOCATION=https://wheels.vllm.ai/396ee941803d0382603f567bba41116bb3d04dda/vllm-1.0.0.dev-cp38-abi3-manylinux1_x86_64.whl
+python -m pip install --no-build-isolation --editable .
+```
 
 Verify the dependency versions in `VllmACVenv`:
 
