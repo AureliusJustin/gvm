@@ -1,0 +1,46 @@
+=== 15:08:00 VM2 (98 GB RAM). Trace replay GVM_TIME_SCALE=120 (artifact: 200), DURATION=1000 s (= 600 s x 200/120: same trace window). Order by importance; TGS dropped for budget.
+=== Fig 11a queue started Thu Nov 26 15:08:02 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+ok    exclusive-lc  (17 min)
+ok    exclusive-be  (17 min)
+FAIL  GPreempt  (rc=1, 0 min): see logs/GPreempt.log
+      CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+      For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+      Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+      
+      BE workload exited before becoming ready
+FAIL  GVMAC  (rc=0, 20 min): see logs/GVMAC.log
+      Transient error HTTPConnectionPool(host='localhost', port=4318): Max retries exceeded with url: /v1/metrics (Caused by NewConnectionError("HTTPConnection(host='localhost', port=4318): Failed to establish a new connection: [Errno 111] Connection refused")) encountered while exporting metrics batch, retrying in 3.97s.
+      Failed to export metrics batch due to timeout, max retries or shutdown.
+      vLLM server did not exit after 30s; killing it
+      /usr/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+        warnings.warn('resource_tracker: There appear to be %d '
+=== 16:15:51 VM hung in GVMAC (kernel NULL deref in nvidia_uvm find_and_retain_va_block_to_evict via GVM eviction); rebooted; applied 0002-evict-skip-ownerless-chunk.patch; resuming.
+=== Fig 11a queue started Thu Nov 26 16:15:52 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+skip  exclusive-lc (results exist)
+skip  exclusive-be (results exist)
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+ok    GVMAC  (18 min)
+FAIL  GPreempt  (rc=1, 0 min): see logs/GPreempt.log
+      CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+      For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+      Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+      
+      BE workload exited before becoming ready
+=== 16:39:01 GPreempt crashed again (GPU page fault, no memory limits) and left the GPU faulty: GVMFT broke (illegal instruction, Xid 43). Rebooting for a clean GPU; GPreempt dropped.
+=== Fig 11a queue started Thu Nov 26 16:40:18 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+skip  exclusive-lc (results exist)
+skip  exclusive-be (results exist)
+skip  GVMAC (results exist)
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+ok    GVMFT  (18 min)
+ok    GVM  (17 min)
+FAIL  xsched  (rc=1, 0 min): see logs/xsched.log
+      For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+      Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+      
+      [INFO @ T5745 @ 17:16:42.304003] client process (6294) closed
+      BE workload exited before becoming ready

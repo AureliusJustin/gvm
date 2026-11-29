@@ -1,0 +1,657 @@
+[INFO @ T5745 @ 17:16:06.824434] removing shared memory garbage (/dev/shm/__IPC_SHM*xsched*)
+[INFO @ T5745 @ 17:16:06.829031] scheduler created with policy HPF
+[INFO @ T5745 @ 17:16:06.830156] pidfd_open is supported, using pidfd_wait method
+[INFO @ T5745 @ 17:16:06.830425] events receiver started
+[INFO @ T5750 @ 17:16:06.830471] HTTP server listening on port 50000
+5785
+[INFO @ T5745 @ 17:16:09.868519] client process (5788) connected
+[INFO @ T5745 @ 17:16:09.884023] client process (5788) closed
+[INFO @ T5745 @ 17:16:09.980131] client process (5785) connected
+[INFO @ T5745 @ 17:16:10.893784] client process (5810) connected
+[INFO @ T5745 @ 17:16:10.907390] client process (5810) closed
+[INFO @ T5745 @ 17:16:11.919223] client process (5820) connected
+[INFO @ T5745 @ 17:16:11.940231] client process (5820) closed
+[INFO @ T5745 @ 17:16:12.953460] client process (5841) connected
+[INFO @ T5745 @ 17:16:12.974096] client process (5841) closed
+INFO 11-26 17:16:13 [__init__.py:235] Automatically detected platform cuda.
+[INFO @ T5745 @ 17:16:13.983638] client process (5849) connected
+[INFO @ T5745 @ 17:16:13.999343] client process (5849) closed
+[INFO @ T5745 @ 17:16:15.012596] client process (5858) connected
+[INFO @ T5745 @ 17:16:15.033718] client process (5858) closed
+INFO 11-26 17:16:15 [api_server.py:1775] vLLM API server version 0.1.dev7994+gf005d1b6b
+INFO 11-26 17:16:15 [cli_args.py:264] non-default args: {'model_tag': 'meta-llama/Llama-3.2-3B', 'model': 'meta-llama/Llama-3.2-3B', 'enforce_eager': True, 'gpu_memory_utilization': 0.6668, 'disable_log_requests': True}
+[INFO @ T5745 @ 17:16:16.046876] client process (5865) connected
+[INFO @ T5745 @ 17:16:16.067945] client process (5865) closed
+[INFO @ T5745 @ 17:16:16.455688] client process (5870) connected
+[INFO @ T5745 @ 17:16:17.077745] client process (5888) connected
+[INFO @ T5745 @ 17:16:17.091677] client process (5888) closed
+[INFO @ T5745 @ 17:16:18.103961] client process (5898) connected
+[INFO @ T5745 @ 17:16:18.125606] client process (5898) closed
+[INFO @ T5745 @ 17:16:19.135914] client process (5920) connected
+[INFO @ T5745 @ 17:16:19.149580] client process (5920) closed
+[INFO @ T5745 @ 17:16:20.161926] client process (5927) connected
+[INFO @ T5745 @ 17:16:20.182999] client process (5927) closed
+[INFO @ T5745 @ 17:16:21.002747] client process (5870) closed
+[INFO @ T5745 @ 17:16:21.197046] client process (5948) connected
+[INFO @ T5745 @ 17:16:21.218009] client process (5948) closed
+INFO 11-26 17:16:21 [config.py:1605] Using max model len 131072
+INFO 11-26 17:16:21 [config.py:2416] Chunked prefill is enabled with max_num_batched_tokens=2048.
+[INFO @ T5745 @ 17:16:22.228212] client process (5955) connected
+[INFO @ T5745 @ 17:16:22.242024] client process (5955) closed
+[INFO @ T5745 @ 17:16:22.428692] client process (5963) connected
+[INFO @ T5745 @ 17:16:23.250510] client process (5981) connected
+[INFO @ T5745 @ 17:16:23.264405] client process (5981) closed
+[INFO @ T5745 @ 17:16:24.276627] client process (5991) connected
+[INFO @ T5745 @ 17:16:24.298362] client process (5991) closed
+INFO 11-26 17:16:24 [__init__.py:235] Automatically detected platform cuda.
+[INFO @ T5745 @ 17:16:25.312886] client process (6013) connected
+[INFO @ T5745 @ 17:16:25.333764] client process (6013) closed
+[INFO @ T5745 @ 17:16:26.347766] client process (6022) connected
+[INFO @ T5745 @ 17:16:26.368850] client process (6022) closed
+INFO 11-26 17:16:26 [core.py:732] Waiting for init message from front-end.
+INFO 11-26 17:16:26 [core.py:73] Initializing a V1 LLM engine (v0.1.dev7994+gf005d1b6b) with config: model='meta-llama/Llama-3.2-3B', speculative_config=None, tokenizer='meta-llama/Llama-3.2-3B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=131072, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=meta-llama/Llama-3.2-3B, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":0,"local_cache_dir":null}
+[INFO @ T5748 @ 17:16:27.089027] XQueue (0x174b00004af824a0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.089123] set priority 1 for XQueue 0x174b00004af824a0
+[INFO @ T5748 @ 17:16:27.089201] XQueue (0x174b00004af7e3e0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.089212] set priority 1 for XQueue 0x174b00004af7e3e0
+[INFO @ T5748 @ 17:16:27.089542] XQueue (0x174b00004b6a9850) from process (5963) created
+[INFO @ T5748 @ 17:16:27.089556] set priority 1 for XQueue 0x174b00004b6a9850
+[INFO @ T5748 @ 17:16:27.089760] XQueue (0x174b00004b6a9fc0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.089771] set priority 1 for XQueue 0x174b00004b6a9fc0
+[INFO @ T5748 @ 17:16:27.090096] XQueue (0x174b00004b6aa840) from process (5963) created
+[INFO @ T5748 @ 17:16:27.090107] set priority 1 for XQueue 0x174b00004b6aa840
+[INFO @ T5748 @ 17:16:27.090351] XQueue (0x174b00004b6ab170) from process (5963) created
+[INFO @ T5748 @ 17:16:27.090381] set priority 1 for XQueue 0x174b00004b6ab170
+[INFO @ T5748 @ 17:16:27.090722] XQueue (0x174b00004b6abaa0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.090732] set priority 1 for XQueue 0x174b00004b6abaa0
+[INFO @ T5748 @ 17:16:27.091047] XQueue (0x174b00004b6ac3d0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.091057] set priority 1 for XQueue 0x174b00004b6ac3d0
+[INFO @ T5748 @ 17:16:27.091226] XQueue (0x174b00004b6acdf0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.091236] set priority 1 for XQueue 0x174b00004b6acdf0
+[INFO @ T5748 @ 17:16:27.091795] XQueue (0x174b00004b6b9670) from process (5963) created
+[INFO @ T5748 @ 17:16:27.091809] set priority 1 for XQueue 0x174b00004b6b9670
+[INFO @ T5748 @ 17:16:27.092075] XQueue (0x174b00004b6ba120) from process (5963) created
+[INFO @ T5748 @ 17:16:27.092089] set priority 1 for XQueue 0x174b00004b6ba120
+[INFO @ T5748 @ 17:16:27.092375] XQueue (0x174b00004b6bab40) from process (5963) created
+[INFO @ T5748 @ 17:16:27.092390] set priority 1 for XQueue 0x174b00004b6bab40
+[INFO @ T5748 @ 17:16:27.092602] XQueue (0x174b00004b6bb560) from process (5963) created
+[INFO @ T5748 @ 17:16:27.092612] set priority 1 for XQueue 0x174b00004b6bb560
+[INFO @ T5748 @ 17:16:27.092867] XQueue (0x174b00004b6bc070) from process (5963) created
+[INFO @ T5748 @ 17:16:27.092880] set priority 1 for XQueue 0x174b00004b6bc070
+[INFO @ T5748 @ 17:16:27.093111] XQueue (0x174b00004b6bcb80) from process (5963) created
+[INFO @ T5748 @ 17:16:27.093121] set priority 1 for XQueue 0x174b00004b6bcb80
+[INFO @ T5748 @ 17:16:27.093249] XQueue (0x174b00004b6bd5a0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.093267] set priority 1 for XQueue 0x174b00004b6bd5a0
+[INFO @ T5748 @ 17:16:27.093455] XQueue (0x174b00004b6bdfc0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.093468] set priority 1 for XQueue 0x174b00004b6bdfc0
+[INFO @ T5748 @ 17:16:27.093647] XQueue (0x174b00004b6c7960) from process (5963) created
+[INFO @ T5748 @ 17:16:27.093656] set priority 1 for XQueue 0x174b00004b6c7960
+[INFO @ T5748 @ 17:16:27.093811] XQueue (0x174b00004b6c8380) from process (5963) created
+[INFO @ T5748 @ 17:16:27.093821] set priority 1 for XQueue 0x174b00004b6c8380
+[INFO @ T5748 @ 17:16:27.094014] XQueue (0x174b00004b6c8da0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.094038] set priority 1 for XQueue 0x174b00004b6c8da0
+[INFO @ T5748 @ 17:16:27.094202] XQueue (0x174b00004b6c97c0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.094212] set priority 1 for XQueue 0x174b00004b6c97c0
+[INFO @ T5748 @ 17:16:27.094395] XQueue (0x174b00004b6ca1e0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.094409] set priority 1 for XQueue 0x174b00004b6ca1e0
+[INFO @ T5748 @ 17:16:27.094627] XQueue (0x174b00004b6cac00) from process (5963) created
+[INFO @ T5748 @ 17:16:27.094637] set priority 1 for XQueue 0x174b00004b6cac00
+[INFO @ T5748 @ 17:16:27.094778] XQueue (0x174b00004b6cb620) from process (5963) created
+[INFO @ T5748 @ 17:16:27.094787] set priority 1 for XQueue 0x174b00004b6cb620
+[INFO @ T5748 @ 17:16:27.094946] XQueue (0x174b00004b6cc040) from process (5963) created
+[INFO @ T5748 @ 17:16:27.094956] set priority 1 for XQueue 0x174b00004b6cc040
+[INFO @ T5748 @ 17:16:27.095402] XQueue (0x174b00004996e850) from process (5963) created
+[INFO @ T5748 @ 17:16:27.095416] set priority 1 for XQueue 0x174b00004996e850
+[INFO @ T5748 @ 17:16:27.095597] XQueue (0x174b00004b6d9730) from process (5963) created
+[INFO @ T5748 @ 17:16:27.095607] set priority 1 for XQueue 0x174b00004b6d9730
+[INFO @ T5748 @ 17:16:27.095796] XQueue (0x174b00004b6da150) from process (5963) created
+[INFO @ T5748 @ 17:16:27.095806] set priority 1 for XQueue 0x174b00004b6da150
+[INFO @ T5748 @ 17:16:27.095971] XQueue (0x174b00004b6dab70) from process (5963) created
+[INFO @ T5748 @ 17:16:27.095994] set priority 1 for XQueue 0x174b00004b6dab70
+[INFO @ T5748 @ 17:16:27.096157] XQueue (0x174b00004b6db590) from process (5963) created
+[INFO @ T5748 @ 17:16:27.096176] set priority 1 for XQueue 0x174b00004b6db590
+[INFO @ T5748 @ 17:16:27.096354] XQueue (0x174b00004b6dbec0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.096367] set priority 1 for XQueue 0x174b00004b6dbec0
+[INFO @ T5748 @ 17:16:27.096496] XQueue (0x174b00004b6dc7f0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.096506] set priority 1 for XQueue 0x174b00004b6dc7f0
+[INFO @ T5748 @ 17:16:27.096645] XQueue (0x174b00004b6dd210) from process (5963) created
+[INFO @ T5748 @ 17:16:27.096655] set priority 1 for XQueue 0x174b00004b6dd210
+[INFO @ T5748 @ 17:16:27.096888] XQueue (0x174b00004b6e6bb0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.096898] set priority 1 for XQueue 0x174b00004b6e6bb0
+[INFO @ T5748 @ 17:16:27.097068] XQueue (0x174b00004b6e75d0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.097078] set priority 1 for XQueue 0x174b00004b6e75d0
+[INFO @ T5748 @ 17:16:27.097198] XQueue (0x174b00004b6e7ff0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.097208] set priority 1 for XQueue 0x174b00004b6e7ff0
+[INFO @ T5748 @ 17:16:27.097412] XQueue (0x174b00004b6e8a10) from process (5963) created
+[INFO @ T5748 @ 17:16:27.097425] set priority 1 for XQueue 0x174b00004b6e8a10
+[INFO @ T5748 @ 17:16:27.097573] XQueue (0x174b00004b6e9430) from process (5963) created
+[INFO @ T5748 @ 17:16:27.097583] set priority 1 for XQueue 0x174b00004b6e9430
+[INFO @ T5748 @ 17:16:27.097730] XQueue (0x174b00004b6e9e50) from process (5963) created
+[INFO @ T5748 @ 17:16:27.097740] set priority 1 for XQueue 0x174b00004b6e9e50
+[INFO @ T5748 @ 17:16:27.097891] XQueue (0x174b00004b6ea870) from process (5963) created
+[INFO @ T5748 @ 17:16:27.097905] set priority 1 for XQueue 0x174b00004b6ea870
+[INFO @ T5748 @ 17:16:27.098080] XQueue (0x174b00004b6eb290) from process (5963) created
+[INFO @ T5748 @ 17:16:27.098090] set priority 1 for XQueue 0x174b00004b6eb290
+[INFO @ T5748 @ 17:16:27.098518] XQueue (0x174b00004b6f79d0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.098531] set priority 1 for XQueue 0x174b00004b6f79d0
+[INFO @ T5748 @ 17:16:27.098681] XQueue (0x174b00004b6f8480) from process (5963) created
+[INFO @ T5748 @ 17:16:27.098691] set priority 1 for XQueue 0x174b00004b6f8480
+[INFO @ T5748 @ 17:16:27.098871] XQueue (0x174b00004b6f8ea0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.098894] set priority 1 for XQueue 0x174b00004b6f8ea0
+[INFO @ T5748 @ 17:16:27.099085] XQueue (0x174b00004b6f98c0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.099094] set priority 1 for XQueue 0x174b00004b6f98c0
+[INFO @ T5748 @ 17:16:27.099251] XQueue (0x174b00004b6fa2e0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.099260] set priority 1 for XQueue 0x174b00004b6fa2e0
+[INFO @ T5748 @ 17:16:27.099429] XQueue (0x174b00004b6fad00) from process (5963) created
+[INFO @ T5748 @ 17:16:27.099441] set priority 1 for XQueue 0x174b00004b6fad00
+[INFO @ T5748 @ 17:16:27.099565] XQueue (0x174b00004b6fb720) from process (5963) created
+[INFO @ T5748 @ 17:16:27.099574] set priority 1 for XQueue 0x174b00004b6fb720
+[INFO @ T5748 @ 17:16:27.099726] XQueue (0x174b00004b6fc140) from process (5963) created
+[INFO @ T5748 @ 17:16:27.099736] set priority 1 for XQueue 0x174b00004b6fc140
+[INFO @ T5748 @ 17:16:27.099939] XQueue (0x174b00004b705ae0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.099948] set priority 1 for XQueue 0x174b00004b705ae0
+[INFO @ T5748 @ 17:16:27.100125] XQueue (0x174b00004b706500) from process (5963) created
+[INFO @ T5748 @ 17:16:27.100135] set priority 1 for XQueue 0x174b00004b706500
+[INFO @ T5748 @ 17:16:27.100244] XQueue (0x174b00004b706f20) from process (5963) created
+[INFO @ T5748 @ 17:16:27.100253] set priority 1 for XQueue 0x174b00004b706f20
+[INFO @ T5748 @ 17:16:27.100421] XQueue (0x174b00004b707940) from process (5963) created
+[INFO @ T5748 @ 17:16:27.100433] set priority 1 for XQueue 0x174b00004b707940
+[INFO @ T5748 @ 17:16:27.100569] XQueue (0x174b00004b708360) from process (5963) created
+[INFO @ T5748 @ 17:16:27.100578] set priority 1 for XQueue 0x174b00004b708360
+[INFO @ T5748 @ 17:16:27.100753] XQueue (0x174b00004b708d80) from process (5963) created
+[INFO @ T5748 @ 17:16:27.100763] set priority 1 for XQueue 0x174b00004b708d80
+[INFO @ T5748 @ 17:16:27.100919] XQueue (0x174b00004b7097a0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.100930] set priority 1 for XQueue 0x174b00004b7097a0
+[INFO @ T5748 @ 17:16:27.101077] XQueue (0x174b00004b70a1c0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.101087] set priority 1 for XQueue 0x174b00004b70a1c0
+[INFO @ T5748 @ 17:16:27.102169] XQueue (0x174b00004b6d8780) from process (5963) created
+[INFO @ T5748 @ 17:16:27.102184] set priority 1 for XQueue 0x174b00004b6d8780
+[INFO @ T5748 @ 17:16:27.102413] XQueue (0x174b00004b76d060) from process (5963) created
+[INFO @ T5748 @ 17:16:27.102426] set priority 1 for XQueue 0x174b00004b76d060
+[INFO @ T5748 @ 17:16:27.102599] XQueue (0x174b00004b76de60) from process (5963) created
+[INFO @ T5748 @ 17:16:27.102618] set priority 1 for XQueue 0x174b00004b76de60
+[INFO @ T5748 @ 17:16:27.102772] XQueue (0x174b00004b76ec80) from process (5963) created
+[INFO @ T5748 @ 17:16:27.102782] set priority 1 for XQueue 0x174b00004b76ec80
+[INFO @ T5748 @ 17:16:27.102890] XQueue (0x174b00004b76f6a0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.102900] set priority 1 for XQueue 0x174b00004b76f6a0
+[INFO @ T5748 @ 17:16:27.103041] XQueue (0x174b00004b7700c0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.103052] set priority 1 for XQueue 0x174b00004b7700c0
+[INFO @ T5748 @ 17:16:27.103183] XQueue (0x174b00004b770ae0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.103198] set priority 1 for XQueue 0x174b00004b770ae0
+[INFO @ T5748 @ 17:16:27.103407] XQueue (0x174b00004b771500) from process (5963) created
+[INFO @ T5748 @ 17:16:27.103424] set priority 1 for XQueue 0x174b00004b771500
+[INFO @ T5748 @ 17:16:27.103645] XQueue (0x174b00004b77aea0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.103655] set priority 1 for XQueue 0x174b00004b77aea0
+[INFO @ T5748 @ 17:16:27.103816] XQueue (0x174b00004b77b8c0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.103826] set priority 1 for XQueue 0x174b00004b77b8c0
+[INFO @ T5748 @ 17:16:27.103932] XQueue (0x174b00004b77c2e0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.103942] set priority 1 for XQueue 0x174b00004b77c2e0
+[INFO @ T5748 @ 17:16:27.104132] XQueue (0x174b00004b77cd00) from process (5963) created
+[INFO @ T5748 @ 17:16:27.104149] set priority 1 for XQueue 0x174b00004b77cd00
+[INFO @ T5748 @ 17:16:27.104301] XQueue (0x174b00004b77d720) from process (5963) created
+[INFO @ T5748 @ 17:16:27.104310] set priority 1 for XQueue 0x174b00004b77d720
+[INFO @ T5748 @ 17:16:27.104490] XQueue (0x174b00004b77e140) from process (5963) created
+[INFO @ T5748 @ 17:16:27.104500] set priority 1 for XQueue 0x174b00004b77e140
+[INFO @ T5748 @ 17:16:27.104661] XQueue (0x174b00004b77eb60) from process (5963) created
+[INFO @ T5748 @ 17:16:27.104671] set priority 1 for XQueue 0x174b00004b77eb60
+[INFO @ T5748 @ 17:16:27.104797] XQueue (0x174b00004b77f580) from process (5963) created
+[INFO @ T5748 @ 17:16:27.104806] set priority 1 for XQueue 0x174b00004b77f580
+[INFO @ T5748 @ 17:16:27.105266] XQueue (0x174b00004b78bcc0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.105276] set priority 1 for XQueue 0x174b00004b78bcc0
+[INFO @ T5748 @ 17:16:27.105457] XQueue (0x174b00004b78c770) from process (5963) created
+[INFO @ T5748 @ 17:16:27.105471] set priority 1 for XQueue 0x174b00004b78c770
+[INFO @ T5748 @ 17:16:27.105674] XQueue (0x174b00004b78d190) from process (5963) created
+[INFO @ T5748 @ 17:16:27.105684] set priority 1 for XQueue 0x174b00004b78d190
+[INFO @ T5748 @ 17:16:27.105863] XQueue (0x174b00004b78dbb0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.105873] set priority 1 for XQueue 0x174b00004b78dbb0
+[INFO @ T5748 @ 17:16:27.106025] XQueue (0x174b00004b78e5d0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.106035] set priority 1 for XQueue 0x174b00004b78e5d0
+[INFO @ T5748 @ 17:16:27.106200] XQueue (0x174b00004b78eff0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.106210] set priority 1 for XQueue 0x174b00004b78eff0
+[INFO @ T5748 @ 17:16:27.106343] XQueue (0x174b00004b78fa10) from process (5963) created
+[INFO @ T5748 @ 17:16:27.106356] set priority 1 for XQueue 0x174b00004b78fa10
+[INFO @ T5748 @ 17:16:27.106516] XQueue (0x174b00004b790430) from process (5963) created
+[INFO @ T5748 @ 17:16:27.106527] set priority 1 for XQueue 0x174b00004b790430
+[INFO @ T5748 @ 17:16:27.106712] XQueue (0x174b00004b799dd0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.106721] set priority 1 for XQueue 0x174b00004b799dd0
+[INFO @ T5748 @ 17:16:27.106877] XQueue (0x174b00004b79a7f0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.106887] set priority 1 for XQueue 0x174b00004b79a7f0
+[INFO @ T5748 @ 17:16:27.107061] XQueue (0x174b00004b79b210) from process (5963) created
+[INFO @ T5748 @ 17:16:27.107070] set priority 1 for XQueue 0x174b00004b79b210
+[INFO @ T5748 @ 17:16:27.107228] XQueue (0x174b00004b79bc30) from process (5963) created
+[INFO @ T5748 @ 17:16:27.107238] set priority 1 for XQueue 0x174b00004b79bc30
+[INFO @ T5748 @ 17:16:27.107407] XQueue (0x174b00004b79c650) from process (5963) created
+[INFO @ T5748 @ 17:16:27.107420] set priority 1 for XQueue 0x174b00004b79c650
+[INFO @ T5748 @ 17:16:27.107558] XQueue (0x174b00004b79d070) from process (5963) created
+[INFO @ T5748 @ 17:16:27.107567] set priority 1 for XQueue 0x174b00004b79d070
+[INFO @ T5748 @ 17:16:27.107677] XQueue (0x174b00004b79da90) from process (5963) created
+[INFO @ T5748 @ 17:16:27.107686] set priority 1 for XQueue 0x174b00004b79da90
+[INFO @ T5748 @ 17:16:27.107788] XQueue (0x174b00004b79e4b0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.107797] set priority 1 for XQueue 0x174b00004b79e4b0
+[INFO @ T5748 @ 17:16:27.108228] XQueue (0x174b00004b7aabf0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.108238] set priority 1 for XQueue 0x174b00004b7aabf0
+[INFO @ T5748 @ 17:16:27.108473] XQueue (0x174b00004b7ab6a0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.108487] set priority 1 for XQueue 0x174b00004b7ab6a0
+[INFO @ T5748 @ 17:16:27.108661] XQueue (0x174b00004b7ac0c0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.108671] set priority 1 for XQueue 0x174b00004b7ac0c0
+[INFO @ T5748 @ 17:16:27.108812] XQueue (0x174b00004b7acae0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.108822] set priority 1 for XQueue 0x174b00004b7acae0
+[INFO @ T5748 @ 17:16:27.108966] XQueue (0x174b00004b7ad500) from process (5963) created
+[INFO @ T5748 @ 17:16:27.108976] set priority 1 for XQueue 0x174b00004b7ad500
+[INFO @ T5748 @ 17:16:27.109146] XQueue (0x174b00004b7adf20) from process (5963) created
+[INFO @ T5748 @ 17:16:27.109155] set priority 1 for XQueue 0x174b00004b7adf20
+[INFO @ T5748 @ 17:16:27.109300] XQueue (0x174b00004b7ae940) from process (5963) created
+[INFO @ T5748 @ 17:16:27.109310] set priority 1 for XQueue 0x174b00004b7ae940
+[INFO @ T5748 @ 17:16:27.109495] XQueue (0x174b00004b7af360) from process (5963) created
+[INFO @ T5748 @ 17:16:27.109504] set priority 1 for XQueue 0x174b00004b7af360
+[INFO @ T5748 @ 17:16:27.109728] XQueue (0x174b00004b7b8d00) from process (5963) created
+[INFO @ T5748 @ 17:16:27.109738] set priority 1 for XQueue 0x174b00004b7b8d00
+[INFO @ T5748 @ 17:16:27.109882] XQueue (0x174b00004b7b9720) from process (5963) created
+[INFO @ T5748 @ 17:16:27.109891] set priority 1 for XQueue 0x174b00004b7b9720
+[INFO @ T5748 @ 17:16:27.110079] XQueue (0x174b00004b7ba140) from process (5963) created
+[INFO @ T5748 @ 17:16:27.110089] set priority 1 for XQueue 0x174b00004b7ba140
+[INFO @ T5748 @ 17:16:27.110240] XQueue (0x174b00004b7bab60) from process (5963) created
+[INFO @ T5748 @ 17:16:27.110249] set priority 1 for XQueue 0x174b00004b7bab60
+[INFO @ T5748 @ 17:16:27.110410] XQueue (0x174b00004b7bb580) from process (5963) created
+[INFO @ T5748 @ 17:16:27.110423] set priority 1 for XQueue 0x174b00004b7bb580
+[INFO @ T5748 @ 17:16:27.110573] XQueue (0x174b00004b7bbfa0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.110590] set priority 1 for XQueue 0x174b00004b7bbfa0
+[INFO @ T5748 @ 17:16:27.110704] XQueue (0x174b00004b7bc9c0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.110714] set priority 1 for XQueue 0x174b00004b7bc9c0
+[INFO @ T5748 @ 17:16:27.110855] XQueue (0x174b00004b7bd3e0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.110864] set priority 1 for XQueue 0x174b00004b7bd3e0
+[INFO @ T5748 @ 17:16:27.111288] XQueue (0x174b00004b7c9b20) from process (5963) created
+[INFO @ T5748 @ 17:16:27.111298] set priority 1 for XQueue 0x174b00004b7c9b20
+[INFO @ T5748 @ 17:16:27.111523] XQueue (0x174b00004b7ca5d0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.111536] set priority 1 for XQueue 0x174b00004b7ca5d0
+[INFO @ T5748 @ 17:16:27.111703] XQueue (0x174b00004b7caff0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.111713] set priority 1 for XQueue 0x174b00004b7caff0
+[INFO @ T5748 @ 17:16:27.111889] XQueue (0x174b00004b7cba10) from process (5963) created
+[INFO @ T5748 @ 17:16:27.111901] set priority 1 for XQueue 0x174b00004b7cba10
+[INFO @ T5748 @ 17:16:27.112058] XQueue (0x174b00004b7cc430) from process (5963) created
+[INFO @ T5748 @ 17:16:27.112068] set priority 1 for XQueue 0x174b00004b7cc430
+[INFO @ T5748 @ 17:16:27.112247] XQueue (0x174b00004b7cce50) from process (5963) created
+[INFO @ T5748 @ 17:16:27.112257] set priority 1 for XQueue 0x174b00004b7cce50
+[INFO @ T5748 @ 17:16:27.112455] XQueue (0x174b00004b7cd870) from process (5963) created
+[INFO @ T5748 @ 17:16:27.112469] set priority 1 for XQueue 0x174b00004b7cd870
+[INFO @ T5748 @ 17:16:27.112587] XQueue (0x174b00004b7ce290) from process (5963) created
+[INFO @ T5748 @ 17:16:27.112597] set priority 1 for XQueue 0x174b00004b7ce290
+[INFO @ T5748 @ 17:16:27.112750] XQueue (0x174b00004b7d7c30) from process (5963) created
+[INFO @ T5748 @ 17:16:27.112760] set priority 1 for XQueue 0x174b00004b7d7c30
+[INFO @ T5748 @ 17:16:27.112899] XQueue (0x174b00004b7d9150) from process (5963) created
+[INFO @ T5748 @ 17:16:27.112909] set priority 1 for XQueue 0x174b00004b7d9150
+[INFO @ T5748 @ 17:16:27.113034] XQueue (0x174b00004b7d9b70) from process (5963) created
+[INFO @ T5748 @ 17:16:27.113043] set priority 1 for XQueue 0x174b00004b7d9b70
+[INFO @ T5748 @ 17:16:27.113162] XQueue (0x174b00004b7da590) from process (5963) created
+[INFO @ T5748 @ 17:16:27.113172] set priority 1 for XQueue 0x174b00004b7da590
+[INFO @ T5748 @ 17:16:27.113290] XQueue (0x174b00004b7dafb0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.113307] set priority 1 for XQueue 0x174b00004b7dafb0
+[INFO @ T5748 @ 17:16:27.113467] XQueue (0x174b00004b7db9d0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.113480] set priority 1 for XQueue 0x174b00004b7db9d0
+[INFO @ T5748 @ 17:16:27.113600] XQueue (0x174b00004b7dc3f0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.113610] set priority 1 for XQueue 0x174b00004b7dc3f0
+[INFO @ T5748 @ 17:16:27.113733] XQueue (0x174b00004b7dce10) from process (5963) created
+[INFO @ T5748 @ 17:16:27.113743] set priority 1 for XQueue 0x174b00004b7dce10
+[INFO @ T5748 @ 17:16:27.114751] XQueue (0x174b00004b76bbb0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.114764] set priority 1 for XQueue 0x174b00004b76bbb0
+[INFO @ T5748 @ 17:16:27.114914] XQueue (0x174b00004b76c640) from process (5963) created
+[INFO @ T5748 @ 17:16:27.114924] set priority 1 for XQueue 0x174b00004b76c640
+[INFO @ T5748 @ 17:16:27.115051] XQueue (0x174b00004b840f70) from process (5963) created
+[INFO @ T5748 @ 17:16:27.115063] set priority 1 for XQueue 0x174b00004b840f70
+[INFO @ T5748 @ 17:16:27.115204] XQueue (0x174b00004b841990) from process (5963) created
+[INFO @ T5748 @ 17:16:27.115214] set priority 1 for XQueue 0x174b00004b841990
+[INFO @ T5748 @ 17:16:27.115351] XQueue (0x174b00004b8423b0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.115367] set priority 1 for XQueue 0x174b00004b8423b0
+[INFO @ T5748 @ 17:16:27.115503] XQueue (0x174b00004b842dd0) from process (5963) created
+[INFO @ T5748 @ 17:16:27.115514] set priority 1 for XQueue 0x174b00004b842dd0
+[INFO @ T5748 @ 17:16:27.115625] XQueue (0x174b00004b844000) from process (5963) created
+[INFO @ T5748 @ 17:16:27.115647] set priority 1 for XQueue 0x174b00004b844000
+INFO 11-26 17:16:27 [parallel_state.py:1102] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+WARNING 11-26 17:16:27 [topk_topp_sampler.py:59] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[INFO @ T5745 @ 17:16:27.384623] client process (6204) connected
+[INFO @ T5745 @ 17:16:27.407097] client process (6204) closed
+5963, VLLM::EngineCoreProc_0, 512 MiB
+INFO 11-26 17:16:27 [gpu_model_runner.py:1857] Starting to load model meta-llama/Llama-3.2-3B...
+[INFO @ T5745 @ 17:16:27.417376] client process (6225) connected
+[INFO @ T5745 @ 17:16:27.432746] client process (6225) closed
+VLLM process detected at 5963!
+5963
+INFO 11-26 17:16:27 [gpu_model_runner.py:1889] Loading model from scratch...
+INFO 11-26 17:16:27 [cuda.py:290] Using Flash Attention backend on V1 engine.
+INFO 11-26 17:16:28 [weight_utils.py:296] Using model weights format ['*.safetensors']
+Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  3.93it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  1.85it/s]
+Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:00<00:00,  2.01it/s]
+
+INFO 11-26 17:16:29 [default_loader.py:262] Loading weights took 1.12 seconds
+INFO 11-26 17:16:29 [gpu_model_runner.py:1906] Model loading took 6.0160 GiB and 1.907477 seconds
+INFO 11-26 17:16:30 [gpu_worker.py:270] Available KV cache memory: 24.33 GiB
+INFO 11-26 17:16:31 [kv_cache_utils.py:833] GPU KV cache size: 227,808 tokens
+INFO 11-26 17:16:31 [kv_cache_utils.py:837] Maximum concurrency for 131,072 tokens per request: 1.74x
+INFO 11-26 17:16:33 [core.py:346] init engine (profile, create kv cache, warmup model) took 3.88 seconds
+INFO 11-26 17:16:34 [core.py:157] [gvm] KV cache geometry: bpb=1835008, max_layer_bpb=65536, initial_blocks=14238
+INFO 11-26 17:16:34 [core.py:184] gvm_notify listener started
+INFO 11-26 17:16:34 [loggers.py:141] Engine 000: vllm cache_config_info with initialization after num_gpu_blocks is: 14238
+INFO 11-26 17:16:34 [api_server.py:1595] Supported_tasks: ['generate']
+WARNING 11-26 17:16:34 [config.py:1529] Default sampling parameters have been overridden by the model's Hugging Face generation config recommended from the model creator. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+INFO 11-26 17:16:34 [serving_responses.py:89] Using default chat sampling params from model: {'temperature': 0.6, 'top_p': 0.9}
+INFO 11-26 17:16:34 [serving_chat.py:125] Using default chat sampling params from model: {'temperature': 0.6, 'top_p': 0.9}
+INFO 11-26 17:16:34 [serving_completion.py:77] Using default completion sampling params from model: {'temperature': 0.6, 'top_p': 0.9}
+INFO 11-26 17:16:34 [api_server.py:1841] Starting vLLM API server 0 on http://0.0.0.0:8000
+INFO 11-26 17:16:34 [launcher.py:29] Available routes are:
+INFO 11-26 17:16:34 [launcher.py:37] Route: /openapi.json, Methods: GET, HEAD
+INFO 11-26 17:16:34 [launcher.py:37] Route: /docs, Methods: GET, HEAD
+INFO 11-26 17:16:34 [launcher.py:37] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+INFO 11-26 17:16:34 [launcher.py:37] Route: /redoc, Methods: GET, HEAD
+INFO 11-26 17:16:34 [launcher.py:37] Route: /metrics, Methods: GET
+INFO:     Started server process [5785]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+vLLM is ready
+Waiting for workload readiness
+vLLM is ready
+6294
+[INFO @ T5745 @ 17:16:35.652721] client process (6294) connected
+[INFO @ T5748 @ 17:16:38.058926] XQueue (0x189600001e391ac0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.058977] set priority 0 for XQueue 0x189600001e391ac0
+[INFO @ T5748 @ 17:16:38.059043] XQueue (0x189600001e3827d0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.059054] set priority 0 for XQueue 0x189600001e3827d0
+[INFO @ T5748 @ 17:16:38.059357] XQueue (0x189600001e8bd9a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.059374] set priority 0 for XQueue 0x189600001e8bd9a0
+[INFO @ T5748 @ 17:16:38.059598] XQueue (0x189600001e8bdf40) from process (6294) created
+[INFO @ T5748 @ 17:16:38.059608] set priority 0 for XQueue 0x189600001e8bdf40
+[INFO @ T5748 @ 17:16:38.059880] XQueue (0x189600001e8be5f0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.059890] set priority 0 for XQueue 0x189600001e8be5f0
+[INFO @ T5748 @ 17:16:38.060145] XQueue (0x189600001e8bed50) from process (6294) created
+[INFO @ T5748 @ 17:16:38.060155] set priority 0 for XQueue 0x189600001e8bed50
+[INFO @ T5748 @ 17:16:38.060381] XQueue (0x189600001e8bf4b0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.060394] set priority 0 for XQueue 0x189600001e8bf4b0
+[INFO @ T5748 @ 17:16:38.060621] XQueue (0x189600001e8bfd00) from process (6294) created
+[INFO @ T5748 @ 17:16:38.060631] set priority 0 for XQueue 0x189600001e8bfd00
+[INFO @ T5748 @ 17:16:38.060742] XQueue (0x189600001e8c0550) from process (6294) created
+[INFO @ T5748 @ 17:16:38.060752] set priority 0 for XQueue 0x189600001e8c0550
+[INFO @ T5748 @ 17:16:38.061089] XQueue (0x189600001e8ccc00) from process (6294) created
+[INFO @ T5748 @ 17:16:38.061099] set priority 0 for XQueue 0x189600001e8ccc00
+[INFO @ T5748 @ 17:16:38.061279] XQueue (0x189600001e8cd4e0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.061358] set priority 0 for XQueue 0x189600001e8cd4e0
+[INFO @ T5748 @ 17:16:38.061513] XQueue (0x189600001e8cdd30) from process (6294) created
+[INFO @ T5748 @ 17:16:38.061525] set priority 0 for XQueue 0x189600001e8cdd30
+[INFO @ T5748 @ 17:16:38.061733] XQueue (0x189600001e8ce580) from process (6294) created
+[INFO @ T5748 @ 17:16:38.061749] set priority 0 for XQueue 0x189600001e8ce580
+[INFO @ T5748 @ 17:16:38.061837] XQueue (0x189600001e8ceec0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.061848] set priority 0 for XQueue 0x189600001e8ceec0
+[INFO @ T5748 @ 17:16:38.061967] XQueue (0x189600001e8cf800) from process (6294) created
+[INFO @ T5748 @ 17:16:38.061977] set priority 0 for XQueue 0x189600001e8cf800
+[INFO @ T5748 @ 17:16:38.062116] XQueue (0x189600001e8d0050) from process (6294) created
+[INFO @ T5748 @ 17:16:38.062126] set priority 0 for XQueue 0x189600001e8d0050
+[INFO @ T5748 @ 17:16:38.062243] XQueue (0x189600001e8d08a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.062264] set priority 0 for XQueue 0x189600001e8d08a0
+[INFO @ T5748 @ 17:16:38.062433] XQueue (0x189600001e8da070) from process (6294) created
+[INFO @ T5748 @ 17:16:38.062449] set priority 0 for XQueue 0x189600001e8da070
+[INFO @ T5748 @ 17:16:38.062563] XQueue (0x189600001e8da8c0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.062572] set priority 0 for XQueue 0x189600001e8da8c0
+[INFO @ T5748 @ 17:16:38.062723] XQueue (0x189600001e8db110) from process (6294) created
+[INFO @ T5748 @ 17:16:38.062733] set priority 0 for XQueue 0x189600001e8db110
+[INFO @ T5748 @ 17:16:38.062864] XQueue (0x189600001e8db960) from process (6294) created
+[INFO @ T5748 @ 17:16:38.062875] set priority 0 for XQueue 0x189600001e8db960
+[INFO @ T5748 @ 17:16:38.063091] XQueue (0x189600001e8dc1b0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.063101] set priority 0 for XQueue 0x189600001e8dc1b0
+[INFO @ T5748 @ 17:16:38.063208] XQueue (0x189600001e8dca00) from process (6294) created
+[INFO @ T5748 @ 17:16:38.063217] set priority 0 for XQueue 0x189600001e8dca00
+[INFO @ T5748 @ 17:16:38.063384] XQueue (0x189600001e8dd250) from process (6294) created
+[INFO @ T5748 @ 17:16:38.063399] set priority 0 for XQueue 0x189600001e8dd250
+[INFO @ T5748 @ 17:16:38.063494] XQueue (0x189600001e8ddaa0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.063504] set priority 0 for XQueue 0x189600001e8ddaa0
+[INFO @ T5748 @ 17:16:38.063730] XQueue (0x189600001d497fb0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.063741] set priority 0 for XQueue 0x189600001d497fb0
+[INFO @ T5748 @ 17:16:38.063870] XQueue (0x189600001e8eadf0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.063879] set priority 0 for XQueue 0x189600001e8eadf0
+[INFO @ T5748 @ 17:16:38.063986] XQueue (0x189600001e8eb640) from process (6294) created
+[INFO @ T5748 @ 17:16:38.063996] set priority 0 for XQueue 0x189600001e8eb640
+[INFO @ T5748 @ 17:16:38.064175] XQueue (0x189600001e8ebe90) from process (6294) created
+[INFO @ T5748 @ 17:16:38.064184] set priority 0 for XQueue 0x189600001e8ebe90
+[INFO @ T5748 @ 17:16:38.064295] XQueue (0x189600001e8ec6e0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.064306] set priority 0 for XQueue 0x189600001e8ec6e0
+[INFO @ T5748 @ 17:16:38.064479] XQueue (0x189600001e8ece40) from process (6294) created
+[INFO @ T5748 @ 17:16:38.064495] set priority 0 for XQueue 0x189600001e8ece40
+[INFO @ T5748 @ 17:16:38.064617] XQueue (0x189600001e8ed5a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.064626] set priority 0 for XQueue 0x189600001e8ed5a0
+[INFO @ T5748 @ 17:16:38.064738] XQueue (0x189600001e8eddf0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.064747] set priority 0 for XQueue 0x189600001e8eddf0
+[INFO @ T5748 @ 17:16:38.064929] XQueue (0x189600001e8f75c0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.064939] set priority 0 for XQueue 0x189600001e8f75c0
+[INFO @ T5748 @ 17:16:38.065024] XQueue (0x189600001e8f7e10) from process (6294) created
+[INFO @ T5748 @ 17:16:38.065034] set priority 0 for XQueue 0x189600001e8f7e10
+[INFO @ T5748 @ 17:16:38.065159] XQueue (0x189600001e8f8660) from process (6294) created
+[INFO @ T5748 @ 17:16:38.065169] set priority 0 for XQueue 0x189600001e8f8660
+[INFO @ T5748 @ 17:16:38.065288] XQueue (0x189600001e8f8eb0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.065297] set priority 0 for XQueue 0x189600001e8f8eb0
+[INFO @ T5748 @ 17:16:38.065492] XQueue (0x189600001e8f9700) from process (6294) created
+[INFO @ T5748 @ 17:16:38.065510] set priority 0 for XQueue 0x189600001e8f9700
+[INFO @ T5748 @ 17:16:38.065618] XQueue (0x189600001e8f9f50) from process (6294) created
+[INFO @ T5748 @ 17:16:38.065627] set priority 0 for XQueue 0x189600001e8f9f50
+[INFO @ T5748 @ 17:16:38.065726] XQueue (0x189600001e8fa7a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.065736] set priority 0 for XQueue 0x189600001e8fa7a0
+[INFO @ T5748 @ 17:16:38.065876] XQueue (0x189600001e8faff0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.065885] set priority 0 for XQueue 0x189600001e8faff0
+[INFO @ T5748 @ 17:16:38.066111] XQueue (0x189600001e907560) from process (6294) created
+[INFO @ T5748 @ 17:16:38.066121] set priority 0 for XQueue 0x189600001e907560
+[INFO @ T5748 @ 17:16:38.066364] XQueue (0x189600001e907e40) from process (6294) created
+[INFO @ T5748 @ 17:16:38.066380] set priority 0 for XQueue 0x189600001e907e40
+[INFO @ T5748 @ 17:16:38.066455] XQueue (0x189600001e908690) from process (6294) created
+[INFO @ T5748 @ 17:16:38.066465] set priority 0 for XQueue 0x189600001e908690
+[INFO @ T5748 @ 17:16:38.066607] XQueue (0x189600001e908ee0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.066616] set priority 0 for XQueue 0x189600001e908ee0
+[INFO @ T5748 @ 17:16:38.066754] XQueue (0x189600001e909730) from process (6294) created
+[INFO @ T5748 @ 17:16:38.066765] set priority 0 for XQueue 0x189600001e909730
+[INFO @ T5748 @ 17:16:38.066881] XQueue (0x189600001e909f80) from process (6294) created
+[INFO @ T5748 @ 17:16:38.066890] set priority 0 for XQueue 0x189600001e909f80
+[INFO @ T5748 @ 17:16:38.066980] XQueue (0x189600001e90a7d0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.066990] set priority 0 for XQueue 0x189600001e90a7d0
+[INFO @ T5748 @ 17:16:38.067105] XQueue (0x189600001e90b020) from process (6294) created
+[INFO @ T5748 @ 17:16:38.067115] set priority 0 for XQueue 0x189600001e90b020
+[INFO @ T5748 @ 17:16:38.067255] XQueue (0x189600001e9147f0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.067264] set priority 0 for XQueue 0x189600001e9147f0
+[INFO @ T5748 @ 17:16:38.067434] XQueue (0x189600001e915040) from process (6294) created
+[INFO @ T5748 @ 17:16:38.067448] set priority 0 for XQueue 0x189600001e915040
+[INFO @ T5748 @ 17:16:38.067569] XQueue (0x189600001e915890) from process (6294) created
+[INFO @ T5748 @ 17:16:38.067578] set priority 0 for XQueue 0x189600001e915890
+[INFO @ T5748 @ 17:16:38.067704] XQueue (0x189600001e9160e0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.067713] set priority 0 for XQueue 0x189600001e9160e0
+[INFO @ T5748 @ 17:16:38.067826] XQueue (0x189600001e916930) from process (6294) created
+[INFO @ T5748 @ 17:16:38.067835] set priority 0 for XQueue 0x189600001e916930
+[INFO @ T5748 @ 17:16:38.067933] XQueue (0x189600001e917180) from process (6294) created
+[INFO @ T5748 @ 17:16:38.067942] set priority 0 for XQueue 0x189600001e917180
+[INFO @ T5748 @ 17:16:38.068057] XQueue (0x189600001e9179d0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.068066] set priority 0 for XQueue 0x189600001e9179d0
+[INFO @ T5748 @ 17:16:38.068201] XQueue (0x189600001e918220) from process (6294) created
+[INFO @ T5748 @ 17:16:38.068212] set priority 0 for XQueue 0x189600001e918220
+[INFO @ T5748 @ 17:16:38.068744] XQueue (0x189600001e8ea010) from process (6294) created
+[INFO @ T5748 @ 17:16:38.068763] set priority 0 for XQueue 0x189600001e8ea010
+[INFO @ T5748 @ 17:16:38.068917] XQueue (0x189600001e8ea8d0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.068927] set priority 0 for XQueue 0x189600001e8ea8d0
+[INFO @ T5748 @ 17:16:38.069052] XQueue (0x189600001e97b560) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069063] set priority 0 for XQueue 0x189600001e97b560
+[INFO @ T5748 @ 17:16:38.069179] XQueue (0x189600001e97bdb0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069189] set priority 0 for XQueue 0x189600001e97bdb0
+[INFO @ T5748 @ 17:16:38.069349] XQueue (0x189600001e97c600) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069367] set priority 0 for XQueue 0x189600001e97c600
+[INFO @ T5748 @ 17:16:38.069451] XQueue (0x189600001e97ce50) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069460] set priority 0 for XQueue 0x189600001e97ce50
+[INFO @ T5748 @ 17:16:38.069599] XQueue (0x189600001e97d6a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069608] set priority 0 for XQueue 0x189600001e97d6a0
+[INFO @ T5748 @ 17:16:38.069704] XQueue (0x189600001e97def0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069713] set priority 0 for XQueue 0x189600001e97def0
+[INFO @ T5748 @ 17:16:38.069818] XQueue (0x189600001e9876c0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069836] set priority 0 for XQueue 0x189600001e9876c0
+[INFO @ T5748 @ 17:16:38.069962] XQueue (0x189600001e987f10) from process (6294) created
+[INFO @ T5748 @ 17:16:38.069971] set priority 0 for XQueue 0x189600001e987f10
+[INFO @ T5748 @ 17:16:38.070085] XQueue (0x189600001e988760) from process (6294) created
+[INFO @ T5748 @ 17:16:38.070094] set priority 0 for XQueue 0x189600001e988760
+[INFO @ T5748 @ 17:16:38.070368] XQueue (0x189600001e988fb0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.070383] set priority 0 for XQueue 0x189600001e988fb0
+[INFO @ T5748 @ 17:16:38.070502] XQueue (0x189600001e989800) from process (6294) created
+[INFO @ T5748 @ 17:16:38.070512] set priority 0 for XQueue 0x189600001e989800
+[INFO @ T5748 @ 17:16:38.070641] XQueue (0x189600001e98a050) from process (6294) created
+[INFO @ T5748 @ 17:16:38.070650] set priority 0 for XQueue 0x189600001e98a050
+[INFO @ T5748 @ 17:16:38.070746] XQueue (0x189600001e98a8a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.070756] set priority 0 for XQueue 0x189600001e98a8a0
+[INFO @ T5748 @ 17:16:38.070911] XQueue (0x189600001e98b0f0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.070924] set priority 0 for XQueue 0x189600001e98b0f0
+[INFO @ T5748 @ 17:16:38.071152] XQueue (0x189600001e997660) from process (6294) created
+[INFO @ T5748 @ 17:16:38.071162] set priority 0 for XQueue 0x189600001e997660
+[INFO @ T5748 @ 17:16:38.071282] XQueue (0x189600001e997f40) from process (6294) created
+[INFO @ T5748 @ 17:16:38.071294] set priority 0 for XQueue 0x189600001e997f40
+[INFO @ T5748 @ 17:16:38.071456] XQueue (0x189600001e998790) from process (6294) created
+[INFO @ T5748 @ 17:16:38.071472] set priority 0 for XQueue 0x189600001e998790
+[INFO @ T5748 @ 17:16:38.071566] XQueue (0x189600001e998fe0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.071575] set priority 0 for XQueue 0x189600001e998fe0
+[INFO @ T5748 @ 17:16:38.071687] XQueue (0x189600001e999830) from process (6294) created
+[INFO @ T5748 @ 17:16:38.071696] set priority 0 for XQueue 0x189600001e999830
+[INFO @ T5748 @ 17:16:38.071807] XQueue (0x189600001e99a080) from process (6294) created
+[INFO @ T5748 @ 17:16:38.071816] set priority 0 for XQueue 0x189600001e99a080
+[INFO @ T5748 @ 17:16:38.071965] XQueue (0x189600001e99a8d0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.071974] set priority 0 for XQueue 0x189600001e99a8d0
+[INFO @ T5748 @ 17:16:38.072064] XQueue (0x189600001e99b120) from process (6294) created
+[INFO @ T5748 @ 17:16:38.072073] set priority 0 for XQueue 0x189600001e99b120
+[INFO @ T5748 @ 17:16:38.072208] XQueue (0x189600001e9a48f0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.072217] set priority 0 for XQueue 0x189600001e9a48f0
+[INFO @ T5748 @ 17:16:38.072390] XQueue (0x189600001e9a5140) from process (6294) created
+[INFO @ T5748 @ 17:16:38.072403] set priority 0 for XQueue 0x189600001e9a5140
+[INFO @ T5748 @ 17:16:38.072524] XQueue (0x189600001e9a5990) from process (6294) created
+[INFO @ T5748 @ 17:16:38.072534] set priority 0 for XQueue 0x189600001e9a5990
+[INFO @ T5748 @ 17:16:38.072652] XQueue (0x189600001e9a61e0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.072661] set priority 0 for XQueue 0x189600001e9a61e0
+[INFO @ T5748 @ 17:16:38.072859] XQueue (0x189600001e9a6a30) from process (6294) created
+[INFO @ T5748 @ 17:16:38.072868] set priority 0 for XQueue 0x189600001e9a6a30
+[INFO @ T5748 @ 17:16:38.073092] XQueue (0x189600001e9a7280) from process (6294) created
+[INFO @ T5748 @ 17:16:38.073102] set priority 0 for XQueue 0x189600001e9a7280
+[INFO @ T5748 @ 17:16:38.073202] XQueue (0x189600001e9a7ad0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.073211] set priority 0 for XQueue 0x189600001e9a7ad0
+[INFO @ T5748 @ 17:16:38.073309] XQueue (0x189600001e9a8320) from process (6294) created
+[INFO @ T5748 @ 17:16:38.073356] set priority 0 for XQueue 0x189600001e9a8320
+[INFO @ T5748 @ 17:16:38.073613] XQueue (0x189600001e9b4890) from process (6294) created
+[INFO @ T5748 @ 17:16:38.073625] set priority 0 for XQueue 0x189600001e9b4890
+[INFO @ T5748 @ 17:16:38.073738] XQueue (0x189600001e9b5170) from process (6294) created
+[INFO @ T5748 @ 17:16:38.073747] set priority 0 for XQueue 0x189600001e9b5170
+[INFO @ T5748 @ 17:16:38.073864] XQueue (0x189600001e9b59c0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.073873] set priority 0 for XQueue 0x189600001e9b59c0
+[INFO @ T5748 @ 17:16:38.073978] XQueue (0x189600001e9b6210) from process (6294) created
+[INFO @ T5748 @ 17:16:38.073987] set priority 0 for XQueue 0x189600001e9b6210
+[INFO @ T5748 @ 17:16:38.074110] XQueue (0x189600001e9b6a60) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074120] set priority 0 for XQueue 0x189600001e9b6a60
+[INFO @ T5748 @ 17:16:38.074223] XQueue (0x189600001e9b72b0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074232] set priority 0 for XQueue 0x189600001e9b72b0
+[INFO @ T5748 @ 17:16:38.074368] XQueue (0x189600001e9b7b00) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074386] set priority 0 for XQueue 0x189600001e9b7b00
+[INFO @ T5748 @ 17:16:38.074502] XQueue (0x189600001e9b8350) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074511] set priority 0 for XQueue 0x189600001e9b8350
+[INFO @ T5748 @ 17:16:38.074612] XQueue (0x189600001e9c1b20) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074621] set priority 0 for XQueue 0x189600001e9c1b20
+[INFO @ T5748 @ 17:16:38.074711] XQueue (0x189600001e9c2370) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074720] set priority 0 for XQueue 0x189600001e9c2370
+[INFO @ T5748 @ 17:16:38.074825] XQueue (0x189600001e9c2bc0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074834] set priority 0 for XQueue 0x189600001e9c2bc0
+[INFO @ T5748 @ 17:16:38.074964] XQueue (0x189600001e9c3410) from process (6294) created
+[INFO @ T5748 @ 17:16:38.074974] set priority 0 for XQueue 0x189600001e9c3410
+[INFO @ T5748 @ 17:16:38.075084] XQueue (0x189600001e9c3c60) from process (6294) created
+[INFO @ T5748 @ 17:16:38.075094] set priority 0 for XQueue 0x189600001e9c3c60
+[INFO @ T5748 @ 17:16:38.075192] XQueue (0x189600001e9c44b0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.075201] set priority 0 for XQueue 0x189600001e9c44b0
+[INFO @ T5748 @ 17:16:38.075354] XQueue (0x189600001e9c4d00) from process (6294) created
+[INFO @ T5748 @ 17:16:38.075370] set priority 0 for XQueue 0x189600001e9c4d00
+[INFO @ T5748 @ 17:16:38.075459] XQueue (0x189600001e9c5550) from process (6294) created
+[INFO @ T5748 @ 17:16:38.075469] set priority 0 for XQueue 0x189600001e9c5550
+[INFO @ T5748 @ 17:16:38.075692] XQueue (0x189600001e9d1ac0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.075701] set priority 0 for XQueue 0x189600001e9d1ac0
+[INFO @ T5748 @ 17:16:38.075814] XQueue (0x189600001e9d23a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.075824] set priority 0 for XQueue 0x189600001e9d23a0
+[INFO @ T5748 @ 17:16:38.075960] XQueue (0x189600001e9d2bf0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.075969] set priority 0 for XQueue 0x189600001e9d2bf0
+[INFO @ T5748 @ 17:16:38.076083] XQueue (0x189600001e9d3440) from process (6294) created
+[INFO @ T5748 @ 17:16:38.076093] set priority 0 for XQueue 0x189600001e9d3440
+[INFO @ T5748 @ 17:16:38.076205] XQueue (0x189600001e9d3c90) from process (6294) created
+[INFO @ T5748 @ 17:16:38.076214] set priority 0 for XQueue 0x189600001e9d3c90
+[INFO @ T5748 @ 17:16:38.076383] XQueue (0x189600001e9d44e0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.076398] set priority 0 for XQueue 0x189600001e9d44e0
+[INFO @ T5748 @ 17:16:38.076479] XQueue (0x189600001e9d4d30) from process (6294) created
+[INFO @ T5748 @ 17:16:38.076488] set priority 0 for XQueue 0x189600001e9d4d30
+[INFO @ T5748 @ 17:16:38.076620] XQueue (0x189600001e9d5580) from process (6294) created
+[INFO @ T5748 @ 17:16:38.076629] set priority 0 for XQueue 0x189600001e9d5580
+[INFO @ T5748 @ 17:16:38.076765] XQueue (0x189600001e9ded50) from process (6294) created
+[INFO @ T5748 @ 17:16:38.076774] set priority 0 for XQueue 0x189600001e9ded50
+[INFO @ T5748 @ 17:16:38.076906] XQueue (0x189600001e9df5a0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.076924] set priority 0 for XQueue 0x189600001e9df5a0
+[INFO @ T5748 @ 17:16:38.077034] XQueue (0x189600001e9dfdf0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.077043] set priority 0 for XQueue 0x189600001e9dfdf0
+[INFO @ T5748 @ 17:16:38.077148] XQueue (0x189600001e9e0640) from process (6294) created
+[INFO @ T5748 @ 17:16:38.077159] set priority 0 for XQueue 0x189600001e9e0640
+[INFO @ T5748 @ 17:16:38.077249] XQueue (0x189600001e9e1990) from process (6294) created
+[INFO @ T5748 @ 17:16:38.077259] set priority 0 for XQueue 0x189600001e9e1990
+[INFO @ T5748 @ 17:16:38.077376] XQueue (0x189600001e9e21e0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.077394] set priority 0 for XQueue 0x189600001e9e21e0
+[INFO @ T5748 @ 17:16:38.077479] XQueue (0x189600001e9e2a30) from process (6294) created
+[INFO @ T5748 @ 17:16:38.077488] set priority 0 for XQueue 0x189600001e9e2a30
+[INFO @ T5748 @ 17:16:38.077643] XQueue (0x189600001e9e3280) from process (6294) created
+[INFO @ T5748 @ 17:16:38.077653] set priority 0 for XQueue 0x189600001e9e3280
+[INFO @ T5748 @ 17:16:38.078125] XQueue (0x189600001e979a40) from process (6294) created
+[INFO @ T5748 @ 17:16:38.078135] set priority 0 for XQueue 0x189600001e979a40
+[INFO @ T5748 @ 17:16:38.078241] XQueue (0x189600001e97a300) from process (6294) created
+[INFO @ T5748 @ 17:16:38.078251] set priority 0 for XQueue 0x189600001e97a300
+[INFO @ T5748 @ 17:16:38.078364] XQueue (0x189600001e97ab50) from process (6294) created
+[INFO @ T5748 @ 17:16:38.078378] set priority 0 for XQueue 0x189600001e97ab50
+[INFO @ T5748 @ 17:16:38.078499] XQueue (0x189600001ea476d0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.078509] set priority 0 for XQueue 0x189600001ea476d0
+[INFO @ T5748 @ 17:16:38.078616] XQueue (0x189600001ea47f20) from process (6294) created
+[INFO @ T5748 @ 17:16:38.078626] set priority 0 for XQueue 0x189600001ea47f20
+[INFO @ T5748 @ 17:16:38.078711] XQueue (0x189600001ea48770) from process (6294) created
+[INFO @ T5748 @ 17:16:38.078720] set priority 0 for XQueue 0x189600001ea48770
+[INFO @ T5748 @ 17:16:38.078813] XQueue (0x189600001ea497d0) from process (6294) created
+[INFO @ T5748 @ 17:16:38.078824] set priority 0 for XQueue 0x189600001ea497d0
+[32mINFO[0m 11-26 17:16:38 [diffusion_sd3.py:145] Initializing diffusion pipeline...
+Loading pipeline components...:   0%|          | 0/9 [00:00<?, ?it/s]Loading pipeline components...:  22%|██▏       | 2/9 [00:00<00:01,  5.46it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s][A
+Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.88it/s][A
+Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.10it/s][ALoading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.06it/s]
+Loading pipeline components...:  44%|████▍     | 4/9 [00:01<00:01,  2.57it/s]Loading pipeline components...:  56%|█████▌    | 5/9 [00:01<00:01,  2.80it/s]You set `add_prefix_space`. The tokenizer needs to be converted from the slow tokenizers
+Loading pipeline components...:  67%|██████▋   | 6/9 [00:01<00:00,  3.12it/s]Loading pipeline components...: 100%|██████████| 9/9 [00:01<00:00,  4.51it/s]
+Traceback (most recent call last):
+  File "/root/gvm/exp/vllm+diffusion/diffusion_sd3.py", line 383, in <module>
+    main()
+  File "/root/gvm/exp/vllm+diffusion/diffusion_sd3.py", line 379, in main
+    server.run_server(args.dataset_path, args.num_requests, args.log_file)
+  File "/root/gvm/exp/vllm+diffusion/diffusion_sd3.py", line 289, in run_server
+    self.init_pipeline()
+  File "/root/gvm/exp/vllm+diffusion/diffusion_sd3.py", line 152, in init_pipeline
+    self.pipeline = self.pipeline.to(self.config.device)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/diffusers/pipelines/pipeline_utils.py", line 541, in to
+    module.to(device, dtype)
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4346, in to
+    return super().to(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1355, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 915, in _apply
+    module._apply(fn)
+  [Previous line repeated 4 more times]
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 942, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "/root/gvm/venv/DiffusionVenv/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1341, in convert
+    return t.to(
+           ^^^^^
+RuntimeError: CUDA error: an illegal memory access was encountered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[INFO @ T5745 @ 17:16:42.304003] client process (6294) closed
+BE workload exited before becoming ready
+Terminated

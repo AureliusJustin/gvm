@@ -1,0 +1,107 @@
+[
+  {
+    "test": "T0 env",
+    "status": "WARN",
+    "summary": "driver='575.57.08, NVIDIA RTX 6000 Ada Generation', params={'uvm_perf_promote_2m_faults': '1', 'gvm_per_pid_victims': None, 'gvm_lazy_free': None}, THP='[always] madvise never', missing params ['gvm_per_pid_victims', 'gvm_lazy_free']",
+    "data": {
+      "checks": {
+        "debugfs": true,
+        "shim libcuda.so.1": true
+      },
+      "params": {
+        "uvm_perf_promote_2m_faults": "1",
+        "gvm_per_pid_victims": null,
+        "gvm_lazy_free": null
+      },
+      "driver": "575.57.08, NVIDIA RTX 6000 Ada Generation",
+      "thp": "[always] madvise never"
+    }
+  },
+  {
+    "test": "T1 accounting",
+    "status": "PASS",
+    "summary": "memory.current=4.50 GiB for 4.00 GiB touched (ratio 1.125)",
+    "data": {
+      "current": 4833935360,
+      "touched": 4294967296,
+      "snapshot": {
+        "memory.limit.high": "51066896384",
+        "memory.limit.low": "0",
+        "memory.current": "4833935360",
+        "memory.swap.current": "0",
+        "compute.priority": "8",
+        "compute.freeze": "0",
+        "gcgroup.stat": "nr_submitted_kernels: 119\nnr_ended_kernels: 119\nnr_pending_kernels: 0"
+      }
+    }
+  },
+  {
+    "test": "T2 limit.high",
+    "status": "PASS",
+    "summary": "limit 2.00 GiB: settled in 6.033254861831665s, current=2.01 GiB, swap=2.49 GiB, 1 verify sweeps all_ok=True, ~0.21 GiB/s one-way re-fault rate",
+    "data": {
+      "limit": 2147483648,
+      "settle_s": 6.033254861831665,
+      "current": 2155872256,
+      "swap": 2678063104,
+      "sweeps_s": [
+        9.689
+      ]
+    }
+  },
+  {
+    "test": "T2b unlimit",
+    "status": "INFO",
+    "summary": "after limit=UNLIMITED: current=4.50 GiB, swap=0.00 GiB",
+    "data": {}
+  },
+  {
+    "test": "T4 timeslice",
+    "status": "PASS",
+    "summary": "solo 891 it/s; share (A,B): default 0.51/0.51, prio 2/10 1.08/0.02, prio 10/2 0.02/1.07",
+    "data": {
+      "solo": 891.2913650573381,
+      "default": [
+        0.5135705018703469,
+        0.5136138503237888
+      ],
+      "phases": {
+        "2-10": [
+          1.0763099589296627,
+          0.023776950306193735
+        ],
+        "10-2": [
+          0.02338551429294751,
+          1.0725497037889422
+        ]
+      }
+    }
+  },
+  {
+    "test": "T4b torch launches visible",
+    "status": "PASS",
+    "summary": "nr_submitted_kernels grew by 15880 during the matmul phases (GVM-FT depends on this)",
+    "data": {
+      "before": {
+        "nr_submitted_kernels": 8783,
+        "nr_ended_kernels": 8783,
+        "nr_pending_kernels": 0
+      },
+      "after": {
+        "nr_submitted_kernels": 24663,
+        "nr_ended_kernels": 24663,
+        "nr_pending_kernels": 0
+      }
+    }
+  },
+  {
+    "test": "T5 freeze",
+    "status": "PASS",
+    "summary": "last tick 0.0 ms after freeze; 0 ticks while frozen; resumed after 10.5 ms",
+    "data": {
+      "stop_latency_s": 0.0,
+      "frozen_ticks": 0,
+      "resume_latency_s": 0.010485649108886719
+    }
+  }
+]

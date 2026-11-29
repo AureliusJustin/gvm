@@ -1,0 +1,1236 @@
+[Thu Nov 26 16:39:06 2026] Linux version 6.8.0-59-generic (buildd@lcy02-amd64-117) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #61~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Apr 15 17:03:15 UTC 2 (Ubuntu 6.8.0-59.61~22.04.1-generic 6.8.12)
+[Thu Nov 26 16:39:06 2026] Command line: BOOT_IMAGE=/boot/vmlinuz-6.8.0-59-generic root=PARTUUID=85c80741-2a2a-4df8-94fc-8525e0031367 ro console=tty1 console=ttyS0 panic=-1
+[Thu Nov 26 16:39:06 2026] KERNEL supported cpus:
+[Thu Nov 26 16:39:06 2026]   Intel GenuineIntel
+[Thu Nov 26 16:39:06 2026]   AMD AuthenticAMD
+[Thu Nov 26 16:39:06 2026]   Hygon HygonGenuine
+[Thu Nov 26 16:39:06 2026]   Centaur CentaurHauls
+[Thu Nov 26 16:39:06 2026]   zhaoxin   Shanghai  
+[Thu Nov 26 16:39:06 2026] BIOS-provided physical RAM map:
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff] usable
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x0000000000100000-0x00000000bed3efff] usable
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000bed3f000-0x00000000bedfffff] reserved
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000bee00000-0x00000000bf8ecfff] usable
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000bf8ed000-0x00000000bfb6cfff] reserved
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000bfb6d000-0x00000000bfb7efff] ACPI data
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000bfb7f000-0x00000000bfbfefff] ACPI NVS
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000bfbff000-0x00000000bff7bfff] usable
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000bff7c000-0x00000000bfffffff] reserved
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x00000000ffc00000-0x00000000ffffffff] reserved
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x0000000100000000-0x00000019703fffff] usable
+[Thu Nov 26 16:39:06 2026] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[Thu Nov 26 16:39:06 2026] NX (Execute Disable) protection: active
+[Thu Nov 26 16:39:06 2026] APIC: Static calls initialized
+[Thu Nov 26 16:39:06 2026] e820: update [mem 0xbe2d3018-0xbe305057] usable ==> usable
+[Thu Nov 26 16:39:06 2026] e820: update [mem 0xbe2d3018-0xbe305057] usable ==> usable
+[Thu Nov 26 16:39:06 2026] e820: update [mem 0xbe2ad018-0xbe2d2e57] usable ==> usable
+[Thu Nov 26 16:39:06 2026] e820: update [mem 0xbe2ad018-0xbe2d2e57] usable ==> usable
+[Thu Nov 26 16:39:06 2026] extended physical RAM map:
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x0000000000000000-0x000000000009ffff] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x0000000000100000-0x00000000be2ad017] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000be2ad018-0x00000000be2d2e57] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000be2d2e58-0x00000000be2d3017] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000be2d3018-0x00000000be305057] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000be305058-0x00000000bed3efff] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000bed3f000-0x00000000bedfffff] reserved
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000bee00000-0x00000000bf8ecfff] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000bf8ed000-0x00000000bfb6cfff] reserved
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000bfb6d000-0x00000000bfb7efff] ACPI data
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000bfb7f000-0x00000000bfbfefff] ACPI NVS
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000bfbff000-0x00000000bff7bfff] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000bff7c000-0x00000000bfffffff] reserved
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x00000000ffc00000-0x00000000ffffffff] reserved
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x0000000100000000-0x00000019703fffff] usable
+[Thu Nov 26 16:39:06 2026] reserve setup_data: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[Thu Nov 26 16:39:06 2026] efi: EFI v2.7 by Ubuntu distribution of EDK II
+[Thu Nov 26 16:39:06 2026] efi: SMBIOS=0xbf988000 SMBIOS 3.0=0xbf986000 ACPI=0xbfb7e000 ACPI 2.0=0xbfb7e014 MEMATTR=0xbe30d018 MOKvar=0xbf982000 
+[Thu Nov 26 16:39:06 2026] efi: Remove mem131: MMIO range=[0xffc00000-0xffffffff] (4MB) from e820 map
+[Thu Nov 26 16:39:06 2026] e820: remove [mem 0xffc00000-0xffffffff] reserved
+[Thu Nov 26 16:39:06 2026] secureboot: Secure boot disabled
+[Thu Nov 26 16:39:06 2026] SMBIOS 3.0.0 present.
+[Thu Nov 26 16:39:06 2026] DMI: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 2024.02-2ubuntu0.10 09/23/2026
+[Thu Nov 26 16:39:06 2026] Hypervisor detected: KVM
+[Thu Nov 26 16:39:06 2026] kvm-clock: Using msrs 4b564d01 and 4b564d00
+[Thu Nov 26 16:39:06 2026] kvm-clock: using sched offset of 1662282189482 cycles
+[Thu Nov 26 16:39:06 2026] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[Thu Nov 26 16:39:06 2026] tsc: Detected 2699.996 MHz processor
+[Thu Nov 26 16:39:06 2026] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[Thu Nov 26 16:39:06 2026] e820: remove [mem 0x000a0000-0x000fffff] usable
+[Thu Nov 26 16:39:06 2026] last_pfn = 0x1970400 max_arch_pfn = 0x10000000000
+[Thu Nov 26 16:39:06 2026] MTRR map: 4 entries (2 fixed + 2 variable; max 18), built from 8 variable MTRRs
+[Thu Nov 26 16:39:06 2026] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[Thu Nov 26 16:39:06 2026] last_pfn = 0xbff7c max_arch_pfn = 0x10000000000
+[Thu Nov 26 16:39:06 2026] Using GB pages for direct mapping
+[Thu Nov 26 16:39:06 2026] secureboot: Secure boot disabled
+[Thu Nov 26 16:39:06 2026] ACPI: Early table checksum verification disabled
+[Thu Nov 26 16:39:06 2026] ACPI: RSDP 0x00000000BFB7E014 000024 (v02 BOCHS )
+[Thu Nov 26 16:39:06 2026] ACPI: XSDT 0x00000000BFB7D0E8 00003C (v01 BOCHS  BXPC     00000001      01000013)
+[Thu Nov 26 16:39:06 2026] ACPI: FACP 0x00000000BFB7A000 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[Thu Nov 26 16:39:06 2026] ACPI: DSDT 0x00000000BFB7B000 001F39 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[Thu Nov 26 16:39:06 2026] ACPI: FACS 0x00000000BFBDD000 000040
+[Thu Nov 26 16:39:06 2026] ACPI: APIC 0x00000000BFB79000 0000E8 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[Thu Nov 26 16:39:06 2026] ACPI: WAET 0x00000000BFB78000 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[Thu Nov 26 16:39:06 2026] ACPI: Reserving FACP table memory at [mem 0xbfb7a000-0xbfb7a073]
+[Thu Nov 26 16:39:06 2026] ACPI: Reserving DSDT table memory at [mem 0xbfb7b000-0xbfb7cf38]
+[Thu Nov 26 16:39:06 2026] ACPI: Reserving FACS table memory at [mem 0xbfbdd000-0xbfbdd03f]
+[Thu Nov 26 16:39:06 2026] ACPI: Reserving APIC table memory at [mem 0xbfb79000-0xbfb790e7]
+[Thu Nov 26 16:39:06 2026] ACPI: Reserving WAET table memory at [mem 0xbfb78000-0xbfb78027]
+[Thu Nov 26 16:39:06 2026] No NUMA configuration found
+[Thu Nov 26 16:39:06 2026] Faking a node at [mem 0x0000000000000000-0x00000019703fffff]
+[Thu Nov 26 16:39:06 2026] NODE_DATA(0) allocated [mem 0x19703d5000-0x19703fffff]
+[Thu Nov 26 16:39:06 2026] Zone ranges:
+[Thu Nov 26 16:39:06 2026]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[Thu Nov 26 16:39:06 2026]   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]
+[Thu Nov 26 16:39:06 2026]   Normal   [mem 0x0000000100000000-0x00000019703fffff]
+[Thu Nov 26 16:39:06 2026]   Device   empty
+[Thu Nov 26 16:39:06 2026] Movable zone start for each node
+[Thu Nov 26 16:39:06 2026] Early memory node ranges
+[Thu Nov 26 16:39:06 2026]   node   0: [mem 0x0000000000001000-0x000000000009ffff]
+[Thu Nov 26 16:39:06 2026]   node   0: [mem 0x0000000000100000-0x00000000bed3efff]
+[Thu Nov 26 16:39:06 2026]   node   0: [mem 0x00000000bee00000-0x00000000bf8ecfff]
+[Thu Nov 26 16:39:06 2026]   node   0: [mem 0x00000000bfbff000-0x00000000bff7bfff]
+[Thu Nov 26 16:39:06 2026]   node   0: [mem 0x0000000100000000-0x00000019703fffff]
+[Thu Nov 26 16:39:06 2026] Initmem setup node 0 [mem 0x0000000000001000-0x00000019703fffff]
+[Thu Nov 26 16:39:06 2026] On node 0, zone DMA: 1 pages in unavailable ranges
+[Thu Nov 26 16:39:06 2026] On node 0, zone DMA: 96 pages in unavailable ranges
+[Thu Nov 26 16:39:06 2026] On node 0, zone DMA32: 193 pages in unavailable ranges
+[Thu Nov 26 16:39:06 2026] On node 0, zone DMA32: 786 pages in unavailable ranges
+[Thu Nov 26 16:39:06 2026] On node 0, zone Normal: 132 pages in unavailable ranges
+[Thu Nov 26 16:39:06 2026] On node 0, zone Normal: 31744 pages in unavailable ranges
+[Thu Nov 26 16:39:06 2026] ACPI: PM-Timer IO Port: 0xb008
+[Thu Nov 26 16:39:06 2026] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[Thu Nov 26 16:39:06 2026] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+[Thu Nov 26 16:39:06 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[Thu Nov 26 16:39:06 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[Thu Nov 26 16:39:06 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[Thu Nov 26 16:39:06 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[Thu Nov 26 16:39:06 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[Thu Nov 26 16:39:06 2026] ACPI: Using ACPI (MADT) for SMP configuration information
+[Thu Nov 26 16:39:06 2026] TSC deadline timer available
+[Thu Nov 26 16:39:06 2026] smpboot: Allowing 15 CPUs, 0 hotplug CPUs
+[Thu Nov 26 16:39:06 2026] kvm-guest: APIC: eoi() replaced with kvm_guest_apic_eoi_write()
+[Thu Nov 26 16:39:06 2026] kvm-guest: KVM setup pv remote TLB flush
+[Thu Nov 26 16:39:06 2026] kvm-guest: setup PV sched yield
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000fffff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbe2ad000-0xbe2adfff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbe2d2000-0xbe2d2fff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbe2d3000-0xbe2d3fff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbe305000-0xbe305fff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbed3f000-0xbedfffff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbf8ed000-0xbfb6cfff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbfb6d000-0xbfb7efff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbfb7f000-0xbfbfefff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xbff7c000-0xbfffffff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xc0000000-0xfeffbfff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xfeffc000-0xfeffffff]
+[Thu Nov 26 16:39:06 2026] PM: hibernation: Registered nosave memory: [mem 0xff000000-0xffffffff]
+[Thu Nov 26 16:39:06 2026] [mem 0xc0000000-0xfeffbfff] available for PCI devices
+[Thu Nov 26 16:39:06 2026] Booting paravirtualized kernel on KVM
+[Thu Nov 26 16:39:06 2026] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+[Thu Nov 26 16:39:06 2026] setup_percpu: NR_CPUS:8192 nr_cpumask_bits:15 nr_cpu_ids:15 nr_node_ids:1
+[Thu Nov 26 16:39:06 2026] percpu: Embedded 86 pages/cpu s229376 r8192 d114688 u524288
+[Thu Nov 26 16:39:06 2026] pcpu-alloc: s229376 r8192 d114688 u524288 alloc=1*2097152
+[Thu Nov 26 16:39:06 2026] pcpu-alloc: [0] 00 01 02 03 [0] 04 05 06 07 
+[Thu Nov 26 16:39:06 2026] pcpu-alloc: [0] 08 09 10 11 [0] 12 13 14 -- 
+[Thu Nov 26 16:39:06 2026] kvm-guest: PV spinlocks enabled
+[Thu Nov 26 16:39:06 2026] PV qspinlock hash table entries: 256 (order: 0, 4096 bytes, linear)
+[Thu Nov 26 16:39:06 2026] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-6.8.0-59-generic root=PARTUUID=85c80741-2a2a-4df8-94fc-8525e0031367 ro console=tty1 console=ttyS0 panic=-1
+[Thu Nov 26 16:39:06 2026] Unknown kernel command line parameters "BOOT_IMAGE=/boot/vmlinuz-6.8.0-59-generic", will be passed to user space.
+[Thu Nov 26 16:39:06 2026] random: crng init done
+[Thu Nov 26 16:39:06 2026] Dentry cache hash table entries: 8388608 (order: 14, 67108864 bytes, linear)
+[Thu Nov 26 16:39:06 2026] Inode-cache hash table entries: 4194304 (order: 13, 33554432 bytes, linear)
+[Thu Nov 26 16:39:06 2026] Fallback order for Node 0: 0 
+[Thu Nov 26 16:39:06 2026] Built 1 zonelists, mobility grouping on.  Total pages: 25995976
+[Thu Nov 26 16:39:06 2026] Policy zone: Normal
+[Thu Nov 26 16:39:06 2026] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[Thu Nov 26 16:39:06 2026] software IO TLB: area num 16.
+[Thu Nov 26 16:39:06 2026] Memory: 103726400K/105643296K available (22528K kernel code, 4435K rwdata, 13948K rodata, 4984K init, 4732K bss, 1916692K reserved, 0K cma-reserved)
+[Thu Nov 26 16:39:06 2026] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=15, Nodes=1
+[Thu Nov 26 16:39:06 2026] ftrace: allocating 58152 entries in 228 pages
+[Thu Nov 26 16:39:06 2026] ftrace: allocated 228 pages with 4 groups
+[Thu Nov 26 16:39:06 2026] Dynamic Preempt: voluntary
+[Thu Nov 26 16:39:06 2026] rcu: Preemptible hierarchical RCU implementation.
+[Thu Nov 26 16:39:06 2026] rcu: 	RCU restricting CPUs from NR_CPUS=8192 to nr_cpu_ids=15.
+[Thu Nov 26 16:39:06 2026] 	Trampoline variant of Tasks RCU enabled.
+[Thu Nov 26 16:39:06 2026] 	Rude variant of Tasks RCU enabled.
+[Thu Nov 26 16:39:06 2026] 	Tracing variant of Tasks RCU enabled.
+[Thu Nov 26 16:39:06 2026] rcu: RCU calculated value of scheduler-enlistment delay is 100 jiffies.
+[Thu Nov 26 16:39:06 2026] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=15
+[Thu Nov 26 16:39:06 2026] NR_IRQS: 524544, nr_irqs: 544, preallocated irqs: 16
+[Thu Nov 26 16:39:06 2026] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[Thu Nov 26 16:39:06 2026] Console: colour dummy device 80x25
+[Thu Nov 26 16:39:06 2026] printk: legacy console [tty1] enabled
+[Thu Nov 26 16:39:06 2026] printk: legacy console [ttyS0] enabled
+[Thu Nov 26 16:39:06 2026] ACPI: Core revision 20230628
+[Thu Nov 26 16:39:06 2026] APIC: Switch to symmetric I/O mode setup
+[Thu Nov 26 16:39:06 2026] x2apic enabled
+[Thu Nov 26 16:39:06 2026] APIC: Switched APIC routing to: physical x2apic
+[Thu Nov 26 16:39:06 2026] kvm-guest: APIC: send_IPI_mask() replaced with kvm_send_ipi_mask()
+[Thu Nov 26 16:39:06 2026] kvm-guest: APIC: send_IPI_mask_allbutself() replaced with kvm_send_ipi_mask_allbutself()
+[Thu Nov 26 16:39:06 2026] kvm-guest: setup PV IPIs
+[Thu Nov 26 16:39:06 2026] tsc: Marking TSC unstable due to TSCs unsynchronized
+[Thu Nov 26 16:39:06 2026] Calibrating delay loop (skipped) preset value.. 5399.99 BogoMIPS (lpj=2699996)
+[Thu Nov 26 16:39:06 2026] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[Thu Nov 26 16:39:06 2026] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+[Thu Nov 26 16:39:06 2026] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+[Thu Nov 26 16:39:06 2026] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[Thu Nov 26 16:39:06 2026] Spectre V2 : Mitigation: Enhanced / Automatic IBRS
+[Thu Nov 26 16:39:06 2026] Spectre V2 : Spectre v2 / SpectreRSB mitigation: Filling RSB on context switch
+[Thu Nov 26 16:39:06 2026] Spectre V2 : mitigation: Enabling conditional Indirect Branch Prediction Barrier
+[Thu Nov 26 16:39:06 2026] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl
+[Thu Nov 26 16:39:06 2026] Speculative Return Stack Overflow: Mitigation: Safe RET
+[Thu Nov 26 16:39:06 2026] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[Thu Nov 26 16:39:06 2026] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[Thu Nov 26 16:39:06 2026] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[Thu Nov 26 16:39:06 2026] x86/fpu: Supporting XSAVE feature 0x020: 'AVX-512 opmask'
+[Thu Nov 26 16:39:06 2026] x86/fpu: Supporting XSAVE feature 0x040: 'AVX-512 Hi256'
+[Thu Nov 26 16:39:06 2026] x86/fpu: Supporting XSAVE feature 0x080: 'AVX-512 ZMM_Hi256'
+[Thu Nov 26 16:39:06 2026] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'
+[Thu Nov 26 16:39:06 2026] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[Thu Nov 26 16:39:06 2026] x86/fpu: xstate_offset[5]:  832, xstate_sizes[5]:   64
+[Thu Nov 26 16:39:06 2026] x86/fpu: xstate_offset[6]:  896, xstate_sizes[6]:  512
+[Thu Nov 26 16:39:06 2026] x86/fpu: xstate_offset[7]: 1408, xstate_sizes[7]: 1024
+[Thu Nov 26 16:39:06 2026] x86/fpu: xstate_offset[9]: 2432, xstate_sizes[9]:    8
+[Thu Nov 26 16:39:06 2026] x86/fpu: Enabled xstate features 0x2e7, context size is 2440 bytes, using 'compacted' format.
+[Thu Nov 26 16:39:06 2026] Freeing SMP alternatives memory: 48K
+[Thu Nov 26 16:39:06 2026] pid_max: default: 32768 minimum: 301
+[Thu Nov 26 16:39:06 2026] LSM: initializing lsm=lockdown,capability,landlock,yama,apparmor,integrity
+[Thu Nov 26 16:39:06 2026] landlock: Up and running.
+[Thu Nov 26 16:39:06 2026] Yama: becoming mindful.
+[Thu Nov 26 16:39:06 2026] AppArmor: AppArmor initialized
+[Thu Nov 26 16:39:06 2026] Mount-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[Thu Nov 26 16:39:06 2026] Mountpoint-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[Thu Nov 26 16:39:06 2026] smpboot: CPU0: AMD EPYC 9334 32-Core Processor (family: 0x19, model: 0x11, stepping: 0x1)
+[Thu Nov 26 16:39:06 2026] RCU Tasks: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=15.
+[Thu Nov 26 16:39:06 2026] RCU Tasks Rude: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=15.
+[Thu Nov 26 16:39:06 2026] RCU Tasks Trace: Setting shift to 4 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=15.
+[Thu Nov 26 16:39:06 2026] Performance Events: Fam17h+ core perfctr, AMD PMU driver.
+[Thu Nov 26 16:39:06 2026] ... version:                0
+[Thu Nov 26 16:39:06 2026] ... bit width:              48
+[Thu Nov 26 16:39:06 2026] ... generic registers:      6
+[Thu Nov 26 16:39:06 2026] ... value mask:             0000ffffffffffff
+[Thu Nov 26 16:39:06 2026] ... max period:             00007fffffffffff
+[Thu Nov 26 16:39:06 2026] ... fixed-purpose events:   0
+[Thu Nov 26 16:39:06 2026] ... event mask:             000000000000003f
+[Thu Nov 26 16:39:06 2026] signal: max sigframe size: 3376
+[Thu Nov 26 16:39:06 2026] rcu: Hierarchical SRCU implementation.
+[Thu Nov 26 16:39:06 2026] rcu: 	Max phase no-delay instances is 400.
+[Thu Nov 26 16:39:06 2026] smp: Bringing up secondary CPUs ...
+[Thu Nov 26 16:39:06 2026] smpboot: x86: Booting SMP configuration:
+[Thu Nov 26 16:39:06 2026] .... node  #0, CPUs:        #1  #2  #3  #4  #5  #6  #7  #8  #9 #10 #11 #12 #13 #14
+[Thu Nov 26 16:39:06 2026] smp: Brought up 1 node, 15 CPUs
+[Thu Nov 26 16:39:06 2026] smpboot: Max logical packages: 15
+[Thu Nov 26 16:39:06 2026] smpboot: Total of 15 processors activated (80999.88 BogoMIPS)
+[Thu Nov 26 16:39:06 2026] devtmpfs: initialized
+[Thu Nov 26 16:39:06 2026] x86/mm: Memory block size: 128MB
+[Thu Nov 26 16:39:06 2026] ACPI: PM: Registering ACPI NVS region [mem 0xbfb7f000-0xbfbfefff] (524288 bytes)
+[Thu Nov 26 16:39:06 2026] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[Thu Nov 26 16:39:06 2026] futex hash table entries: 4096 (order: 6, 262144 bytes, linear)
+[Thu Nov 26 16:39:06 2026] pinctrl core: initialized pinctrl subsystem
+[Thu Nov 26 16:39:06 2026] PM: RTC time: 16:39:06, date: 2026-11-26
+[Thu Nov 26 16:39:06 2026] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[Thu Nov 26 16:39:06 2026] DMA: preallocated 4096 KiB GFP_KERNEL pool for atomic allocations
+[Thu Nov 26 16:39:06 2026] DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[Thu Nov 26 16:39:06 2026] DMA: preallocated 4096 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[Thu Nov 26 16:39:06 2026] audit: initializing netlink subsys (disabled)
+[Thu Nov 26 16:39:06 2026] audit: type=2000 audit(1795711146.433:1): state=initialized audit_enabled=0 res=1
+[Thu Nov 26 16:39:06 2026] thermal_sys: Registered thermal governor 'fair_share'
+[Thu Nov 26 16:39:06 2026] thermal_sys: Registered thermal governor 'bang_bang'
+[Thu Nov 26 16:39:06 2026] thermal_sys: Registered thermal governor 'step_wise'
+[Thu Nov 26 16:39:06 2026] thermal_sys: Registered thermal governor 'user_space'
+[Thu Nov 26 16:39:06 2026] thermal_sys: Registered thermal governor 'power_allocator'
+[Thu Nov 26 16:39:06 2026] EISA bus registered
+[Thu Nov 26 16:39:06 2026] cpuidle: using governor ladder
+[Thu Nov 26 16:39:06 2026] cpuidle: using governor menu
+[Thu Nov 26 16:39:06 2026] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[Thu Nov 26 16:39:06 2026] PCI: Using configuration type 1 for base access
+[Thu Nov 26 16:39:06 2026] PCI: Using configuration type 1 for extended access
+[Thu Nov 26 16:39:06 2026] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible.
+[Thu Nov 26 16:39:06 2026] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[Thu Nov 26 16:39:06 2026] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+[Thu Nov 26 16:39:06 2026] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[Thu Nov 26 16:39:06 2026] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[Thu Nov 26 16:39:06 2026] fbcon: Taking over console
+[Thu Nov 26 16:39:06 2026] ACPI: Added _OSI(Module Device)
+[Thu Nov 26 16:39:06 2026] ACPI: Added _OSI(Processor Device)
+[Thu Nov 26 16:39:06 2026] ACPI: Added _OSI(3.0 _SCP Extensions)
+[Thu Nov 26 16:39:06 2026] ACPI: Added _OSI(Processor Aggregator Device)
+[Thu Nov 26 16:39:06 2026] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[Thu Nov 26 16:39:06 2026] ACPI: _OSC evaluation for CPUs failed, trying _PDC
+[Thu Nov 26 16:39:06 2026] ACPI: Interpreter enabled
+[Thu Nov 26 16:39:06 2026] ACPI: PM: (supports S0 S5)
+[Thu Nov 26 16:39:06 2026] ACPI: Using IOAPIC for interrupt routing
+[Thu Nov 26 16:39:06 2026] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[Thu Nov 26 16:39:06 2026] PCI: Ignoring E820 reservations for host bridge windows
+[Thu Nov 26 16:39:06 2026] ACPI: Enabled 2 GPEs in block 00 to 0F
+[Thu Nov 26 16:39:06 2026] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[Thu Nov 26 16:39:06 2026] acpi PNP0A03:00: _OSC: OS supports [ExtendedConfig ASPM ClockPM Segments MSI EDR HPX-Type3]
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [2] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [3] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [4] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [5] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [6] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [7] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [8] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [9] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [10] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [11] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [12] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [13] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [14] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [15] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [16] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [17] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [18] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [19] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [20] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [21] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [22] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [23] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [24] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [25] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [26] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [27] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [28] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [29] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [30] registered
+[Thu Nov 26 16:39:06 2026] acpiphp: Slot [31] registered
+[Thu Nov 26 16:39:06 2026] PCI host bridge to bus 0000:00
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: root bus resource [mem 0xc0000000-0xfebfffff window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: root bus resource [mem 0x380000000000-0x38007fffffff window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: root bus resource [bus 00-ff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.1: BAR 4 [io  0xc240-0xc24f]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.2: [8086:7020] type 00 class 0x0c0300 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.2: BAR 4 [io  0xc220-0xc23f]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.3: quirk: [io  0xb000-0xb03f] claimed by PIIX4 ACPI
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.3: quirk: [io  0xb100-0xb10f] claimed by PIIX4 SMB
+[Thu Nov 26 16:39:06 2026] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:02.0: BAR 0 [io  0xc200-0xc21f]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:02.0: BAR 1 [mem 0xc1087000-0xc1087fff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:02.0: BAR 4 [mem 0x380012000000-0x380012003fff 64bit pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:02.0: ROM [mem 0xfff80000-0xffffffff pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:03.0: [1af4:1003] type 00 class 0x078000 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:03.0: BAR 0 [io  0xc1c0-0xc1ff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:03.0: BAR 1 [mem 0xc1086000-0xc1086fff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:03.0: BAR 4 [mem 0x380012004000-0x380012007fff 64bit pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:04.0: BAR 0 [io  0xc100-0xc17f]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:04.0: BAR 1 [mem 0xc1085000-0xc1085fff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:04.0: BAR 4 [mem 0x380012008000-0x38001200bfff 64bit pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:05.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:05.0: BAR 0 [io  0xc080-0xc0ff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:05.0: BAR 1 [mem 0xc1084000-0xc1084fff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:05.0: BAR 4 [mem 0x38001200c000-0x38001200ffff 64bit pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:06.0: [1af4:1002] type 00 class 0x00ff00 conventional PCI endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:06.0: BAR 0 [io  0xc180-0xc1bf]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:06.0: BAR 4 [mem 0x380012010000-0x380012013fff 64bit pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: [10de:26b1] type 00 class 0x030000 PCIe Legacy Endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: BAR 0 [mem 0xc0000000-0xc0ffffff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: BAR 1 [mem 0x380000000000-0x38000fffffff 64bit pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: BAR 3 [mem 0x380010000000-0x380011ffffff 64bit pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: BAR 5 [io  0xc000-0xc07f]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: ROM [mem 0xfff80000-0xffffffff pref]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: Enabling HDA controller
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:08.0: [10de:22ba] type 00 class 0x040300 PCIe Endpoint
+[Thu Nov 26 16:39:06 2026] pci 0000:00:08.0: BAR 0 [mem 0xc1080000-0xc1083fff]
+[Thu Nov 26 16:39:06 2026] ACPI: PCI: Interrupt link LNKA configured for IRQ 10
+[Thu Nov 26 16:39:06 2026] ACPI: PCI: Interrupt link LNKB configured for IRQ 10
+[Thu Nov 26 16:39:06 2026] ACPI: PCI: Interrupt link LNKC configured for IRQ 11
+[Thu Nov 26 16:39:06 2026] ACPI: PCI: Interrupt link LNKD configured for IRQ 11
+[Thu Nov 26 16:39:06 2026] ACPI: PCI: Interrupt link LNKS configured for IRQ 9
+[Thu Nov 26 16:39:06 2026] iommu: Default domain type: Translated
+[Thu Nov 26 16:39:06 2026] iommu: DMA domain TLB invalidation policy: lazy mode
+[Thu Nov 26 16:39:06 2026] SCSI subsystem initialized
+[Thu Nov 26 16:39:06 2026] libata version 3.00 loaded.
+[Thu Nov 26 16:39:06 2026] ACPI: bus type USB registered
+[Thu Nov 26 16:39:06 2026] usbcore: registered new interface driver usbfs
+[Thu Nov 26 16:39:06 2026] usbcore: registered new interface driver hub
+[Thu Nov 26 16:39:06 2026] usbcore: registered new device driver usb
+[Thu Nov 26 16:39:06 2026] pps_core: LinuxPPS API ver. 1 registered
+[Thu Nov 26 16:39:06 2026] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[Thu Nov 26 16:39:06 2026] PTP clock support registered
+[Thu Nov 26 16:39:06 2026] EDAC MC: Ver: 3.0.0
+[Thu Nov 26 16:39:06 2026] efivars: Registered efivars operations
+[Thu Nov 26 16:39:06 2026] NetLabel: Initializing
+[Thu Nov 26 16:39:06 2026] NetLabel:  domain hash size = 128
+[Thu Nov 26 16:39:06 2026] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[Thu Nov 26 16:39:06 2026] NetLabel:  unlabeled traffic allowed by default
+[Thu Nov 26 16:39:06 2026] mctp: management component transport protocol core
+[Thu Nov 26 16:39:06 2026] NET: Registered PF_MCTP protocol family
+[Thu Nov 26 16:39:06 2026] PCI: Using ACPI for IRQ routing
+[Thu Nov 26 16:39:06 2026] PCI: pci_cache_line_size set to 64 bytes
+[Thu Nov 26 16:39:06 2026] e820: reserve RAM buffer [mem 0xbe2ad018-0xbfffffff]
+[Thu Nov 26 16:39:06 2026] e820: reserve RAM buffer [mem 0xbe2d3018-0xbfffffff]
+[Thu Nov 26 16:39:06 2026] e820: reserve RAM buffer [mem 0xbed3f000-0xbfffffff]
+[Thu Nov 26 16:39:06 2026] e820: reserve RAM buffer [mem 0xbf8ed000-0xbfffffff]
+[Thu Nov 26 16:39:06 2026] e820: reserve RAM buffer [mem 0xbff7c000-0xbfffffff]
+[Thu Nov 26 16:39:06 2026] e820: reserve RAM buffer [mem 0x1970400000-0x1973ffffff]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: vgaarb: setting as boot VGA device
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: vgaarb: bridge control possible
+[Thu Nov 26 16:39:06 2026] pci 0000:00:07.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[Thu Nov 26 16:39:06 2026] vgaarb: loaded
+[Thu Nov 26 16:39:06 2026] clocksource: Switched to clocksource kvm-clock
+[Thu Nov 26 16:39:06 2026] VFS: Disk quotas dquot_6.6.0
+[Thu Nov 26 16:39:06 2026] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[Thu Nov 26 16:39:06 2026] AppArmor: AppArmor Filesystem Enabled
+[Thu Nov 26 16:39:06 2026] pnp: PnP ACPI init
+[Thu Nov 26 16:39:06 2026] pnp 00:03: [dma 2]
+[Thu Nov 26 16:39:06 2026] pnp: PnP ACPI: found 5 devices
+[Thu Nov 26 16:39:06 2026] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[Thu Nov 26 16:39:06 2026] NET: Registered PF_INET protocol family
+[Thu Nov 26 16:39:06 2026] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[Thu Nov 26 16:39:06 2026] tcp_listen_portaddr_hash hash table entries: 65536 (order: 8, 1048576 bytes, linear)
+[Thu Nov 26 16:39:06 2026] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[Thu Nov 26 16:39:06 2026] TCP established hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+[Thu Nov 26 16:39:06 2026] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[Thu Nov 26 16:39:06 2026] TCP: Hash tables configured (established 524288 bind 65536)
+[Thu Nov 26 16:39:06 2026] MPTCP token hash table entries: 65536 (order: 8, 1572864 bytes, linear)
+[Thu Nov 26 16:39:06 2026] UDP hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[Thu Nov 26 16:39:06 2026] UDP-Lite hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[Thu Nov 26 16:39:06 2026] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[Thu Nov 26 16:39:06 2026] NET: Registered PF_XDP protocol family
+[Thu Nov 26 16:39:06 2026] pci 0000:00:02.0: ROM [mem 0xfff80000-0xffffffff pref]: can't claim; no compatible bridge window
+[Thu Nov 26 16:39:06 2026] pci 0000:00:02.0: ROM [mem 0xc1000000-0xc107ffff pref]: assigned
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: resource 7 [mem 0xc0000000-0xfebfffff window]
+[Thu Nov 26 16:39:06 2026] pci_bus 0000:00: resource 8 [mem 0x380000000000-0x38007fffffff window]
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+[Thu Nov 26 16:39:06 2026] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[Thu Nov 26 16:39:06 2026] ACPI: \_SB_.LNKD: Enabled at IRQ 11
+[Thu Nov 26 16:39:06 2026] pci 0000:00:01.2: quirk_usb_early_handoff+0x0/0x190 took 79338 usecs
+[Thu Nov 26 16:39:07 2026] pci 0000:00:08.0: extending delay after power-on from D3hot to 20 msec
+[Thu Nov 26 16:39:07 2026] PCI: CLS 64 bytes, default 64
+[Thu Nov 26 16:39:07 2026] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[Thu Nov 26 16:39:07 2026] software IO TLB: mapped [mem 0x00000000b7f7f000-0x00000000bbf7f000] (64MB)
+[Thu Nov 26 16:39:07 2026] Initialise system trusted keyrings
+[Thu Nov 26 16:39:07 2026] Key type blacklist registered
+[Thu Nov 26 16:39:07 2026] workingset: timestamp_bits=36 max_order=25 bucket_order=0
+[Thu Nov 26 16:39:07 2026] zbud: loaded
+[Thu Nov 26 16:39:07 2026] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[Thu Nov 26 16:39:07 2026] fuse: init (API version 7.39)
+[Thu Nov 26 16:39:07 2026] integrity: Platform Keyring initialized
+[Thu Nov 26 16:39:07 2026] integrity: Machine keyring initialized
+[Thu Nov 26 16:39:07 2026] Key type asymmetric registered
+[Thu Nov 26 16:39:07 2026] Asymmetric key parser 'x509' registered
+[Thu Nov 26 16:39:07 2026] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 243)
+[Thu Nov 26 16:39:07 2026] io scheduler mq-deadline registered
+[Thu Nov 26 16:39:07 2026] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[Thu Nov 26 16:39:07 2026] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[Thu Nov 26 16:39:07 2026] ACPI: button: Power Button [PWRF]
+[Thu Nov 26 16:39:07 2026] ACPI: \_SB_.LNKB: Enabled at IRQ 10
+[Thu Nov 26 16:39:07 2026] ACPI: \_SB_.LNKC: Enabled at IRQ 11
+[Thu Nov 26 16:39:07 2026] ACPI: \_SB_.LNKA: Enabled at IRQ 10
+[Thu Nov 26 16:39:07 2026] Serial: 8250/16550 driver, 32 ports, IRQ sharing enabled
+[Thu Nov 26 16:39:07 2026] 00:00: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[Thu Nov 26 16:39:07 2026] Linux agpgart interface v0.103
+[Thu Nov 26 16:39:07 2026] loop: module loaded
+[Thu Nov 26 16:39:07 2026] virtio_blk virtio2: 15/0/0 default/read/poll queues
+[Thu Nov 26 16:39:07 2026] virtio_blk virtio2: [vda] 419430400 512-byte logical blocks (215 GB/200 GiB)
+[Thu Nov 26 16:39:07 2026]  vda: vda1 vda14 vda15
+[Thu Nov 26 16:39:07 2026] virtio_blk virtio3: 15/0/0 default/read/poll queues
+[Thu Nov 26 16:39:07 2026] virtio_blk virtio3: [vdb] 732 512-byte logical blocks (375 kB/366 KiB)
+[Thu Nov 26 16:39:07 2026] ata_piix 0000:00:01.1: version 2.13
+[Thu Nov 26 16:39:07 2026] scsi host0: ata_piix
+[Thu Nov 26 16:39:07 2026] scsi host1: ata_piix
+[Thu Nov 26 16:39:07 2026] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc240 irq 14 lpm-pol 0
+[Thu Nov 26 16:39:07 2026] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc248 irq 15 lpm-pol 0
+[Thu Nov 26 16:39:07 2026] ACPI: bus type drm_connector registered
+[Thu Nov 26 16:39:07 2026] tun: Universal TUN/TAP device driver, 1.6
+[Thu Nov 26 16:39:07 2026] PPP generic driver version 2.4.2
+[Thu Nov 26 16:39:07 2026] uhci_hcd 0000:00:01.2: UHCI Host Controller
+[Thu Nov 26 16:39:07 2026] uhci_hcd 0000:00:01.2: new USB bus registered, assigned bus number 1
+[Thu Nov 26 16:39:07 2026] uhci_hcd 0000:00:01.2: detected 2 ports
+[Thu Nov 26 16:39:07 2026] uhci_hcd 0000:00:01.2: irq 11, io port 0x0000c220
+[Thu Nov 26 16:39:07 2026] usb usb1: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 6.08
+[Thu Nov 26 16:39:07 2026] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[Thu Nov 26 16:39:07 2026] usb usb1: Product: UHCI Host Controller
+[Thu Nov 26 16:39:07 2026] usb usb1: Manufacturer: Linux 6.8.0-59-generic uhci_hcd
+[Thu Nov 26 16:39:07 2026] usb usb1: SerialNumber: 0000:00:01.2
+[Thu Nov 26 16:39:07 2026] hub 1-0:1.0: USB hub found
+[Thu Nov 26 16:39:07 2026] hub 1-0:1.0: 2 ports detected
+[Thu Nov 26 16:39:07 2026] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[Thu Nov 26 16:39:07 2026] serio: i8042 KBD port at 0x60,0x64 irq 1
+[Thu Nov 26 16:39:07 2026] serio: i8042 AUX port at 0x60,0x64 irq 12
+[Thu Nov 26 16:39:07 2026] mousedev: PS/2 mouse device common for all mice
+[Thu Nov 26 16:39:07 2026] rtc_cmos 00:04: RTC can wake from S4
+[Thu Nov 26 16:39:07 2026] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+[Thu Nov 26 16:39:07 2026] rtc_cmos 00:04: registered as rtc0
+[Thu Nov 26 16:39:07 2026] rtc_cmos 00:04: setting system clock to 2026-11-26T16:39:07 UTC (1795711147)
+[Thu Nov 26 16:39:07 2026] rtc_cmos 00:04: alarms up to one day, y3k, 242 bytes nvram
+[Thu Nov 26 16:39:07 2026] i2c_dev: i2c /dev entries driver
+[Thu Nov 26 16:39:07 2026] device-mapper: core: CONFIG_IMA_DISABLE_HTABLE is disabled. Duplicate IMA measurements will not be recorded in the IMA log.
+[Thu Nov 26 16:39:07 2026] device-mapper: uevent: version 1.0.3
+[Thu Nov 26 16:39:07 2026] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@redhat.com
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Probing EISA bus 0
+[Thu Nov 26 16:39:07 2026] platform eisa.0: EISA: Cannot allocate resource for mainboard
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 1
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 2
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 3
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 4
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 5
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 6
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 7
+[Thu Nov 26 16:39:07 2026] platform eisa.0: Cannot allocate resource for EISA slot 8
+[Thu Nov 26 16:39:07 2026] platform eisa.0: EISA: Detected 0 cards
+[Thu Nov 26 16:39:07 2026] amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled
+[Thu Nov 26 16:39:07 2026] ledtrig-cpu: registered to indicate activity on CPUs
+[Thu Nov 26 16:39:07 2026] drop_monitor: Initializing network drop monitor service
+[Thu Nov 26 16:39:07 2026] NET: Registered PF_INET6 protocol family
+[Thu Nov 26 16:39:07 2026] Segment Routing with IPv6
+[Thu Nov 26 16:39:07 2026] In-situ OAM (IOAM) with IPv6
+[Thu Nov 26 16:39:07 2026] NET: Registered PF_PACKET protocol family
+[Thu Nov 26 16:39:07 2026] Key type dns_resolver registered
+[Thu Nov 26 16:39:07 2026] IPI shorthand broadcast: enabled
+[Thu Nov 26 16:39:07 2026] sched_clock: Marking stable (1231012681, 242708060)->(1598216605, -124495864)
+[Thu Nov 26 16:39:07 2026] registered taskstats version 1
+[Thu Nov 26 16:39:07 2026] Loading compiled-in X.509 certificates
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Build time autogenerated kernel key: 3fa2747ce20c90997bcade15a1cad09daa978788'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Live Patch Signing: 14df34d1a87cf37625abec039ef2bf521249b969'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Kernel Module Signing: 88f752e560a1e0737e31163a466ad7b70a850c19'
+[Thu Nov 26 16:39:07 2026] blacklist: Loading compiled-in revocation X.509 certificates
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing: 61482aa2830d0ab2ad5af10b7250da9033ddcef0'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2017): 242ade75ac4a15e50d50c84b0d45ff3eae707a03'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (ESM 2018): 365188c1d374d6b07c3c8f240f8ef722433d6a8b'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2019): c0746fd6c5da3ae827864651ad66ae47fe24b3e8'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v1): a8d54bbb3825cfb94fa13c9f8a594a195c107b8d'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v2): 4cf046892d6fd3c9a5b03f98d845f90851dc6a8c'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (2021 v3): 100437bb6de6e469b581e61cd66bce3ef4ed53af'
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Canonical Ltd. Secure Boot Signing (Ubuntu Core 2019): c1d57b8f6b743f23ee41f4f7ee292f06eecadfb9'
+[Thu Nov 26 16:39:07 2026] Key type .fscrypt registered
+[Thu Nov 26 16:39:07 2026] Key type fscrypt-provisioning registered
+[Thu Nov 26 16:39:07 2026] Key type encrypted registered
+[Thu Nov 26 16:39:07 2026] AppArmor: AppArmor sha256 policy hashing enabled
+[Thu Nov 26 16:39:07 2026] ima: No TPM chip found, activating TPM-bypass!
+[Thu Nov 26 16:39:07 2026] Loading compiled-in module X.509 certificates
+[Thu Nov 26 16:39:07 2026] Loaded X.509 cert 'Build time autogenerated kernel key: 3fa2747ce20c90997bcade15a1cad09daa978788'
+[Thu Nov 26 16:39:07 2026] ima: Allocated hash algorithm: sha256
+[Thu Nov 26 16:39:07 2026] ima: No architecture policies found
+[Thu Nov 26 16:39:07 2026] evm: Initialising EVM extended attributes:
+[Thu Nov 26 16:39:07 2026] evm: security.selinux
+[Thu Nov 26 16:39:07 2026] evm: security.SMACK64
+[Thu Nov 26 16:39:07 2026] evm: security.SMACK64EXEC
+[Thu Nov 26 16:39:07 2026] evm: security.SMACK64TRANSMUTE
+[Thu Nov 26 16:39:07 2026] evm: security.SMACK64MMAP
+[Thu Nov 26 16:39:07 2026] evm: security.apparmor
+[Thu Nov 26 16:39:07 2026] evm: security.ima
+[Thu Nov 26 16:39:07 2026] evm: security.capability
+[Thu Nov 26 16:39:07 2026] evm: HMAC attrs: 0x1
+[Thu Nov 26 16:39:07 2026] PM:   Magic number: 2:815:692
+[Thu Nov 26 16:39:07 2026] RAS: Correctable Errors collector initialized.
+[Thu Nov 26 16:39:07 2026] clk: Disabling unused clocks
+[Thu Nov 26 16:39:07 2026] md: Waiting for all devices to be available before autodetect
+[Thu Nov 26 16:39:07 2026] md: If you don't use raid, use raid=noautodetect
+[Thu Nov 26 16:39:07 2026] md: Autodetecting RAID arrays.
+[Thu Nov 26 16:39:07 2026] md: autorun ...
+[Thu Nov 26 16:39:07 2026] md: ... autorun DONE.
+[Thu Nov 26 16:39:07 2026] EXT4-fs (vda1): INFO: recovery required on readonly filesystem
+[Thu Nov 26 16:39:07 2026] EXT4-fs (vda1): write access will be enabled during recovery
+[Thu Nov 26 16:39:07 2026] EXT4-fs (vda1): recovery complete
+[Thu Nov 26 16:39:07 2026] EXT4-fs (vda1): mounted filesystem f589feb5-05f2-40b4-903a-c8a1ec61b750 ro with ordered data mode. Quota mode: none.
+[Thu Nov 26 16:39:07 2026] VFS: Mounted root (ext4 filesystem) readonly on device 253:1.
+[Thu Nov 26 16:39:07 2026] devtmpfs: mounted
+[Thu Nov 26 16:39:07 2026] Freeing unused decrypted memory: 2028K
+[Thu Nov 26 16:39:07 2026] Freeing unused kernel image (initmem) memory: 4984K
+[Thu Nov 26 16:39:07 2026] Write protecting the kernel read-only data: 36864k
+[Thu Nov 26 16:39:07 2026] Freeing unused kernel image (rodata/data gap) memory: 388K
+[Thu Nov 26 16:39:07 2026] x86/mm: Checked W+X mappings: passed, no W+X pages found.
+[Thu Nov 26 16:39:07 2026] Run /sbin/init as init process
+[Thu Nov 26 16:39:07 2026]   with arguments:
+[Thu Nov 26 16:39:07 2026]     /sbin/init
+[Thu Nov 26 16:39:07 2026]   with environment:
+[Thu Nov 26 16:39:07 2026]     HOME=/
+[Thu Nov 26 16:39:07 2026]     TERM=linux
+[Thu Nov 26 16:39:07 2026]     BOOT_IMAGE=/boot/vmlinuz-6.8.0-59-generic
+[Thu Nov 26 16:39:07 2026] systemd[1]: Inserted module 'autofs4'
+[Thu Nov 26 16:39:07 2026] systemd[1]: systemd 249.11-0ubuntu3.15 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+[Thu Nov 26 16:39:07 2026] systemd[1]: Detected virtualization kvm.
+[Thu Nov 26 16:39:07 2026] systemd[1]: Detected architecture x86-64.
+[Thu Nov 26 16:39:07 2026] systemd[1]: Hostname set to <ubuntu>.
+[Thu Nov 26 16:39:07 2026] block vda: the capability attribute has been deprecated.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+[Thu Nov 26 16:39:08 2026] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Queued start job for default target Graphical Interface.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Created slice Slice /system/modprobe.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Created slice Slice /system/serial-getty.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Created slice Slice /system/systemd-fsck.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Created slice User and Session Slice.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Reached target Slice Units.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Reached target Mounting snaps.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Reached target Swaps.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Reached target Local Verity Protected Volumes.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on Device-mapper event daemon FIFOs.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on LVM2 poll daemon socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on multipathd control socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on Syslog Socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on fsck to fsckd communication Socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on initctl Compatibility Named Pipe.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on Journal Audit Socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on Journal Socket (/dev/log).
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on Journal Socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on Network Service Netlink Socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on udev Control Socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Listening on udev Kernel Socket.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Mounting Huge Pages File System...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Mounting POSIX Message Queue File System...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Mounting Kernel Debug File System...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Mounting Kernel Trace File System...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Journal Service...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Set the console keyboard layout...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Create List of Static Device Nodes...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Condition check resulted in LXD - agent being skipped.
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Load Kernel Module configfs...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Load Kernel Module drm...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Load Kernel Module efi_pstore...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Load Kernel Module fuse...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Condition check resulted in OpenVSwitch configuration for cleanup being skipped.
+[Thu Nov 26 16:39:08 2026] pstore: Using crash dump compression: deflate
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting File System Check on Root Device...
+[Thu Nov 26 16:39:08 2026] pstore: Registered efi_pstore as persistent store backend
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Load Kernel Modules...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Starting Coldplug All udev Devices...
+[Thu Nov 26 16:39:08 2026] systemd[1]: Started Journal Service.
+[Thu Nov 26 16:39:08 2026] EXT4-fs (vda1): re-mounted f589feb5-05f2-40b4-903a-c8a1ec61b750 r/w. Quota mode: none.
+[Thu Nov 26 16:39:08 2026] alua: device handler registered
+[Thu Nov 26 16:39:08 2026] emc: device handler registered
+[Thu Nov 26 16:39:08 2026] systemd-journald[259]: Received client request to flush runtime journal.
+[Thu Nov 26 16:39:08 2026] systemd-journald[259]: File /var/log/journal/05e8110f743e4e2e91c1a149460019f4/system.journal corrupted or uncleanly shut down, renaming and replacing.
+[Thu Nov 26 16:39:08 2026] rdac: device handler registered
+[Thu Nov 26 16:39:08 2026] piix4_smbus 0000:00:01.3: SMBus Host Controller at 0xb100, revision 0
+[Thu Nov 26 16:39:09 2026] FDC 0 is a S82078B
+[Thu Nov 26 16:39:09 2026] virtio_net virtio0 ens3: renamed from eth0
+[Thu Nov 26 16:39:09 2026] cryptd: max_cpu_qlen set to 1000
+[Thu Nov 26 16:39:09 2026] AVX2 version of gcm_enc/dec engaged.
+[Thu Nov 26 16:39:09 2026] AES CTR mode by8 optimization enabled
+[Thu Nov 26 16:39:09 2026] snd_hda_intel 0000:00:08.0: Disabling MSI
+[Thu Nov 26 16:39:09 2026] kvm_amd: TSC scaling supported
+[Thu Nov 26 16:39:09 2026] kvm_amd: Nested Virtualization enabled
+[Thu Nov 26 16:39:09 2026] kvm_amd: Nested Paging enabled
+[Thu Nov 26 16:39:09 2026] kvm_amd: LBR virtualization supported
+[Thu Nov 26 16:39:09 2026] kvm_amd: Virtual VMLOAD VMSAVE supported
+[Thu Nov 26 16:39:09 2026] kvm_amd: Virtual GIF supported
+[Thu Nov 26 16:39:09 2026] kvm_amd: Virtual NMI enabled
+[Thu Nov 26 16:39:09 2026] input: HDA NVidia HDMI/DP,pcm=3 as /devices/pci0000:00/0000:00:08.0/sound/card0/input4
+[Thu Nov 26 16:39:09 2026] input: HDA NVidia HDMI/DP,pcm=7 as /devices/pci0000:00/0000:00:08.0/sound/card0/input5
+[Thu Nov 26 16:39:09 2026] input: HDA NVidia HDMI/DP,pcm=8 as /devices/pci0000:00/0000:00:08.0/sound/card0/input6
+[Thu Nov 26 16:39:09 2026] input: HDA NVidia HDMI/DP,pcm=9 as /devices/pci0000:00/0000:00:08.0/sound/card0/input7
+[Thu Nov 26 16:39:09 2026] loop0: detected capacity change from 0 to 130600
+[Thu Nov 26 16:39:09 2026] loop1: detected capacity change from 0 to 183096
+[Thu Nov 26 16:39:09 2026] loop2: detected capacity change from 0 to 104240
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.523:2): apparmor="STATUS" operation="profile_load" profile="unconfined" name="lsb_release" pid=445 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.524:3): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe" pid=446 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.524:4): apparmor="STATUS" operation="profile_load" profile="unconfined" name="nvidia_modprobe//kmod" pid=446 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.525:5): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/bin/man" pid=450 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.525:6): apparmor="STATUS" operation="profile_load" profile="unconfined" name="man_filter" pid=450 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.525:7): apparmor="STATUS" operation="profile_load" profile="unconfined" name="man_groff" pid=450 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.526:8): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=452 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.526:9): apparmor="STATUS" operation="profile_load" profile="unconfined" name="/usr/lib/snapd/snap-confine//mount-namespace-capture-helper" pid=452 comm="apparmor_parser"
+[Thu Nov 26 16:39:09 2026] audit: type=1400 audit(1795711149.532:10): apparmor="STATUS" operation="profile_load" profile="unconfined" name="ubuntu_pro_apt_news" pid=448 comm="apparmor_parser"
+[Thu Nov 26 16:39:10 2026] input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input3
+[Thu Nov 26 16:39:10 2026] ISO 9660 Extensions: Microsoft Joliet Level 3
+[Thu Nov 26 16:39:10 2026] ISO 9660 Extensions: RRIP_1991A
+[Thu Nov 26 16:39:13 2026] kauditd_printk_skb: 30 callbacks suppressed
+[Thu Nov 26 16:39:13 2026] audit: type=1400 audit(1795711153.498:41): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=777 comm="apparmor_parser"
+[Thu Nov 26 16:39:13 2026] evm: overlay not supported
+[Thu Nov 26 16:39:13 2026] Initializing XFRM netlink socket
+[Thu Nov 26 16:39:13 2026] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[Thu Nov 26 16:39:14 2026] loop3: detected capacity change from 0 to 8
+[Thu Nov 26 16:39:59 2026] nvidia: loading out-of-tree module taints kernel.
+[Thu Nov 26 16:39:59 2026] nvidia: module verification failed: signature and/or required key missing - tainting kernel
+[Thu Nov 26 16:39:59 2026] nvidia-nvlink: Nvlink Core is being initialized, major device number 238
+
+[Thu Nov 26 16:39:59 2026] nvidia 0000:00:07.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=none:owns=io+mem
+[Thu Nov 26 16:39:59 2026] NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  575.57.08  Release Build  (root@ubuntu)  Thu Nov 26 10:54:29 UTC 2026
+[Thu Nov 26 16:40:00 2026] nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for x86_64  575.57.08  Release Build  (root@ubuntu)  Thu Nov 26 10:54:08 UTC 2026
+[Thu Nov 26 16:40:00 2026] [drm] [nvidia-drm] [GPU ID 0x00000007] Loading driver
+[Thu Nov 26 16:40:00 2026] [drm] Initialized nvidia-drm 0.0.0 20160202 for 0000:00:07.0 on minor 0
+[Thu Nov 26 16:40:00 2026] ACPI Warning: \_SB.PCI0.S38._DSM: Argument #4 type mismatch - Found [Buffer], ACPI requires [Package] (20230628/nsarguments-61)
+[Thu Nov 26 17:16:41 2026] NVRM: GPU at PCI:0000:00:07: GPU-0b61677a-8a78-cc6c-7e1a-e44b9ad34676
+[Thu Nov 26 17:16:41 2026] NVRM: GPU Board Serial Number: 1711424007090
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x504730=0x105000e 0x504734=0x24 0x504728=0xf81eb60 0x50472c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5047b0=0x106000e 0x5047b4=0x24 0x5047a8=0xf81eb60 0x5047ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x504f30=0x105000e 0x504f34=0x24 0x504f28=0xf81eb60 0x504f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x504fb0=0x107000e 0x504fb4=0x24 0x504fa8=0xf81eb60 0x504fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x505730=0x105000e 0x505734=0x24 0x505728=0xf81eb60 0x50572c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5057b0=0x107000e 0x5057b4=0x24 0x5057a8=0xf81eb60 0x5057ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x505f30=0x10a000e 0x505f34=0x24 0x505f28=0xf81eb60 0x505f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x505fb0=0x107000e 0x505fb4=0x24 0x505fa8=0xf81eb60 0x505fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x506730=0x105000e 0x506734=0x24 0x506728=0xf81eb60 0x50672c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5067b0=0x105000e 0x5067b4=0x24 0x5067a8=0xf81eb60 0x5067ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50c730=0x100000e 0x50c734=0x24 0x50c728=0xf81eb60 0x50c72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50c7b0=0x104000e 0x50c7b4=0x24 0x50c7a8=0xf81eb60 0x50c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50cf30=0x105000e 0x50cf34=0x24 0x50cf28=0xf81eb60 0x50cf2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50cfb0=0x106000e 0x50cfb4=0x24 0x50cfa8=0xf81eb60 0x50cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50d730=0x105000e 0x50d734=0x24 0x50d728=0xf81eb60 0x50d72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50d7b0=0x107000e 0x50d7b4=0x24 0x50d7a8=0xf81eb60 0x50d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50df30=0x105000e 0x50df34=0x24 0x50df28=0xf81eb60 0x50df2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50dfb0=0x107000e 0x50dfb4=0x24 0x50dfa8=0xf81eb60 0x50dfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50e730=0x10d000e 0x50e734=0x24 0x50e728=0xf81eb60 0x50e72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50e7b0=0x107000e 0x50e7b4=0x24 0x50e7a8=0xf81eb60 0x50e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50ef30=0x104000e 0x50ef34=0x24 0x50ef28=0xf81eb60 0x50ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50efb0=0x105000e 0x50efb4=0x24 0x50efa8=0xf81eb60 0x50efac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x514730=0x106000e 0x514734=0x24 0x514728=0xf81eb60 0x51472c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5147b0=0x107000e 0x5147b4=0x24 0x5147a8=0xf81eb60 0x5147ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x514f30=0x105000e 0x514f34=0x24 0x514f28=0xf81eb60 0x514f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x514fb0=0x105000e 0x514fb4=0x24 0x514fa8=0xf81eb60 0x514fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x515730=0x106000e 0x515734=0x24 0x515728=0xf81eb60 0x51572c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5157b0=0x107000e 0x5157b4=0x24 0x5157a8=0xf81eb60 0x5157ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x515f30=0x105000e 0x515f34=0x24 0x515f28=0xf81eb60 0x515f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x515fb0=0x107000e 0x515fb4=0x24 0x515fa8=0xf81eb60 0x515fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x516730=0x105000e 0x516734=0x24 0x516728=0xf81eb60 0x51672c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5167b0=0x107000e 0x5167b4=0x24 0x5167a8=0xf81eb60 0x5167ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x516f30=0x104000e 0x516f34=0x24 0x516f28=0xf81eb60 0x516f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x516fb0=0x105000e 0x516fb4=0x24 0x516fa8=0xf81eb60 0x516fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51c730=0x104000e 0x51c734=0x24 0x51c728=0xf81eb60 0x51c72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51c7b0=0x107000e 0x51c7b4=0x24 0x51c7a8=0xf81eb60 0x51c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51cf30=0x105000e 0x51cf34=0x24 0x51cf28=0xf81eb60 0x51cf2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51cfb0=0x106000e 0x51cfb4=0x24 0x51cfa8=0xf81eb60 0x51cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51d730=0x105000e 0x51d734=0x24 0x51d728=0xf81eb60 0x51d72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51d7b0=0x107000e 0x51d7b4=0x24 0x51d7a8=0xf81eb60 0x51d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51df30=0x105000e 0x51df34=0x24 0x51df28=0xf81eb60 0x51df2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51dfb0=0x107000e 0x51dfb4=0x24 0x51dfa8=0xf81eb60 0x51dfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51e730=0x106000e 0x51e734=0x24 0x51e728=0xf81eb60 0x51e72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51e7b0=0x107000e 0x51e7b4=0x24 0x51e7a8=0xf81eb60 0x51e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51ef30=0x104000e 0x51ef34=0x24 0x51ef28=0xf81eb60 0x51ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51efb0=0x105000e 0x51efb4=0x24 0x51efa8=0xf81eb60 0x51efac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x524730=0x106000e 0x524734=0x24 0x524728=0xf81eb60 0x52472c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5247b0=0x107000e 0x5247b4=0x24 0x5247a8=0xf81eb60 0x5247ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x524f30=0x105000e 0x524f34=0x24 0x524f28=0xf81eb60 0x524f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x524fb0=0x104000e 0x524fb4=0x24 0x524fa8=0xf81eb60 0x524fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x525730=0x106000e 0x525734=0x24 0x525728=0xf81eb60 0x52572c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5257b0=0x107000e 0x5257b4=0x24 0x5257a8=0xf81eb60 0x5257ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x525f30=0x104000e 0x525f34=0x24 0x525f28=0xf81eb60 0x525f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x525fb0=0x107000e 0x525fb4=0x24 0x525fa8=0xf81eb60 0x525fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x526730=0x106000e 0x526734=0x24 0x526728=0xf81eb60 0x52672c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5267b0=0x107000e 0x5267b4=0x24 0x5267a8=0xf81eb60 0x5267ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x526f30=0x104000e 0x526f34=0x24 0x526f28=0xf81eb60 0x526f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x526fb0=0x105000e 0x526fb4=0x24 0x526fa8=0xf81eb60 0x526fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52c730=0x105000e 0x52c734=0x24 0x52c728=0xf81eb60 0x52c72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52c7b0=0x107000e 0x52c7b4=0x24 0x52c7a8=0xf81eb60 0x52c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52cf30=0x105000e 0x52cf34=0x24 0x52cf28=0xf81eb60 0x52cf2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52cfb0=0x106000e 0x52cfb4=0x24 0x52cfa8=0xf81eb60 0x52cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52d730=0x10d000e 0x52d734=0x24 0x52d728=0xf81eb60 0x52d72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52d7b0=0x107000e 0x52d7b4=0x24 0x52d7a8=0xf81eb60 0x52d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52df30=0x104000e 0x52df34=0x24 0x52df28=0xf81eb60 0x52df2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52dfb0=0x107000e 0x52dfb4=0x24 0x52dfa8=0xf81eb60 0x52dfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52e730=0x105000e 0x52e734=0x24 0x52e728=0xf81eb60 0x52e72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52e7b0=0x107000e 0x52e7b4=0x24 0x52e7a8=0xf81eb60 0x52e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52ef30=0x104000e 0x52ef34=0x24 0x52ef28=0xf81eb60 0x52ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52efb0=0x105000e 0x52efb4=0x24 0x52efa8=0xf81eb60 0x52efac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x534730=0x105000e 0x534734=0x24 0x534728=0xf81eb60 0x53472c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5347b0=0x107000e 0x5347b4=0x24 0x5347a8=0xf81eb60 0x5347ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x534f30=0x105000e 0x534f34=0x24 0x534f28=0xf81eb60 0x534f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x534fb0=0x106000e 0x534fb4=0x24 0x534fa8=0xf81eb60 0x534fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x535730=0x105000e 0x535734=0x24 0x535728=0xf81eb60 0x53572c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5357b0=0x107000e 0x5357b4=0x24 0x5357a8=0xf81eb60 0x5357ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x535f30=0x104000e 0x535f34=0x24 0x535f28=0xf81eb60 0x535f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x535fb0=0x107000e 0x535fb4=0x24 0x535fa8=0xf81eb60 0x535fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x536730=0x105000e 0x536734=0x24 0x536728=0xf81eb60 0x53672c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5367b0=0x106000e 0x5367b4=0x24 0x5367a8=0xf81eb60 0x5367ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x536f30=0x104000e 0x536f34=0x24 0x536f28=0xf81eb60 0x536f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x536fb0=0x105000e 0x536fb4=0x24 0x536fa8=0xf81eb60 0x536fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53c730=0x105000e 0x53c734=0x24 0x53c728=0xf81eb60 0x53c72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53c7b0=0x107000e 0x53c7b4=0x24 0x53c7a8=0xf81eb60 0x53c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53cf30=0x105000e 0x53cf34=0x24 0x53cf28=0xf81eb60 0x53cf2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53cfb0=0x105000e 0x53cfb4=0x24 0x53cfa8=0xf81eb60 0x53cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53d730=0x106000e 0x53d734=0x24 0x53d728=0xf81eb60 0x53d72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53d7b0=0x107000e 0x53d7b4=0x24 0x53d7a8=0xf81eb60 0x53d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53df30=0x104000e 0x53df34=0x24 0x53df28=0xf81eb60 0x53df2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53dfb0=0x107000e 0x53dfb4=0x24 0x53dfa8=0xf81eb60 0x53dfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53e730=0x105000e 0x53e734=0x24 0x53e728=0xf81eb60 0x53e72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53e7b0=0x106000e 0x53e7b4=0x24 0x53e7a8=0xf81eb60 0x53e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53ef30=0x104000e 0x53ef34=0x24 0x53ef28=0xf81eb60 0x53ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53efb0=0x105000e 0x53efb4=0x24 0x53efa8=0xf81eb60 0x53efac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x544730=0x105000e 0x544734=0x24 0x544728=0xf81eb60 0x54472c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5447b0=0x107000e 0x5447b4=0x24 0x5447a8=0xf81eb60 0x5447ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x544f30=0x105000e 0x544f34=0x24 0x544f28=0xf81eb60 0x544f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x544fb0=0x107000e 0x544fb4=0x24 0x544fa8=0xf81eb60 0x544fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x545730=0x106000e 0x545734=0x24 0x545728=0xf81eb60 0x54572c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5457b0=0x107000e 0x5457b4=0x24 0x5457a8=0xf81eb60 0x5457ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x545f30=0x104000e 0x545f34=0x24 0x545f28=0xf81eb60 0x545f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x545fb0=0x107000e 0x545fb4=0x24 0x545fa8=0xf81eb60 0x545fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x546730=0x105000e 0x546734=0x24 0x546728=0xf81eb60 0x54672c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5467b0=0x106000e 0x5467b4=0x24 0x5467a8=0xf81eb60 0x5467ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x546f30=0x104000e 0x546f34=0x24 0x546f28=0xf81eb60 0x546f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x546fb0=0x105000e 0x546fb4=0x24 0x546fa8=0xf81eb60 0x546fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54c730=0x105000e 0x54c734=0x24 0x54c728=0xf81eb60 0x54c72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54c7b0=0x107000e 0x54c7b4=0x24 0x54c7a8=0xf81eb60 0x54c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54cf30=0x105000e 0x54cf34=0x24 0x54cf28=0xf81eb60 0x54cf2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54cfb0=0x104000e 0x54cfb4=0x24 0x54cfa8=0xf81eb60 0x54cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54d730=0x105000e 0x54d734=0x24 0x54d728=0xf81eb60 0x54d72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54d7b0=0x107000e 0x54d7b4=0x24 0x54d7a8=0xf81eb60 0x54d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54df30=0x104000e 0x54df34=0x24 0x54df28=0xf81eb60 0x54df2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54dfb0=0x107000e 0x54dfb4=0x24 0x54dfa8=0xf81eb60 0x54dfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54e730=0x105000e 0x54e734=0x24 0x54e728=0xf81eb60 0x54e72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54e7b0=0x106000e 0x54e7b4=0x24 0x54e7a8=0xf81eb60 0x54e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54ef30=0x104000e 0x54ef34=0x24 0x54ef28=0xf81eb60 0x54ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54efb0=0x105000e 0x54efb4=0x24 0x54efa8=0xf81eb60 0x54efac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x554730=0x106000e 0x554734=0x24 0x554728=0xf81eb60 0x55472c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5547b0=0x107000e 0x5547b4=0x24 0x5547a8=0xf81eb60 0x5547ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x554f30=0x105000e 0x554f34=0x24 0x554f28=0xf81eb60 0x554f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x554fb0=0x107000e 0x554fb4=0x24 0x554fa8=0xf81eb60 0x554fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x555730=0x105000e 0x555734=0x24 0x555728=0xf81eb60 0x55572c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5557b0=0x107000e 0x5557b4=0x24 0x5557a8=0xf81eb60 0x5557ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x555f30=0x104000e 0x555f34=0x24 0x555f28=0xf81eb60 0x555f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x555fb0=0x105000e 0x555fb4=0x24 0x555fa8=0xf81eb60 0x555fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x556730=0x105000e 0x556734=0x24 0x556728=0xf81eb60 0x55672c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5567b0=0x106000e 0x5567b4=0x24 0x5567a8=0xf81eb60 0x5567ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x556f30=0x104000e 0x556f34=0x24 0x556f28=0xf81eb60 0x556f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x556fb0=0x105000e 0x556fb4=0x24 0x556fa8=0xf81eb60 0x556fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 0, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 0, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55c730=0x102000e 0x55c734=0x24 0x55c728=0xf81eb60 0x55c72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55c7b0=0x107000e 0x55c7b4=0x24 0x55c7a8=0xf81eb60 0x55c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 1, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 1, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55cf30=0x105000e 0x55cf34=0x24 0x55cf28=0xf81eb60 0x55cf2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55cfb0=0x107000e 0x55cfb4=0x24 0x55cfa8=0xf81eb60 0x55cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 2, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 2, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55d730=0x105000e 0x55d734=0x24 0x55d728=0xf81eb60 0x55d72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55d7b0=0x107000e 0x55d7b4=0x24 0x55d7a8=0xf81eb60 0x55d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 3, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 3, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55df30=0x104000e 0x55df34=0x24 0x55df28=0xf81eb60 0x55df2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55dfb0=0x105000e 0x55dfb4=0x24 0x55dfa8=0xf81eb60 0x55dfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55e730=0x10e000e 0x55e734=0x24 0x55e728=0xf81eb60 0x55e72c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55e7b0=0x106000e 0x55e7b4=0x24 0x55e7a8=0xf81eb60 0x55e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55ef30=0x104000e 0x55ef34=0x24 0x55ef28=0xf81eb60 0x55ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 5, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 5, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55efb0=0x105000e 0x55efb4=0x24 0x55efa8=0xf81eb60 0x55efac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5047b0=0x10b000e 0x5047b4=0x24 0x5047a8=0xf81eb60 0x5047ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x504fb0=0x108000e 0x504fb4=0x24 0x504fa8=0xf81eb60 0x504fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 3, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 3, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x505fb0=0x108000e 0x505fb4=0x24 0x505fa8=0xf81eb60 0x505fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 0, TPC 4, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 0, TPC 4, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x506730=0x109000e 0x506734=0x24 0x506728=0xf81eb60 0x50672c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50c7b0=0x109000e 0x50c7b4=0x24 0x50c7a8=0xf81eb60 0x50c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50cfb0=0x10b000e 0x50cfb4=0x24 0x50cfa8=0xf81eb60 0x50cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50d7b0=0x108000e 0x50d7b4=0x24 0x50d7a8=0xf81eb60 0x50d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 1, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 1, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x50e7b0=0x108000e 0x50e7b4=0x24 0x50e7a8=0xf81eb60 0x50e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5147b0=0x108000e 0x5147b4=0x24 0x5147a8=0xf81eb60 0x5147ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x514fb0=0x10b000e 0x514fb4=0x24 0x514fa8=0xf81eb60 0x514fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5157b0=0x108000e 0x5157b4=0x24 0x5157a8=0xf81eb60 0x5157ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 2, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 2, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5167b0=0x108000e 0x5167b4=0x24 0x5167a8=0xf81eb60 0x5167ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51c7b0=0x108000e 0x51c7b4=0x24 0x51c7a8=0xf81eb60 0x51c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51cfb0=0x10b000e 0x51cfb4=0x24 0x51cfa8=0xf81eb60 0x51cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51d7b0=0x108000e 0x51d7b4=0x24 0x51d7a8=0xf81eb60 0x51d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 3, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 3, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x51e7b0=0x108000e 0x51e7b4=0x24 0x51e7a8=0xf81eb60 0x51e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5247b0=0x108000e 0x5247b4=0x24 0x5247a8=0xf81eb60 0x5247ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x524fb0=0x10b000e 0x524fb4=0x24 0x524fa8=0xf81eb60 0x524fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5257b0=0x108000e 0x5257b4=0x24 0x5257a8=0xf81eb60 0x5257ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 4, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 4, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5267b0=0x108000e 0x5267b4=0x24 0x5267a8=0xf81eb60 0x5267ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52c7b0=0x108000e 0x52c7b4=0x24 0x52c7a8=0xf81eb60 0x52c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52cfb0=0x10b000e 0x52cfb4=0x24 0x52cfa8=0xf81eb60 0x52cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52d7b0=0x108000e 0x52d7b4=0x24 0x52d7a8=0xf81eb60 0x52d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52e7b0=0x108000e 0x52e7b4=0x24 0x52e7a8=0xf81eb60 0x52e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 5, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 5, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x52ef30=0x109000e 0x52ef34=0x24 0x52ef28=0xf81eb60 0x52ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5347b0=0x108000e 0x5347b4=0x24 0x5347a8=0xf81eb60 0x5347ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x534fb0=0x10b000e 0x534fb4=0x24 0x534fa8=0xf81eb60 0x534fac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5357b0=0x108000e 0x5357b4=0x24 0x5357a8=0xf81eb60 0x5357ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5367b0=0x10b000e 0x5367b4=0x24 0x5367a8=0xf81eb60 0x5367ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 6, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 6, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x536f30=0x109000e 0x536f34=0x24 0x536f28=0xf81eb60 0x536f2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53c7b0=0x108000e 0x53c7b4=0x24 0x53c7a8=0xf81eb60 0x53c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 1, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 1, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53cfb0=0x10b000e 0x53cfb4=0x24 0x53cfa8=0xf81eb60 0x53cfac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53d7b0=0x108000e 0x53d7b4=0x24 0x53d7a8=0xf81eb60 0x53d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 7, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 7, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x53e7b0=0x10b000e 0x53e7b4=0x24 0x53e7a8=0xf81eb60 0x53e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5447b0=0x108000e 0x5447b4=0x24 0x5447a8=0xf81eb60 0x5447ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5457b0=0x108000e 0x5457b4=0x24 0x5457a8=0xf81eb60 0x5457ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 8, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 8, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5467b0=0x10b000e 0x5467b4=0x24 0x5467a8=0xf81eb60 0x5467ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54c7b0=0x108000e 0x54c7b4=0x24 0x54c7a8=0xf81eb60 0x54c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54d7b0=0x108000e 0x54d7b4=0x24 0x54d7a8=0xf81eb60 0x54d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 9, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 9, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x54e7b0=0x10b000e 0x54e7b4=0x24 0x54e7a8=0xf81eb60 0x54e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5547b0=0x108000e 0x5547b4=0x24 0x5547a8=0xf81eb60 0x5547ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5557b0=0x108000e 0x5557b4=0x24 0x5557a8=0xf81eb60 0x5557ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 10, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 10, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x5567b0=0x10b000e 0x5567b4=0x24 0x5567a8=0xf81eb60 0x5567ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 0, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 0, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55c7b0=0x108000e 0x55c7b4=0x24 0x55c7a8=0xf81eb60 0x55c7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 2, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 2, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55d7b0=0x108000e 0x55d7b4=0x24 0x55d7a8=0xf81eb60 0x55d7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 4, SM 1): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 4, SM 1): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55e7b0=0x10b000e 0x55e7b4=0x24 0x55e7a8=0xf81eb60 0x55e7ac=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Warp Exception on (GPC 11, TPC 5, SM 0): Out Of Range Address
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics SM Global Exception on (GPC 11, TPC 5, SM 0): Multiple Warp Errors
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 13, Graphics Exception: ESR 0x55ef30=0x109000e 0x55ef34=0x24 0x55ef28=0xf81eb60 0x55ef2c=0x1174
+[Thu Nov 26 17:16:41 2026] NVRM: Xid (PCI:0000:00:07): 43, pid=6294, name=python3, Ch 00000028

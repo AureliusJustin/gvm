@@ -1,0 +1,998 @@
+Waiting for workload readiness
+7393
+[32mINFO[0m 11-26 15:25:25 [diffusion_sd3.py:145] Initializing diffusion pipeline...
+Loading pipeline components...:   0%|          | 0/9 [00:00<?, ?it/s]Loading pipeline components...:  11%|█         | 1/9 [00:00<00:03,  2.56it/s]You set `add_prefix_space`. The tokenizer needs to be converted from the slow tokenizers
+Loading pipeline components...:  44%|████▍     | 4/9 [00:00<00:00,  8.45it/s]Loading pipeline components...:  67%|██████▋   | 6/9 [00:01<00:01,  2.65it/s]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s][A
+Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.05s/it][A
+Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.02it/s][ALoading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.01it/s]
+Loading pipeline components...:  89%|████████▉ | 8/9 [00:04<00:00,  1.52it/s]Loading pipeline components...: 100%|██████████| 9/9 [00:04<00:00,  2.13it/s]
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_WRAPPER: Getting cuMemAlloc
+cuGetProcAddress_WRAPPER: Getting cuMemFree
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+Find uvmfd at 9
+total cuda memory allocated: 74MB
+total cuda memory allocated: 76MB
+total cuda memory allocated: 96MB
+total cuda memory allocated: 116MB
+total cuda memory allocated: 136MB
+total cuda memory allocated: 156MB
+total cuda memory allocated: 176MB
+total cuda memory allocated: 196MB
+total cuda memory allocated: 216MB
+total cuda memory allocated: 236MB
+total cuda memory allocated: 256MB
+total cuda memory allocated: 378MB
+total cuda memory allocated: 398MB
+total cuda memory allocated: 412MB
+total cuda memory allocated: 432MB
+total cuda memory allocated: 446MB
+total cuda memory allocated: 460MB
+total cuda memory allocated: 480MB
+total cuda memory allocated: 494MB
+total cuda memory allocated: 514MB
+total cuda memory allocated: 528MB
+total cuda memory allocated: 542MB
+total cuda memory allocated: 562MB
+total cuda memory allocated: 576MB
+total cuda memory allocated: 596MB
+total cuda memory allocated: 610MB
+total cuda memory allocated: 624MB
+total cuda memory allocated: 644MB
+total cuda memory allocated: 658MB
+total cuda memory allocated: 678MB
+total cuda memory allocated: 692MB
+total cuda memory allocated: 706MB
+total cuda memory allocated: 726MB
+total cuda memory allocated: 740MB
+total cuda memory allocated: 760MB
+total cuda memory allocated: 774MB
+total cuda memory allocated: 788MB
+total cuda memory allocated: 808MB
+total cuda memory allocated: 822MB
+total cuda memory allocated: 842MB
+total cuda memory allocated: 856MB
+total cuda memory allocated: 870MB
+total cuda memory allocated: 890MB
+total cuda memory allocated: 904MB
+total cuda memory allocated: 924MB
+total cuda memory allocated: 938MB
+total cuda memory allocated: 952MB
+total cuda memory allocated: 972MB
+total cuda memory allocated: 986MB
+total cuda memory allocated: 1006MB
+total cuda memory allocated: 1020MB
+total cuda memory allocated: 1034MB
+total cuda memory allocated: 1054MB
+total cuda memory allocated: 1068MB
+total cuda memory allocated: 1088MB
+total cuda memory allocated: 1102MB
+total cuda memory allocated: 1116MB
+total cuda memory allocated: 1136MB
+total cuda memory allocated: 1150MB
+total cuda memory allocated: 1170MB
+total cuda memory allocated: 1184MB
+total cuda memory allocated: 1198MB
+total cuda memory allocated: 1218MB
+total cuda memory allocated: 1232MB
+total cuda memory allocated: 1252MB
+total cuda memory allocated: 1266MB
+total cuda memory allocated: 1280MB
+total cuda memory allocated: 1300MB
+total cuda memory allocated: 1314MB
+total cuda memory allocated: 1334MB
+total cuda memory allocated: 1348MB
+total cuda memory allocated: 1362MB
+total cuda memory allocated: 1382MB
+total cuda memory allocated: 1396MB
+total cuda memory allocated: 1416MB
+total cuda memory allocated: 1430MB
+total cuda memory allocated: 1444MB
+total cuda memory allocated: 1464MB
+total cuda memory allocated: 1478MB
+total cuda memory allocated: 1498MB
+total cuda memory allocated: 1512MB
+total cuda memory allocated: 1526MB
+total cuda memory allocated: 1546MB
+total cuda memory allocated: 1560MB
+total cuda memory allocated: 1580MB
+total cuda memory allocated: 1594MB
+total cuda memory allocated: 1608MB
+total cuda memory allocated: 1628MB
+total cuda memory allocated: 1642MB
+total cuda memory allocated: 1662MB
+total cuda memory allocated: 1676MB
+total cuda memory allocated: 1690MB
+total cuda memory allocated: 1942MB
+total cuda memory allocated: 1974MB
+total cuda memory allocated: 2006MB
+total cuda memory allocated: 2038MB
+total cuda memory allocated: 2070MB
+total cuda memory allocated: 2150MB
+total cuda memory allocated: 2230MB
+total cuda memory allocated: 2310MB
+total cuda memory allocated: 2342MB
+total cuda memory allocated: 2374MB
+total cuda memory allocated: 2406MB
+total cuda memory allocated: 2438MB
+total cuda memory allocated: 2518MB
+total cuda memory allocated: 2598MB
+total cuda memory allocated: 2678MB
+total cuda memory allocated: 2710MB
+total cuda memory allocated: 2742MB
+total cuda memory allocated: 2774MB
+total cuda memory allocated: 2806MB
+total cuda memory allocated: 2886MB
+total cuda memory allocated: 2966MB
+total cuda memory allocated: 3046MB
+total cuda memory allocated: 3078MB
+total cuda memory allocated: 3110MB
+total cuda memory allocated: 3142MB
+total cuda memory allocated: 3174MB
+total cuda memory allocated: 3254MB
+total cuda memory allocated: 3334MB
+total cuda memory allocated: 3414MB
+total cuda memory allocated: 3446MB
+total cuda memory allocated: 3478MB
+total cuda memory allocated: 3510MB
+total cuda memory allocated: 3542MB
+total cuda memory allocated: 3622MB
+total cuda memory allocated: 3702MB
+total cuda memory allocated: 3782MB
+total cuda memory allocated: 3814MB
+total cuda memory allocated: 3846MB
+total cuda memory allocated: 3878MB
+total cuda memory allocated: 3910MB
+total cuda memory allocated: 3990MB
+total cuda memory allocated: 4070MB
+total cuda memory allocated: 4150MB
+total cuda memory allocated: 4182MB
+total cuda memory allocated: 4214MB
+total cuda memory allocated: 4246MB
+total cuda memory allocated: 4278MB
+total cuda memory allocated: 4358MB
+total cuda memory allocated: 4438MB
+total cuda memory allocated: 4518MB
+total cuda memory allocated: 4550MB
+total cuda memory allocated: 4582MB
+total cuda memory allocated: 4614MB
+total cuda memory allocated: 4646MB
+total cuda memory allocated: 4726MB
+total cuda memory allocated: 4806MB
+total cuda memory allocated: 4886MB
+total cuda memory allocated: 4918MB
+total cuda memory allocated: 4950MB
+total cuda memory allocated: 4982MB
+total cuda memory allocated: 5014MB
+total cuda memory allocated: 5094MB
+total cuda memory allocated: 5174MB
+total cuda memory allocated: 5254MB
+total cuda memory allocated: 5286MB
+total cuda memory allocated: 5318MB
+total cuda memory allocated: 5350MB
+total cuda memory allocated: 5382MB
+total cuda memory allocated: 5462MB
+total cuda memory allocated: 5542MB
+total cuda memory allocated: 5622MB
+total cuda memory allocated: 5654MB
+total cuda memory allocated: 5686MB
+total cuda memory allocated: 5718MB
+total cuda memory allocated: 5750MB
+total cuda memory allocated: 5830MB
+total cuda memory allocated: 5910MB
+total cuda memory allocated: 5990MB
+total cuda memory allocated: 6022MB
+total cuda memory allocated: 6054MB
+total cuda memory allocated: 6086MB
+total cuda memory allocated: 6118MB
+total cuda memory allocated: 6198MB
+total cuda memory allocated: 6278MB
+total cuda memory allocated: 6358MB
+total cuda memory allocated: 6390MB
+total cuda memory allocated: 6422MB
+total cuda memory allocated: 6454MB
+total cuda memory allocated: 6486MB
+total cuda memory allocated: 6566MB
+total cuda memory allocated: 6646MB
+total cuda memory allocated: 6726MB
+total cuda memory allocated: 6758MB
+total cuda memory allocated: 6790MB
+total cuda memory allocated: 6822MB
+total cuda memory allocated: 6854MB
+total cuda memory allocated: 6934MB
+total cuda memory allocated: 7014MB
+total cuda memory allocated: 7094MB
+total cuda memory allocated: 7126MB
+total cuda memory allocated: 7158MB
+total cuda memory allocated: 7190MB
+total cuda memory allocated: 7222MB
+total cuda memory allocated: 7302MB
+total cuda memory allocated: 7382MB
+total cuda memory allocated: 7462MB
+total cuda memory allocated: 7494MB
+total cuda memory allocated: 7526MB
+total cuda memory allocated: 7558MB
+total cuda memory allocated: 7590MB
+total cuda memory allocated: 7670MB
+total cuda memory allocated: 7750MB
+total cuda memory allocated: 7830MB
+total cuda memory allocated: 7862MB
+total cuda memory allocated: 7894MB
+total cuda memory allocated: 7926MB
+total cuda memory allocated: 7958MB
+total cuda memory allocated: 8038MB
+total cuda memory allocated: 8118MB
+total cuda memory allocated: 8198MB
+total cuda memory allocated: 8230MB
+total cuda memory allocated: 8262MB
+total cuda memory allocated: 8294MB
+total cuda memory allocated: 8326MB
+total cuda memory allocated: 8406MB
+total cuda memory allocated: 8486MB
+total cuda memory allocated: 8566MB
+total cuda memory allocated: 8598MB
+total cuda memory allocated: 8630MB
+total cuda memory allocated: 8662MB
+total cuda memory allocated: 8694MB
+total cuda memory allocated: 8774MB
+total cuda memory allocated: 8854MB
+total cuda memory allocated: 8934MB
+total cuda memory allocated: 8966MB
+total cuda memory allocated: 8998MB
+total cuda memory allocated: 9030MB
+total cuda memory allocated: 9062MB
+total cuda memory allocated: 9142MB
+total cuda memory allocated: 9222MB
+total cuda memory allocated: 9302MB
+total cuda memory allocated: 9334MB
+total cuda memory allocated: 9366MB
+total cuda memory allocated: 9398MB
+total cuda memory allocated: 9430MB
+total cuda memory allocated: 9510MB
+total cuda memory allocated: 9590MB
+total cuda memory allocated: 9670MB
+total cuda memory allocated: 9702MB
+total cuda memory allocated: 9734MB
+total cuda memory allocated: 9766MB
+total cuda memory allocated: 9798MB
+total cuda memory allocated: 9878MB
+total cuda memory allocated: 9958MB
+total cuda memory allocated: 10038MB
+total cuda memory allocated: 10070MB
+total cuda memory allocated: 10102MB
+total cuda memory allocated: 10134MB
+total cuda memory allocated: 10166MB
+total cuda memory allocated: 10246MB
+total cuda memory allocated: 10326MB
+total cuda memory allocated: 10406MB
+total cuda memory allocated: 10438MB
+total cuda memory allocated: 10470MB
+total cuda memory allocated: 10502MB
+total cuda memory allocated: 10534MB
+total cuda memory allocated: 10614MB
+total cuda memory allocated: 10694MB
+total cuda memory allocated: 10774MB
+total cuda memory allocated: 10776MB
+total cuda memory allocated: 11208MB
+total cuda memory allocated: 11228MB
+total cuda memory allocated: 11240MB
+total cuda memory allocated: 11282MB
+total cuda memory allocated: 11310MB
+total cuda memory allocated: 11330MB
+total cuda memory allocated: 11350MB
+total cuda memory allocated: 11370MB
+total cuda memory allocated: 11388MB
+total cuda memory allocated: 11406MB
+total cuda memory allocated: 11424MB
+total cuda memory allocated: 11442MB
+total cuda memory allocated: 11484MB
+total cuda memory allocated: 11512MB
+total cuda memory allocated: 11532MB
+total cuda memory allocated: 11552MB
+total cuda memory allocated: 11572MB
+total cuda memory allocated: 11590MB
+total cuda memory allocated: 11608MB
+total cuda memory allocated: 11626MB
+total cuda memory allocated: 11644MB
+total cuda memory allocated: 11686MB
+total cuda memory allocated: 11714MB
+total cuda memory allocated: 11734MB
+total cuda memory allocated: 11754MB
+total cuda memory allocated: 11774MB
+total cuda memory allocated: 11792MB
+total cuda memory allocated: 11810MB
+total cuda memory allocated: 11828MB
+total cuda memory allocated: 11846MB
+total cuda memory allocated: 11888MB
+total cuda memory allocated: 11916MB
+total cuda memory allocated: 11936MB
+total cuda memory allocated: 11956MB
+total cuda memory allocated: 11976MB
+total cuda memory allocated: 11994MB
+total cuda memory allocated: 12012MB
+total cuda memory allocated: 12030MB
+total cuda memory allocated: 12048MB
+total cuda memory allocated: 12090MB
+total cuda memory allocated: 12118MB
+total cuda memory allocated: 12138MB
+total cuda memory allocated: 12158MB
+total cuda memory allocated: 12178MB
+total cuda memory allocated: 12196MB
+total cuda memory allocated: 12214MB
+total cuda memory allocated: 12232MB
+total cuda memory allocated: 12250MB
+total cuda memory allocated: 12292MB
+total cuda memory allocated: 12320MB
+total cuda memory allocated: 12340MB
+total cuda memory allocated: 12360MB
+total cuda memory allocated: 12380MB
+total cuda memory allocated: 12398MB
+total cuda memory allocated: 12416MB
+total cuda memory allocated: 12434MB
+total cuda memory allocated: 12452MB
+total cuda memory allocated: 12494MB
+total cuda memory allocated: 12522MB
+total cuda memory allocated: 12542MB
+total cuda memory allocated: 12562MB
+total cuda memory allocated: 12582MB
+total cuda memory allocated: 12600MB
+total cuda memory allocated: 12618MB
+total cuda memory allocated: 12636MB
+total cuda memory allocated: 12654MB
+total cuda memory allocated: 12696MB
+total cuda memory allocated: 12724MB
+total cuda memory allocated: 12744MB
+total cuda memory allocated: 12764MB
+total cuda memory allocated: 12784MB
+total cuda memory allocated: 12802MB
+total cuda memory allocated: 12820MB
+total cuda memory allocated: 12838MB
+total cuda memory allocated: 12856MB
+total cuda memory allocated: 12898MB
+total cuda memory allocated: 12926MB
+total cuda memory allocated: 12946MB
+total cuda memory allocated: 12966MB
+total cuda memory allocated: 12986MB
+total cuda memory allocated: 13004MB
+total cuda memory allocated: 13022MB
+total cuda memory allocated: 13040MB
+total cuda memory allocated: 13058MB
+total cuda memory allocated: 13100MB
+total cuda memory allocated: 13128MB
+total cuda memory allocated: 13148MB
+total cuda memory allocated: 13168MB
+total cuda memory allocated: 13188MB
+total cuda memory allocated: 13206MB
+total cuda memory allocated: 13224MB
+total cuda memory allocated: 13242MB
+total cuda memory allocated: 13244MB
+total cuda memory allocated: 13262MB
+total cuda memory allocated: 13304MB
+total cuda memory allocated: 13332MB
+total cuda memory allocated: 13352MB
+total cuda memory allocated: 13372MB
+total cuda memory allocated: 13392MB
+total cuda memory allocated: 13410MB
+total cuda memory allocated: 13428MB
+total cuda memory allocated: 13446MB
+total cuda memory allocated: 13464MB
+total cuda memory allocated: 13506MB
+total cuda memory allocated: 13534MB
+total cuda memory allocated: 13554MB
+total cuda memory allocated: 13574MB
+total cuda memory allocated: 13594MB
+total cuda memory allocated: 13612MB
+total cuda memory allocated: 13630MB
+total cuda memory allocated: 13648MB
+total cuda memory allocated: 13666MB
+total cuda memory allocated: 13708MB
+total cuda memory allocated: 13736MB
+total cuda memory allocated: 13756MB
+total cuda memory allocated: 13776MB
+total cuda memory allocated: 13796MB
+total cuda memory allocated: 13814MB
+total cuda memory allocated: 13832MB
+total cuda memory allocated: 13850MB
+total cuda memory allocated: 13868MB
+total cuda memory allocated: 13896MB
+total cuda memory allocated: 13924MB
+total cuda memory allocated: 13944MB
+total cuda memory allocated: 13964MB
+total cuda memory allocated: 13982MB
+total cuda memory allocated: 14000MB
+total cuda memory allocated: 14018MB
+total cuda memory allocated: 14036MB
+total cuda memory allocated: 14064MB
+total cuda memory allocated: 14092MB
+total cuda memory allocated: 14112MB
+total cuda memory allocated: 14132MB
+total cuda memory allocated: 14150MB
+total cuda memory allocated: 14168MB
+total cuda memory allocated: 14186MB
+total cuda memory allocated: 14204MB
+total cuda memory allocated: 14232MB
+total cuda memory allocated: 14260MB
+total cuda memory allocated: 14280MB
+total cuda memory allocated: 14300MB
+total cuda memory allocated: 14318MB
+total cuda memory allocated: 14336MB
+total cuda memory allocated: 14354MB
+total cuda memory allocated: 14372MB
+total cuda memory allocated: 14400MB
+total cuda memory allocated: 14428MB
+total cuda memory allocated: 14448MB
+total cuda memory allocated: 14468MB
+total cuda memory allocated: 14486MB
+total cuda memory allocated: 14504MB
+total cuda memory allocated: 14522MB
+total cuda memory allocated: 14540MB
+total cuda memory allocated: 14568MB
+total cuda memory allocated: 14596MB
+total cuda memory allocated: 14616MB
+total cuda memory allocated: 14636MB
+total cuda memory allocated: 14654MB
+total cuda memory allocated: 14672MB
+total cuda memory allocated: 14690MB
+total cuda memory allocated: 14708MB
+total cuda memory allocated: 14736MB
+total cuda memory allocated: 14764MB
+total cuda memory allocated: 14784MB
+total cuda memory allocated: 14804MB
+total cuda memory allocated: 14822MB
+total cuda memory allocated: 14840MB
+total cuda memory allocated: 14858MB
+total cuda memory allocated: 14876MB
+total cuda memory allocated: 14904MB
+total cuda memory allocated: 14932MB
+total cuda memory allocated: 14952MB
+total cuda memory allocated: 14972MB
+total cuda memory allocated: 14990MB
+total cuda memory allocated: 15008MB
+total cuda memory allocated: 15026MB
+total cuda memory allocated: 15044MB
+total cuda memory allocated:[32mINFO[0m 11-26 15:25:33 [diffusion_sd3.py:153] Pipeline initialized successfully
+[32mINFO[0m 11-26 15:25:33 [diffusion_sd3.py:178] Loaded 10000 requests from vidprom.txt
+[32mINFO[0m 11-26 15:25:33 [diffusion_sd3.py:297] Starting to process 10000 requests (batch_size=1)...
+[32mINFO[0m 11-26 15:25:33 [diffusion_sd3.py:194] Processing batch ['req1']: 1 request(s)
+ 15072MB
+total cuda memory allocated: 15100MB
+total cuda memory allocated: 15120MB
+total cuda memory allocated: 15140MB
+total cuda memory allocated: 15158MB
+total cuda memory allocated: 15176MB
+total cuda memory allocated: 15194MB
+total cuda memory allocated: 15212MB
+total cuda memory allocated: 15240MB
+total cuda memory allocated: 15268MB
+total cuda memory allocated: 15288MB
+total cuda memory allocated: 15308MB
+total cuda memory allocated: 15326MB
+total cuda memory allocated: 15344MB
+total cuda memory allocated: 15362MB
+total cuda memory allocated: 15380MB
+total cuda memory allocated: 15408MB
+total cuda memory allocated: 15436MB
+total cuda memory allocated: 15456MB
+total cuda memory allocated: 15476MB
+total cuda memory allocated: 15494MB
+total cuda memory allocated: 15512MB
+total cuda memory allocated: 15530MB
+total cuda memory allocated: 15548MB
+total cuda memory allocated: 15576MB
+total cuda memory allocated: 15596MB
+total cuda memory allocated: 15616MB
+total cuda memory allocated: 15634MB
+total cuda memory allocated: 15652MB
+total cuda memory allocated: 15672MB
+total cuda memory allocated: 15674MB
+total cuda memory allocated: 15694MB
+total cuda memory allocated: 15714MB
+total cuda memory allocated: 15716MB
+total cuda memory allocated: 15736MB
+total cuda memory allocated: 15738MB
+total cuda memory allocated: 15758MB
+total cuda memory allocated: 15778MB
+total cuda memory allocated: 15798MB
+total cuda memory allocated: 15800MB
+total cuda memory allocated: 15802MB
+total cuda memory allocated: 15822MB
+total cuda memory allocated: 15824MB
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_WRAPPER: Getting cuMemAlloc
+cuGetProcAddress_WRAPPER: Getting cuMemFree
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_WRAPPER: Getting cuMemAlloc
+cuGetProcAddress_WRAPPER: Getting cuMemFree
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+total cuda memory allocated: 15824MB
+total cuda memory allocated: 15824MB
+total cuda memory allocated: 15832MB
+total cuda memory allocated: 15852MB
+total cuda memory allocated: 15854MB
+total cuda memory allocated: 15856MB
+total cuda memory allocated: 15858MB
+total cuda memory allocated: 15860MB
+total cuda memory allocated: 15880MB
+total cuda memory allocated: 15900MB
+total cuda memory allocated: 15916MB
+total cuda memory allocated: 15932MB
+total cuda memory allocated: 15934MB
+total cuda memory allocated: 15958MB
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_WRAPPER: Getting cuMemAlloc
+cuGetProcAddress_WRAPPER: Getting cuMemFree
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+total cuda memory allocated: 15958MB
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_v2_WRAPPER: Getting cuGetProcAddress
+cuGetProcAddress_WRAPPER: Getting cuMemAlloc
+cuGetProcAddress_WRAPPER: Getting cuMemFree
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuMemAllocAsync
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+cuGetProcAddress_WRAPPER: Getting cuLaunchKernel
+total cuda memory allocated: 15982MB
+total cuda memory allocated: 16006MB
+total cuda memory allocated: 16030MB
+total cuda memory allocated: 16054MB
+total cuda memory allocated: 16078MB
+total cuda memory allocated: 16126MB
+total cuda memory allocated: 16174MB
+total cuda memory allocated: 16222MB
+total cuda memory allocated: 16248MB
+total cuda memory allocated: 16274MB
+total cuda memory allocated:[32mINFO[0m 11-26 15:25:38 [diffusion_sd3.py:230] Completed batch ['req1'] in 5.64s
+[32mINFO[0m 11-26 15:25:38 [diffusion_sd3.py:194] Processing batch ['req2']: 1 request(s)
+BE workload is ready
+[32mINFO[0m 11-26 15:25:43 [diffusion_sd3.py:230] Completed batch ['req2'] in 4.90s
+[32mINFO[0m 11-26 15:25:43 [diffusion_sd3.py:194] Processing batch ['req3']: 1 request(s)
+[32mINFO[0m 11-26 15:25:48 [diffusion_sd3.py:230] Completed batch ['req3'] in 4.91s
+[32mINFO[0m 11-26 15:25:48 [diffusion_sd3.py:194] Processing batch ['req4']: 1 request(s)
+[32mINFO[0m 11-26 15:25:53 [diffusion_sd3.py:230] Completed batch ['req4'] in 4.94s
+[32mINFO[0m 11-26 15:25:53 [diffusion_sd3.py:194] Processing batch ['req5']: 1 request(s)
+[32mINFO[0m 11-26 15:25:58 [diffusion_sd3.py:230] Completed batch ['req5'] in 4.95s
+[32mINFO[0m 11-26 15:25:58 [diffusion_sd3.py:194] Processing batch ['req6']: 1 request(s)
+[32mINFO[0m 11-26 15:26:03 [diffusion_sd3.py:230] Completed batch ['req6'] in 4.97s
+[32mINFO[0m 11-26 15:26:03 [diffusion_sd3.py:194] Processing batch ['req7']: 1 request(s)
+[32mINFO[0m 11-26 15:26:08 [diffusion_sd3.py:230] Completed batch ['req7'] in 5.01s
+[32mINFO[0m 11-26 15:26:08 [diffusion_sd3.py:194] Processing batch ['req8']: 1 request(s)
+[32mINFO[0m 11-26 15:26:13 [diffusion_sd3.py:230] Completed batch ['req8'] in 5.02s
+[32mINFO[0m 11-26 15:26:13 [diffusion_sd3.py:194] Processing batch ['req9']: 1 request(s)
+[32mINFO[0m 11-26 15:26:18 [diffusion_sd3.py:230] Completed batch ['req9'] in 5.03s
+[32mINFO[0m 11-26 15:26:18 [diffusion_sd3.py:194] Processing batch ['req10']: 1 request(s)
+[32mINFO[0m 11-26 15:26:23 [diffusion_sd3.py:230] Completed batch ['req10'] in 5.04s
+[32mINFO[0m 11-26 15:26:23 [diffusion_sd3.py:194] Processing batch ['req11']: 1 request(s)
+[32mINFO[0m 11-26 15:26:28 [diffusion_sd3.py:230] Completed batch ['req11'] in 5.06s
+[32mINFO[0m 11-26 15:26:28 [diffusion_sd3.py:194] Processing batch ['req12']: 1 request(s)
+[32mINFO[0m 11-26 15:26:33 [diffusion_sd3.py:230] Completed batch ['req12'] in 5.08s
+[32mINFO[0m 11-26 15:26:33 [diffusion_sd3.py:194] Processing batch ['req13']: 1 request(s)
+[32mINFO[0m 11-26 15:26:38 [diffusion_sd3.py:230] Completed batch ['req13'] in 5.09s
+[32mINFO[0m 11-26 15:26:38 [diffusion_sd3.py:194] Processing batch ['req14']: 1 request(s)
+[32mINFO[0m 11-26 15:26:43 [diffusion_sd3.py:230] Completed batch ['req14'] in 5.10s
+[32mINFO[0m 11-26 15:26:43 [diffusion_sd3.py:194] Processing batch ['req15']: 1 request(s)
+[32mINFO[0m 11-26 15:26:48 [diffusion_sd3.py:230] Completed batch ['req15'] in 5.10s
+[32mINFO[0m 11-26 15:26:48 [diffusion_sd3.py:194] Processing batch ['req16']: 1 request(s)
+[32mINFO[0m 11-26 15:26:53 [diffusion_sd3.py:230] Completed batch ['req16'] in 5.13s
+[32mINFO[0m 11-26 15:26:53 [diffusion_sd3.py:194] Processing batch ['req17']: 1 request(s)
+[32mINFO[0m 11-26 15:26:59 [diffusion_sd3.py:230] Completed batch ['req17'] in 5.12s
+[32mINFO[0m 11-26 15:26:59 [diffusion_sd3.py:194] Processing batch ['req18']: 1 request(s)
+[32mINFO[0m 11-26 15:27:04 [diffusion_sd3.py:230] Completed batch ['req18'] in 5.12s
+[32mINFO[0m 11-26 15:27:04 [diffusion_sd3.py:194] Processing batch ['req19']: 1 request(s)
+Token indices sequence length is longer than the specified maximum sequence length for this model (84 > 77). Running this sequence through the model will result in indexing errors
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['5 0 d, nighttime.**']
+Token indices sequence length is longer than the specified maximum sequence length for this model (84 > 77). Running this sequence through the model will result in indexing errors
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['5 0 d, nighttime.**']
+[32mINFO[0m 11-26 15:27:09 [diffusion_sd3.py:230] Completed batch ['req19'] in 5.12s
+[32mINFO[0m 11-26 15:27:09 [diffusion_sd3.py:194] Processing batch ['req20']: 1 request(s)
+[32mINFO[0m 11-26 15:27:14 [diffusion_sd3.py:230] Completed batch ['req20'] in 5.13s
+[32mINFO[0m 11-26 15:27:14 [diffusion_sd3.py:194] Processing batch ['req21']: 1 request(s)
+[32mINFO[0m 11-26 15:27:19 [diffusion_sd3.py:230] Completed batch ['req21'] in 5.14s
+[32mINFO[0m 11-26 15:27:19 [diffusion_sd3.py:194] Processing batch ['req22']: 1 request(s)
+[32mINFO[0m 11-26 15:27:24 [diffusion_sd3.py:230] Completed batch ['req22'] in 5.15s
+[32mINFO[0m 11-26 15:27:24 [diffusion_sd3.py:194] Processing batch ['req23']: 1 request(s)
+[32mINFO[0m 11-26 15:27:29 [diffusion_sd3.py:230] Completed batch ['req23'] in 5.16s
+[32mINFO[0m 11-26 15:27:29 [diffusion_sd3.py:194] Processing batch ['req24']: 1 request(s)
+[32mINFO[0m 11-26 15:27:35 [diffusion_sd3.py:230] Completed batch ['req24'] in 5.16s
+[32mINFO[0m 11-26 15:27:35 [diffusion_sd3.py:194] Processing batch ['req25']: 1 request(s)
+[32mINFO[0m 11-26 15:27:40 [diffusion_sd3.py:230] Completed batch ['req25'] in 5.15s
+[32mINFO[0m 11-26 15:27:40 [diffusion_sd3.py:194] Processing batch ['req26']: 1 request(s)
+[32mINFO[0m 11-26 15:27:45 [diffusion_sd3.py:230] Completed batch ['req26'] in 5.17s
+[32mINFO[0m 11-26 15:27:45 [diffusion_sd3.py:194] Processing batch ['req27']: 1 request(s)
+[32mINFO[0m 11-26 15:27:50 [diffusion_sd3.py:230] Completed batch ['req27'] in 5.18s
+[32mINFO[0m 11-26 15:27:50 [diffusion_sd3.py:194] Processing batch ['req28']: 1 request(s)
+[32mINFO[0m 11-26 15:27:55 [diffusion_sd3.py:230] Completed batch ['req28'] in 5.16s
+[32mINFO[0m 11-26 15:27:55 [diffusion_sd3.py:194] Processing batch ['req29']: 1 request(s)
+[32mINFO[0m 11-26 15:28:00 [diffusion_sd3.py:230] Completed batch ['req29'] in 5.17s
+[32mINFO[0m 11-26 15:28:00 [diffusion_sd3.py:194] Processing batch ['req30']: 1 request(s)
+[32mINFO[0m 11-26 15:28:06 [diffusion_sd3.py:230] Completed batch ['req30'] in 5.16s
+[32mINFO[0m 11-26 15:28:06 [diffusion_sd3.py:194] Processing batch ['req31']: 1 request(s)
+[32mINFO[0m 11-26 15:28:11 [diffusion_sd3.py:230] Completed batch ['req31'] in 5.16s
+[32mINFO[0m 11-26 15:28:11 [diffusion_sd3.py:194] Processing batch ['req32']: 1 request(s)
+[32mINFO[0m 11-26 15:28:16 [diffusion_sd3.py:230] Completed batch ['req32'] in 5.15s
+[32mINFO[0m 11-26 15:28:16 [diffusion_sd3.py:194] Processing batch ['req33']: 1 request(s)
+[32mINFO[0m 11-26 15:28:21 [diffusion_sd3.py:230] Completed batch ['req33'] in 5.17s
+[32mINFO[0m 11-26 15:28:21 [diffusion_sd3.py:194] Processing batch ['req34']: 1 request(s)
+[32mINFO[0m 11-26 15:28:26 [diffusion_sd3.py:230] Completed batch ['req34'] in 5.12s
+[32mINFO[0m 11-26 15:28:26 [diffusion_sd3.py:194] Processing batch ['req35']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['# 3 9 ; s growth and dedication, extremely sharp, high resolution, perfectly detail, 1 0 k']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['# 3 9 ; s growth and dedication, extremely sharp, high resolution, perfectly detail, 1 0 k']
+[32mINFO[0m 11-26 15:28:31 [diffusion_sd3.py:230] Completed batch ['req35'] in 5.15s
+[32mINFO[0m 11-26 15:28:31 [diffusion_sd3.py:194] Processing batch ['req36']: 1 request(s)
+[32mINFO[0m 11-26 15:28:36 [diffusion_sd3.py:230] Completed batch ['req36'] in 5.14s
+[32mINFO[0m 11-26 15:28:36 [diffusion_sd3.py:194] Processing batch ['req37']: 1 request(s)
+[32mINFO[0m 11-26 15:28:42 [diffusion_sd3.py:230] Completed batch ['req37'] in 5.15s
+[32mINFO[0m 11-26 15:28:42 [diffusion_sd3.py:194] Processing batch ['req38']: 1 request(s)
+[32mINFO[0m 11-26 15:28:47 [diffusion_sd3.py:230] Completed batch ['req38'] in 5.12s
+[32mINFO[0m 11-26 15:28:47 [diffusion_sd3.py:194] Processing batch ['req39']: 1 request(s)
+[32mINFO[0m 11-26 15:28:52 [diffusion_sd3.py:230] Completed batch ['req39'] in 5.11s
+[32mINFO[0m 11-26 15:28:52 [diffusion_sd3.py:194] Processing batch ['req40']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['connected limbs, malformed hands, blurry ”']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['connected limbs, malformed hands, blurry ”']
+[32mINFO[0m 11-26 15:28:57 [diffusion_sd3.py:230] Completed batch ['req40'] in 5.14s
+[32mINFO[0m 11-26 15:28:57 [diffusion_sd3.py:194] Processing batch ['req41']: 1 request(s)
+[32mINFO[0m 11-26 15:29:02 [diffusion_sd3.py:230] Completed batch ['req41'] in 5.13s
+[32mINFO[0m 11-26 15:29:02 [diffusion_sd3.py:194] Processing batch ['req42']: 1 request(s)
+[32mINFO[0m 11-26 15:29:07 [diffusion_sd3.py:230] Completed batch ['req42'] in 5.13s
+[32mINFO[0m 11-26 15:29:07 [diffusion_sd3.py:194] Processing batch ['req43']: 1 request(s)
+[32mINFO[0m 11-26 15:29:12 [diffusion_sd3.py:230] Completed batch ['req43'] in 5.11s
+[32mINFO[0m 11-26 15:29:12 [diffusion_sd3.py:194] Processing batch ['req44']: 1 request(s)
+[32mINFO[0m 11-26 15:29:17 [diffusion_sd3.py:230] Completed batch ['req44'] in 5.14s
+[32mINFO[0m 11-26 15:29:17 [diffusion_sd3.py:194] Processing batch ['req45']: 1 request(s)
+[32mINFO[0m 11-26 15:29:23 [diffusion_sd3.py:230] Completed batch ['req45'] in 5.14s
+[32mINFO[0m 11-26 15:29:23 [diffusion_sd3.py:194] Processing batch ['req46']: 1 request(s)
+[32mINFO[0m 11-26 15:29:28 [diffusion_sd3.py:230] Completed batch ['req46'] in 5.11s
+[32mINFO[0m 11-26 15:29:28 [diffusion_sd3.py:194] Processing batch ['req47']: 1 request(s)
+[32mINFO[0m 11-26 15:29:33 [diffusion_sd3.py:230] Completed batch ['req47'] in 5.12s
+[32mINFO[0m 11-26 15:29:33 [diffusion_sd3.py:194] Processing batch ['req48']: 1 request(s)
+[32mINFO[0m 11-26 15:29:38 [diffusion_sd3.py:230] Completed batch ['req48'] in 5.14s
+[32mINFO[0m 11-26 15:29:38 [diffusion_sd3.py:194] Processing batch ['req49']: 1 request(s)
+[32mINFO[0m 11-26 15:29:43 [diffusion_sd3.py:230] Completed batch ['req49'] in 5.12s
+[32mINFO[0m 11-26 15:29:43 [diffusion_sd3.py:194] Processing batch ['req50']: 1 request(s)
+[32mINFO[0m 11-26 15:29:48 [diffusion_sd3.py:230] Completed batch ['req50'] in 5.12s
+[32mINFO[0m 11-26 15:29:48 [diffusion_sd3.py:194] Processing batch ['req51']: 1 request(s)
+[32mINFO[0m 11-26 15:29:53 [diffusion_sd3.py:230] Completed batch ['req51'] in 5.13s
+[32mINFO[0m 11-26 15:29:53 [diffusion_sd3.py:194] Processing batch ['req52']: 1 request(s)
+[32mINFO[0m 11-26 15:29:58 [diffusion_sd3.py:230] Completed batch ['req52'] in 5.13s
+[32mINFO[0m 11-26 15:29:58 [diffusion_sd3.py:194] Processing batch ['req53']: 1 request(s)
+[32mINFO[0m 11-26 15:30:04 [diffusion_sd3.py:230] Completed batch ['req53'] in 5.12s
+[32mINFO[0m 11-26 15:30:04 [diffusion_sd3.py:194] Processing batch ['req54']: 1 request(s)
+[32mINFO[0m 11-26 15:30:09 [diffusion_sd3.py:230] Completed batch ['req54'] in 5.12s
+[32mINFO[0m 11-26 15:30:09 [diffusion_sd3.py:194] Processing batch ['req55']: 1 request(s)
+[32mINFO[0m 11-26 15:30:14 [diffusion_sd3.py:230] Completed batch ['req55'] in 5.10s
+[32mINFO[0m 11-26 15:30:14 [diffusion_sd3.py:194] Processing batch ['req56']: 1 request(s)
+[32mINFO[0m 11-26 15:30:19 [diffusion_sd3.py:230] Completed batch ['req56'] in 5.13s
+[32mINFO[0m 11-26 15:30:19 [diffusion_sd3.py:194] Processing batch ['req57']: 1 request(s)
+[32mINFO[0m 11-26 15:30:24 [diffusion_sd3.py:230] Completed batch ['req57'] in 5.11s
+[32mINFO[0m 11-26 15:30:24 [diffusion_sd3.py:194] Processing batch ['req58']: 1 request(s)
+[32mINFO[0m 11-26 15:30:29 [diffusion_sd3.py:230] Completed batch ['req58'] in 5.12s
+[32mINFO[0m 11-26 15:30:29 [diffusion_sd3.py:194] Processing batch ['req59']: 1 request(s)
+[32mINFO[0m 11-26 15:30:34 [diffusion_sd3.py:230] Completed batch ['req59'] in 5.12s
+[32mINFO[0m 11-26 15:30:34 [diffusion_sd3.py:194] Processing batch ['req60']: 1 request(s)
+[32mINFO[0m 11-26 15:30:39 [diffusion_sd3.py:230] Completed batch ['req60'] in 5.11s
+[32mINFO[0m 11-26 15:30:39 [diffusion_sd3.py:194] Processing batch ['req61']: 1 request(s)
+[32mINFO[0m 11-26 15:30:45 [diffusion_sd3.py:230] Completed batch ['req61'] in 5.13s
+[32mINFO[0m 11-26 15:30:45 [diffusion_sd3.py:194] Processing batch ['req62']: 1 request(s)
+[32mINFO[0m 11-26 15:30:50 [diffusion_sd3.py:230] Completed batch ['req62'] in 5.11s
+[32mINFO[0m 11-26 15:30:50 [diffusion_sd3.py:194] Processing batch ['req63']: 1 request(s)
+[32mINFO[0m 11-26 15:30:55 [diffusion_sd3.py:230] Completed batch ['req63'] in 5.13s
+[32mINFO[0m 11-26 15:30:55 [diffusion_sd3.py:194] Processing batch ['req64']: 1 request(s)
+[32mINFO[0m 11-26 15:31:00 [diffusion_sd3.py:230] Completed batch ['req64'] in 5.11s
+[32mINFO[0m 11-26 15:31:00 [diffusion_sd3.py:194] Processing batch ['req65']: 1 request(s)
+[32mINFO[0m 11-26 15:31:05 [diffusion_sd3.py:230] Completed batch ['req65'] in 5.11s
+[32mINFO[0m 11-26 15:31:05 [diffusion_sd3.py:194] Processing batch ['req66']: 1 request(s)
+[32mINFO[0m 11-26 15:31:10 [diffusion_sd3.py:230] Completed batch ['req66'] in 5.12s
+[32mINFO[0m 11-26 15:31:10 [diffusion_sd3.py:194] Processing batch ['req67']: 1 request(s)
+[32mINFO[0m 11-26 15:31:15 [diffusion_sd3.py:230] Completed batch ['req67'] in 5.13s
+[32mINFO[0m 11-26 15:31:15 [diffusion_sd3.py:194] Processing batch ['req68']: 1 request(s)
+[32mINFO[0m 11-26 15:31:20 [diffusion_sd3.py:230] Completed batch ['req68'] in 5.12s
+[32mINFO[0m 11-26 15:31:20 [diffusion_sd3.py:194] Processing batch ['req69']: 1 request(s)
+[32mINFO[0m 11-26 15:31:25 [diffusion_sd3.py:230] Completed batch ['req69'] in 5.12s
+[32mINFO[0m 11-26 15:31:25 [diffusion_sd3.py:194] Processing batch ['req70']: 1 request(s)
+[32mINFO[0m 11-26 15:31:31 [diffusion_sd3.py:230] Completed batch ['req70'] in 5.11s
+[32mINFO[0m 11-26 15:31:31 [diffusion_sd3.py:194] Processing batch ['req71']: 1 request(s)
+[32mINFO[0m 11-26 15:31:36 [diffusion_sd3.py:230] Completed batch ['req71'] in 5.11s
+[32mINFO[0m 11-26 15:31:36 [diffusion_sd3.py:194] Processing batch ['req72']: 1 request(s)
+[32mINFO[0m 11-26 15:31:41 [diffusion_sd3.py:230] Completed batch ['req72'] in 5.13s
+[32mINFO[0m 11-26 15:31:41 [diffusion_sd3.py:194] Processing batch ['req73']: 1 request(s)
+[32mINFO[0m 11-26 15:31:46 [diffusion_sd3.py:230] Completed batch ['req73'] in 5.12s
+[32mINFO[0m 11-26 15:31:46 [diffusion_sd3.py:194] Processing batch ['req74']: 1 request(s)
+[32mINFO[0m 11-26 15:31:51 [diffusion_sd3.py:230] Completed batch ['req74'] in 5.12s
+[32mINFO[0m 11-26 15:31:51 [diffusion_sd3.py:194] Processing batch ['req75']: 1 request(s)
+[32mINFO[0m 11-26 15:31:56 [diffusion_sd3.py:230] Completed batch ['req75'] in 5.10s
+[32mINFO[0m 11-26 15:31:56 [diffusion_sd3.py:194] Processing batch ['req76']: 1 request(s)
+[32mINFO[0m 11-26 15:32:01 [diffusion_sd3.py:230] Completed batch ['req76'] in 5.11s
+[32mINFO[0m 11-26 15:32:01 [diffusion_sd3.py:194] Processing batch ['req77']: 1 request(s)
+[32mINFO[0m 11-26 15:32:06 [diffusion_sd3.py:230] Completed batch ['req77'] in 5.10s
+[32mINFO[0m 11-26 15:32:06 [diffusion_sd3.py:194] Processing batch ['req78']: 1 request(s)
+[32mINFO[0m 11-26 15:32:11 [diffusion_sd3.py:230] Completed batch ['req78'] in 5.09s
+[32mINFO[0m 11-26 15:32:11 [diffusion_sd3.py:194] Processing batch ['req79']: 1 request(s)
+[32mINFO[0m 11-26 15:32:17 [diffusion_sd3.py:230] Completed batch ['req79'] in 5.12s
+[32mINFO[0m 11-26 15:32:17 [diffusion_sd3.py:194] Processing batch ['req80']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', he reads situations with poker - faced finesse. former casino security, blade &# 3 9 ; s moral code and keen insights into the casino &# 3 9 ; s underbelly set him apart. whether dealing cards or navigating the shadows, blade maverick commands respect and admiration with his enigmatic presence.']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: [', he reads situations with poker - faced finesse. former casino security, blade &# 3 9 ; s moral code and keen insights into the casino &# 3 9 ; s underbelly set him apart. whether dealing cards or navigating the shadows, blade maverick commands respect and admiration with his enigmatic presence.']
+[32mINFO[0m 11-26 15:32:22 [diffusion_sd3.py:230] Completed batch ['req80'] in 5.13s
+[32mINFO[0m 11-26 15:32:22 [diffusion_sd3.py:194] Processing batch ['req81']: 1 request(s)
+[32mINFO[0m 11-26 15:32:27 [diffusion_sd3.py:230] Completed batch ['req81'] in 5.12s
+[32mINFO[0m 11-26 15:32:27 [diffusion_sd3.py:194] Processing batch ['req82']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['liminal, ethereal, dreamlike, foggy, depth of field, 8 k, highly detailed, ultra realistic, - neg morphing, facial morphing, hands morphing, mouth morphing, erratic fluctuation in motion, noisy, bad quality, doll shape, distorted, disfiguring, poorly drawn, blurry, grainy, low resolution, oversaturated, lack of detail, inconsistent lighting - ar 9 : 1 6']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['liminal, ethereal, dreamlike, foggy, depth of field, 8 k, highly detailed, ultra realistic, - neg morphing, facial morphing, hands morphing, mouth morphing, erratic fluctuation in motion, noisy, bad quality, doll shape, distorted, disfiguring, poorly drawn, blurry, grainy, low resolution, oversaturated, lack of detail, inconsistent lighting - ar 9 : 1 6']
+[32mINFO[0m 11-26 15:32:32 [diffusion_sd3.py:230] Completed batch ['req82'] in 5.13s
+[32mINFO[0m 11-26 15:32:32 [diffusion_sd3.py:194] Processing batch ['req83']: 1 request(s)
+[32mINFO[0m 11-26 15:32:37 [diffusion_sd3.py:230] Completed batch ['req83'] in 5.10s
+[32mINFO[0m 11-26 15:32:37 [diffusion_sd3.py:194] Processing batch ['req84']: 1 request(s)
+[32mINFO[0m 11-26 15:32:42 [diffusion_sd3.py:230] Completed batch ['req84'] in 5.10s
+[32mINFO[0m 11-26 15:32:42 [diffusion_sd3.py:194] Processing batch ['req85']: 1 request(s)
+[32mINFO[0m 11-26 15:32:47 [diffusion_sd3.py:230] Completed batch ['req85'] in 5.11s
+[32mINFO[0m 11-26 15:32:47 [diffusion_sd3.py:194] Processing batch ['req86']: 1 request(s)
+[32mINFO[0m 11-26 15:32:52 [diffusion_sd3.py:230] Completed batch ['req86'] in 5.12s
+[32mINFO[0m 11-26 15:32:52 [diffusion_sd3.py:194] Processing batch ['req87']: 1 request(s)
+[32mINFO[0m 11-26 15:32:57 [diffusion_sd3.py:230] Completed batch ['req87'] in 5.08s
+[32mINFO[0m 11-26 15:32:57 [diffusion_sd3.py:194] Processing batch ['req88']: 1 request(s)
+[32mINFO[0m 11-26 15:33:03 [diffusion_sd3.py:230] Completed batch ['req88'] in 5.10s
+[32mINFO[0m 11-26 15:33:03 [diffusion_sd3.py:194] Processing batch ['req89']: 1 request(s)
+[32mINFO[0m 11-26 15:33:08 [diffusion_sd3.py:230] Completed batch ['req89'] in 5.11s
+[32mINFO[0m 11-26 15:33:08 [diffusion_sd3.py:194] Processing batch ['req90']: 1 request(s)
+[32mINFO[0m 11-26 15:33:13 [diffusion_sd3.py:230] Completed batch ['req90'] in 5.10s
+[32mINFO[0m 11-26 15:33:13 [diffusion_sd3.py:194] Processing batch ['req91']: 1 request(s)
+[32mINFO[0m 11-26 15:33:18 [diffusion_sd3.py:230] Completed batch ['req91'] in 5.13s
+[32mINFO[0m 11-26 15:33:18 [diffusion_sd3.py:194] Processing batch ['req92']: 1 request(s)
+[32mINFO[0m 11-26 15:33:23 [diffusion_sd3.py:230] Completed batch ['req92'] in 5.11s
+[32mINFO[0m 11-26 15:33:23 [diffusion_sd3.py:194] Processing batch ['req93']: 1 request(s)
+[32mINFO[0m 11-26 15:33:28 [diffusion_sd3.py:230] Completed batch ['req93'] in 5.11s
+[32mINFO[0m 11-26 15:33:28 [diffusion_sd3.py:194] Processing batch ['req94']: 1 request(s)
+[32mINFO[0m 11-26 15:33:33 [diffusion_sd3.py:230] Completed batch ['req94'] in 5.11s
+[32mINFO[0m 11-26 15:33:33 [diffusion_sd3.py:194] Processing batch ['req95']: 1 request(s)
+[32mINFO[0m 11-26 15:33:38 [diffusion_sd3.py:230] Completed batch ['req95'] in 5.10s
+[32mINFO[0m 11-26 15:33:38 [diffusion_sd3.py:194] Processing batch ['req96']: 1 request(s)
+[32mINFO[0m 11-26 15:33:43 [diffusion_sd3.py:230] Completed batch ['req96'] in 5.09s
+[32mINFO[0m 11-26 15:33:43 [diffusion_sd3.py:194] Processing batch ['req97']: 1 request(s)
+[32mINFO[0m 11-26 15:33:49 [diffusion_sd3.py:230] Completed batch ['req97'] in 5.10s
+[32mINFO[0m 11-26 15:33:49 [diffusion_sd3.py:194] Processing batch ['req98']: 1 request(s)
+[32mINFO[0m 11-26 15:33:54 [diffusion_sd3.py:230] Completed batch ['req98'] in 5.11s
+[32mINFO[0m 11-26 15:33:54 [diffusion_sd3.py:194] Processing batch ['req99']: 1 request(s)
+[32mINFO[0m 11-26 15:33:59 [diffusion_sd3.py:230] Completed batch ['req99'] in 5.12s
+[32mINFO[0m 11-26 15:33:59 [diffusion_sd3.py:194] Processing batch ['req100']: 1 request(s)
+[32mINFO[0m 11-26 15:34:04 [diffusion_sd3.py:230] Completed batch ['req100'] in 5.12s
+[32mINFO[0m 11-26 15:34:04 [diffusion_sd3.py:194] Processing batch ['req101']: 1 request(s)
+[32mINFO[0m 11-26 15:34:09 [diffusion_sd3.py:230] Completed batch ['req101'] in 5.10s
+[32mINFO[0m 11-26 15:34:09 [diffusion_sd3.py:194] Processing batch ['req102']: 1 request(s)
+[32mINFO[0m 11-26 15:34:14 [diffusion_sd3.py:230] Completed batch ['req102'] in 5.12s
+[32mINFO[0m 11-26 15:34:14 [diffusion_sd3.py:194] Processing batch ['req103']: 1 request(s)
+[32mINFO[0m 11-26 15:34:19 [diffusion_sd3.py:230] Completed batch ['req103'] in 5.11s
+[32mINFO[0m 11-26 15:34:19 [diffusion_sd3.py:194] Processing batch ['req104']: 1 request(s)
+[32mINFO[0m 11-26 15:34:24 [diffusion_sd3.py:230] Completed batch ['req104'] in 5.12s
+[32mINFO[0m 11-26 15:34:24 [diffusion_sd3.py:194] Processing batch ['req105']: 1 request(s)
+[32mINFO[0m 11-26 15:34:29 [diffusion_sd3.py:230] Completed batch ['req105'] in 5.12s
+[32mINFO[0m 11-26 15:34:29 [diffusion_sd3.py:194] Processing batch ['req106']: 1 request(s)
+[32mINFO[0m 11-26 15:34:35 [diffusion_sd3.py:230] Completed batch ['req106'] in 5.10s
+[32mINFO[0m 11-26 15:34:35 [diffusion_sd3.py:194] Processing batch ['req107']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['no movement, random movements crowd watching the sacrifice at the top of the pyramid, noisy, deformed, distorted, facial changes, low quality, low resolution, cartoon, animation & quot ;']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['no movement, random movements crowd watching the sacrifice at the top of the pyramid, noisy, deformed, distorted, facial changes, low quality, low resolution, cartoon, animation & quot ;']
+[32mINFO[0m 11-26 15:34:40 [diffusion_sd3.py:230] Completed batch ['req107'] in 5.11s
+[32mINFO[0m 11-26 15:34:40 [diffusion_sd3.py:194] Processing batch ['req108']: 1 request(s)
+[32mINFO[0m 11-26 15:34:45 [diffusion_sd3.py:230] Completed batch ['req108'] in 5.10s
+[32mINFO[0m 11-26 15:34:45 [diffusion_sd3.py:194] Processing batch ['req109']: 1 request(s)
+[32mINFO[0m 11-26 15:34:50 [diffusion_sd3.py:230] Completed batch ['req109'] in 5.11s
+[32mINFO[0m 11-26 15:34:50 [diffusion_sd3.py:194] Processing batch ['req110']: 1 request(s)
+[32mINFO[0m 11-26 15:34:55 [diffusion_sd3.py:230] Completed batch ['req110'] in 5.11s
+[32mINFO[0m 11-26 15:34:55 [diffusion_sd3.py:194] Processing batch ['req111']: 1 request(s)
+[32mINFO[0m 11-26 15:35:00 [diffusion_sd3.py:230] Completed batch ['req111'] in 5.13s
+[32mINFO[0m 11-26 15:35:00 [diffusion_sd3.py:194] Processing batch ['req112']: 1 request(s)
+[32mINFO[0m 11-26 15:35:05 [diffusion_sd3.py:230] Completed batch ['req112'] in 5.12s
+[32mINFO[0m 11-26 15:35:05 [diffusion_sd3.py:194] Processing batch ['req113']: 1 request(s)
+[32mINFO[0m 11-26 15:35:10 [diffusion_sd3.py:230] Completed batch ['req113'] in 5.11s
+[32mINFO[0m 11-26 15:35:10 [diffusion_sd3.py:194] Processing batch ['req114']: 1 request(s)
+[32mINFO[0m 11-26 15:35:15 [diffusion_sd3.py:230] Completed batch ['req114'] in 5.11s
+[32mINFO[0m 11-26 15:35:15 [diffusion_sd3.py:194] Processing batch ['req115']: 1 request(s)
+[32mINFO[0m 11-26 15:35:21 [diffusion_sd3.py:230] Completed batch ['req115'] in 5.12s
+[32mINFO[0m 11-26 15:35:21 [diffusion_sd3.py:194] Processing batch ['req116']: 1 request(s)
+[32mINFO[0m 11-26 15:35:26 [diffusion_sd3.py:230] Completed batch ['req116'] in 5.12s
+[32mINFO[0m 11-26 15:35:26 [diffusion_sd3.py:194] Processing batch ['req117']: 1 request(s)
+[32mINFO[0m 11-26 15:35:31 [diffusion_sd3.py:230] Completed batch ['req117'] in 5.10s
+[32mINFO[0m 11-26 15:35:31 [diffusion_sd3.py:194] Processing batch ['req118']: 1 request(s)
+[32mINFO[0m 11-26 15:35:36 [diffusion_sd3.py:230] Completed batch ['req118'] in 5.12s
+[32mINFO[0m 11-26 15:35:36 [diffusion_sd3.py:194] Processing batch ['req119']: 1 request(s)
+[32mINFO[0m 11-26 15:35:41 [diffusion_sd3.py:230] Completed batch ['req119'] in 5.11s
+[32mINFO[0m 11-26 15:35:41 [diffusion_sd3.py:194] Processing batch ['req120']: 1 request(s)
+[32mINFO[0m 11-26 15:35:46 [diffusion_sd3.py:230] Completed batch ['req120'] in 5.11s
+[32mINFO[0m 11-26 15:35:46 [diffusion_sd3.py:194] Processing batch ['req121']: 1 request(s)
+[32mINFO[0m 11-26 15:35:51 [diffusion_sd3.py:230] Completed batch ['req121'] in 5.10s
+[32mINFO[0m 11-26 15:35:51 [diffusion_sd3.py:194] Processing batch ['req122']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['just a few taps, and the kitchen taking the order instantly, without error. stock update in real time, say goodbye to out of stock worries. through detailed data analysis, you can not only optimize your menu, but also gain a deeper understanding of your customers and provide them with more personalized service. when you choose our food management system, you choose efficiency, accuracy and customer satisfaction. let us work together to create a brilliant future for your restaurant. # 1 7 0 3 4 7 2 9 5 2 9 3 7 2 8 5 - fps 2 4']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['just a few taps, and the kitchen taking the order instantly, without error. stock update in real time, say goodbye to out of stock worries. through detailed data analysis, you can not only optimize your menu, but also gain a deeper understanding of your customers and provide them with more personalized service. when you choose our food management system, you choose efficiency, accuracy and customer satisfaction. let us work together to create a brilliant future for your restaurant. # 1 7 0 3 4 7 2 9 5 2 9 3 7 2 8 5 - fps 2 4']
+[32mINFO[0m 11-26 15:35:56 [diffusion_sd3.py:230] Completed batch ['req122'] in 5.13s
+[32mINFO[0m 11-26 15:35:56 [diffusion_sd3.py:194] Processing batch ['req123']: 1 request(s)
+[32mINFO[0m 11-26 15:36:01 [diffusion_sd3.py:230] Completed batch ['req123'] in 5.10s
+[32mINFO[0m 11-26 15:36:01 [diffusion_sd3.py:194] Processing batch ['req124']: 1 request(s)
+[32mINFO[0m 11-26 15:36:07 [diffusion_sd3.py:230] Completed batch ['req124'] in 5.11s
+[32mINFO[0m 11-26 15:36:07 [diffusion_sd3.py:194] Processing batch ['req125']: 1 request(s)
+[32mINFO[0m 11-26 15:36:12 [diffusion_sd3.py:230] Completed batch ['req125'] in 5.12s
+[32mINFO[0m 11-26 15:36:12 [diffusion_sd3.py:194] Processing batch ['req126']: 1 request(s)
+[32mINFO[0m 11-26 15:36:17 [diffusion_sd3.py:230] Completed batch ['req126'] in 5.11s
+[32mINFO[0m 11-26 15:36:17 [diffusion_sd3.py:194] Processing batch ['req127']: 1 request(s)
+[32mINFO[0m 11-26 15:36:22 [diffusion_sd3.py:230] Completed batch ['req127'] in 5.11s
+[32mINFO[0m 11-26 15:36:22 [diffusion_sd3.py:194] Processing batch ['req128']: 1 request(s)
+[32mINFO[0m 11-26 15:36:27 [diffusion_sd3.py:230] Completed batch ['req128'] in 5.12s
+[32mINFO[0m 11-26 15:36:27 [diffusion_sd3.py:194] Processing batch ['req129']: 1 request(s)
+[32mINFO[0m 11-26 15:36:32 [diffusion_sd3.py:230] Completed batch ['req129'] in 5.11s
+[32mINFO[0m 11-26 15:36:32 [diffusion_sd3.py:194] Processing batch ['req130']: 1 request(s)
+[32mINFO[0m 11-26 15:36:37 [diffusion_sd3.py:230] Completed batch ['req130'] in 5.13s
+[32mINFO[0m 11-26 15:36:37 [diffusion_sd3.py:194] Processing batch ['req131']: 1 request(s)
+[32mINFO[0m 11-26 15:36:42 [diffusion_sd3.py:230] Completed batch ['req131'] in 5.10s
+[32mINFO[0m 11-26 15:36:42 [diffusion_sd3.py:194] Processing batch ['req132']: 1 request(s)
+[32mINFO[0m 11-26 15:36:47 [diffusion_sd3.py:230] Completed batch ['req132'] in 5.11s
+[32mINFO[0m 11-26 15:36:47 [diffusion_sd3.py:194] Processing batch ['req133']: 1 request(s)
+[32mINFO[0m 11-26 15:36:53 [diffusion_sd3.py:230] Completed batch ['req133'] in 5.13s
+[32mINFO[0m 11-26 15:36:53 [diffusion_sd3.py:194] Processing batch ['req134']: 1 request(s)
+[32mINFO[0m 11-26 15:36:58 [diffusion_sd3.py:230] Completed batch ['req134'] in 5.12s
+[32mINFO[0m 11-26 15:36:58 [diffusion_sd3.py:194] Processing batch ['req135']: 1 request(s)
+[32mINFO[0m 11-26 15:37:03 [diffusion_sd3.py:230] Completed batch ['req135'] in 5.13s
+[32mINFO[0m 11-26 15:37:03 [diffusion_sd3.py:194] Processing batch ['req136']: 1 request(s)
+[32mINFO[0m 11-26 15:37:08 [diffusion_sd3.py:230] Completed batch ['req136'] in 5.10s
+[32mINFO[0m 11-26 15:37:08 [diffusion_sd3.py:194] Processing batch ['req137']: 1 request(s)
+[32mINFO[0m 11-26 15:37:13 [diffusion_sd3.py:230] Completed batch ['req137'] in 5.12s
+[32mINFO[0m 11-26 15:37:13 [diffusion_sd3.py:194] Processing batch ['req138']: 1 request(s)
+[32mINFO[0m 11-26 15:37:18 [diffusion_sd3.py:230] Completed batch ['req138'] in 5.13s
+[32mINFO[0m 11-26 15:37:18 [diffusion_sd3.py:194] Processing batch ['req139']: 1 request(s)
+[32mINFO[0m 11-26 15:37:23 [diffusion_sd3.py:230] Completed batch ['req139'] in 5.12s
+[32mINFO[0m 11-26 15:37:23 [diffusion_sd3.py:194] Processing batch ['req140']: 1 request(s)
+[32mINFO[0m 11-26 15:37:28 [diffusion_sd3.py:230] Completed batch ['req140'] in 5.11s
+[32mINFO[0m 11-26 15:37:28 [diffusion_sd3.py:194] Processing batch ['req141']: 1 request(s)
+[32mINFO[0m 11-26 15:37:34 [diffusion_sd3.py:230] Completed batch ['req141'] in 5.14s
+[32mINFO[0m 11-26 15:37:34 [diffusion_sd3.py:194] Processing batch ['req142']: 1 request(s)
+[32mINFO[0m 11-26 15:37:39 [diffusion_sd3.py:230] Completed batch ['req142'] in 5.12s
+[32mINFO[0m 11-26 15:37:39 [diffusion_sd3.py:194] Processing batch ['req143']: 1 request(s)
+[32mINFO[0m 11-26 15:37:44 [diffusion_sd3.py:230] Completed batch ['req143'] in 5.13s
+[32mINFO[0m 11-26 15:37:44 [diffusion_sd3.py:194] Processing batch ['req144']: 1 request(s)
+[32mINFO[0m 11-26 15:37:49 [diffusion_sd3.py:230] Completed batch ['req144'] in 5.10s
+[32mINFO[0m 11-26 15:37:49 [diffusion_sd3.py:194] Processing batch ['req145']: 1 request(s)
+[32mINFO[0m 11-26 15:37:54 [diffusion_sd3.py:230] Completed batch ['req145'] in 5.12s
+[32mINFO[0m 11-26 15:37:54 [diffusion_sd3.py:194] Processing batch ['req146']: 1 request(s)
+[32mINFO[0m 11-26 15:37:59 [diffusion_sd3.py:230] Completed batch ['req146'] in 5.11s
+[32mINFO[0m 11-26 15:37:59 [diffusion_sd3.py:194] Processing batch ['req147']: 1 request(s)
+[32mINFO[0m 11-26 15:38:04 [diffusion_sd3.py:230] Completed batch ['req147'] in 5.11s
+[32mINFO[0m 11-26 15:38:04 [diffusion_sd3.py:194] Processing batch ['req148']: 1 request(s)
+[32mINFO[0m 11-26 15:38:09 [diffusion_sd3.py:230] Completed batch ['req148'] in 5.11s
+[32mINFO[0m 11-26 15:38:09 [diffusion_sd3.py:194] Processing batch ['req149']: 1 request(s)
+[32mINFO[0m 11-26 15:38:15 [diffusion_sd3.py:230] Completed batch ['req149'] in 5.13s
+[32mINFO[0m 11-26 15:38:15 [diffusion_sd3.py:194] Processing batch ['req150']: 1 request(s)
+[32mINFO[0m 11-26 15:38:20 [diffusion_sd3.py:230] Completed batch ['req150'] in 5.11s
+[32mINFO[0m 11-26 15:38:20 [diffusion_sd3.py:194] Processing batch ['req151']: 1 request(s)
+[32mINFO[0m 11-26 15:38:25 [diffusion_sd3.py:230] Completed batch ['req151'] in 5.11s
+[32mINFO[0m 11-26 15:38:25 [diffusion_sd3.py:194] Processing batch ['req152']: 1 request(s)
+[32mINFO[0m 11-26 15:38:30 [diffusion_sd3.py:230] Completed batch ['req152'] in 5.12s
+[32mINFO[0m 11-26 15:38:30 [diffusion_sd3.py:194] Processing batch ['req153']: 1 request(s)
+[32mINFO[0m 11-26 15:38:35 [diffusion_sd3.py:230] Completed batch ['req153'] in 5.13s
+[32mINFO[0m 11-26 15:38:35 [diffusion_sd3.py:194] Processing batch ['req154']: 1 request(s)
+[32mINFO[0m 11-26 15:38:40 [diffusion_sd3.py:230] Completed batch ['req154'] in 5.11s
+[32mINFO[0m 11-26 15:38:40 [diffusion_sd3.py:194] Processing batch ['req155']: 1 request(s)
+[32mINFO[0m 11-26 15:38:45 [diffusion_sd3.py:230] Completed batch ['req155'] in 5.13s
+[32mINFO[0m 11-26 15:38:45 [diffusion_sd3.py:194] Processing batch ['req156']: 1 request(s)
+[32mINFO[0m 11-26 15:38:50 [diffusion_sd3.py:230] Completed batch ['req156'] in 5.11s
+[32mINFO[0m 11-26 15:38:50 [diffusion_sd3.py:194] Processing batch ['req157']: 1 request(s)
+[32mINFO[0m 11-26 15:38:55 [diffusion_sd3.py:230] Completed batch ['req157'] in 5.13s
+[32mINFO[0m 11-26 15:38:55 [diffusion_sd3.py:194] Processing batch ['req158']: 1 request(s)
+[32mINFO[0m 11-26 15:39:01 [diffusion_sd3.py:230] Completed batch ['req158'] in 5.12s
+[32mINFO[0m 11-26 15:39:01 [diffusion_sd3.py:194] Processing batch ['req159']: 1 request(s)
+[32mINFO[0m 11-26 15:39:06 [diffusion_sd3.py:230] Completed batch ['req159'] in 5.12s
+[32mINFO[0m 11-26 15:39:06 [diffusion_sd3.py:194] Processing batch ['req160']: 1 request(s)
+[32mINFO[0m 11-26 15:39:11 [diffusion_sd3.py:230] Completed batch ['req160'] in 5.12s
+[32mINFO[0m 11-26 15:39:11 [diffusion_sd3.py:194] Processing batch ['req161']: 1 request(s)
+[32mINFO[0m 11-26 15:39:16 [diffusion_sd3.py:230] Completed batch ['req161'] in 5.12s
+[32mINFO[0m 11-26 15:39:16 [diffusion_sd3.py:194] Processing batch ['req162']: 1 request(s)
+[32mINFO[0m 11-26 15:39:21 [diffusion_sd3.py:230] Completed batch ['req162'] in 5.10s
+[32mINFO[0m 11-26 15:39:21 [diffusion_sd3.py:194] Processing batch ['req163']: 1 request(s)
+[32mINFO[0m 11-26 15:39:26 [diffusion_sd3.py:230] Completed batch ['req163'] in 5.13s
+[32mINFO[0m 11-26 15:39:26 [diffusion_sd3.py:194] Processing batch ['req164']: 1 request(s)
+[32mINFO[0m 11-26 15:39:31 [diffusion_sd3.py:230] Completed batch ['req164'] in 5.11s
+[32mINFO[0m 11-26 15:39:31 [diffusion_sd3.py:194] Processing batch ['req165']: 1 request(s)
+[32mINFO[0m 11-26 15:39:36 [diffusion_sd3.py:230] Completed batch ['req165'] in 5.12s
+[32mINFO[0m 11-26 15:39:36 [diffusion_sd3.py:194] Processing batch ['req166']: 1 request(s)
+[32mINFO[0m 11-26 15:39:42 [diffusion_sd3.py:230] Completed batch ['req166'] in 5.11s
+[32mINFO[0m 11-26 15:39:42 [diffusion_sd3.py:194] Processing batch ['req167']: 1 request(s)
+[32mINFO[0m 11-26 15:39:47 [diffusion_sd3.py:230] Completed batch ['req167'] in 5.11s
+[32mINFO[0m 11-26 15:39:47 [diffusion_sd3.py:194] Processing batch ['req168']: 1 request(s)
+[32mINFO[0m 11-26 15:39:52 [diffusion_sd3.py:230] Completed batch ['req168'] in 5.11s
+[32mINFO[0m 11-26 15:39:52 [diffusion_sd3.py:194] Processing batch ['req169']: 1 request(s)
+[32mINFO[0m 11-26 15:39:57 [diffusion_sd3.py:230] Completed batch ['req169'] in 5.13s
+[32mINFO[0m 11-26 15:39:57 [diffusion_sd3.py:194] Processing batch ['req170']: 1 request(s)
+[32mINFO[0m 11-26 15:40:02 [diffusion_sd3.py:230] Completed batch ['req170'] in 5.11s
+[32mINFO[0m 11-26 15:40:02 [diffusion_sd3.py:194] Processing batch ['req171']: 1 request(s)
+[32mINFO[0m 11-26 15:40:07 [diffusion_sd3.py:230] Completed batch ['req171'] in 5.10s
+[32mINFO[0m 11-26 15:40:07 [diffusion_sd3.py:194] Processing batch ['req172']: 1 request(s)
+[32mINFO[0m 11-26 15:40:12 [diffusion_sd3.py:230] Completed batch ['req172'] in 5.12s
+[32mINFO[0m 11-26 15:40:12 [diffusion_sd3.py:194] Processing batch ['req173']: 1 request(s)
+[32mINFO[0m 11-26 15:40:17 [diffusion_sd3.py:230] Completed batch ['req173'] in 5.11s
+[32mINFO[0m 11-26 15:40:17 [diffusion_sd3.py:194] Processing batch ['req174']: 1 request(s)
+[32mINFO[0m 11-26 15:40:22 [diffusion_sd3.py:230] Completed batch ['req174'] in 5.12s
+[32mINFO[0m 11-26 15:40:22 [diffusion_sd3.py:194] Processing batch ['req175']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['- blue or red with intricate patterns serene expression - wisdom and resilience lotus flower - symbol of purity and enlightenmentdivine aura - captivating and ethereal focus on face, dynamic pose, holographic, light particles, ultra detailed illustration by illustration by loish and artgerm, wlop, hit definition, 3 2 k resolution, volumetric lighting, “ best quality ”, “ masterpiece & quot ; full body, focus on face, best quality face, holographic, intricately detailed, black hair, disney style, indian background, queen']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['- blue or red with intricate patterns serene expression - wisdom and resilience lotus flower - symbol of purity and enlightenmentdivine aura - captivating and ethereal focus on face, dynamic pose, holographic, light particles, ultra detailed illustration by illustration by loish and artgerm, wlop, hit definition, 3 2 k resolution, volumetric lighting, “ best quality ”, “ masterpiece & quot ; full body, focus on face, best quality face, holographic, intricately detailed, black hair, disney style, indian background, queen']
+[32mINFO[0m 11-26 15:40:28 [diffusion_sd3.py:230] Completed batch ['req175'] in 5.14s
+[32mINFO[0m 11-26 15:40:28 [diffusion_sd3.py:194] Processing batch ['req176']: 1 request(s)
+[32mINFO[0m 11-26 15:40:33 [diffusion_sd3.py:230] Completed batch ['req176'] in 5.11s
+[32mINFO[0m 11-26 15:40:33 [diffusion_sd3.py:194] Processing batch ['req177']: 1 request(s)
+[32mINFO[0m 11-26 15:40:38 [diffusion_sd3.py:230] Completed batch ['req177'] in 5.11s
+[32mINFO[0m 11-26 15:40:38 [diffusion_sd3.py:194] Processing batch ['req178']: 1 request(s)
+[32mINFO[0m 11-26 15:40:43 [diffusion_sd3.py:230] Completed batch ['req178'] in 5.13s
+[32mINFO[0m 11-26 15:40:43 [diffusion_sd3.py:194] Processing batch ['req179']: 1 request(s)
+[32mINFO[0m 11-26 15:40:48 [diffusion_sd3.py:230] Completed batch ['req179'] in 5.12s
+[32mINFO[0m 11-26 15:40:48 [diffusion_sd3.py:194] Processing batch ['req180']: 1 request(s)
+[32mINFO[0m 11-26 15:40:53 [diffusion_sd3.py:230] Completed batch ['req180'] in 5.10s
+[32mINFO[0m 11-26 15:40:53 [diffusion_sd3.py:194] Processing batch ['req181']: 1 request(s)
+[32mINFO[0m 11-26 15:40:58 [diffusion_sd3.py:230] Completed batch ['req181'] in 5.11s
+[32mINFO[0m 11-26 15:40:58 [diffusion_sd3.py:194] Processing batch ['req182']: 1 request(s)
+[32mINFO[0m 11-26 15:41:03 [diffusion_sd3.py:230] Completed batch ['req182'] in 5.11s
+[32mINFO[0m 11-26 15:41:03 [diffusion_sd3.py:194] Processing batch ['req183']: 1 request(s)
+[32mINFO[0m 11-26 15:41:08 [diffusion_sd3.py:230] Completed batch ['req183'] in 5.10s
+[32mINFO[0m 11-26 15:41:08 [diffusion_sd3.py:194] Processing batch ['req184']: 1 request(s)
+[32mINFO[0m 11-26 15:41:14 [diffusion_sd3.py:230] Completed batch ['req184'] in 5.10s
+[32mINFO[0m 11-26 15:41:14 [diffusion_sd3.py:194] Processing batch ['req185']: 1 request(s)
+[32mINFO[0m 11-26 15:41:19 [diffusion_sd3.py:230] Completed batch ['req185'] in 5.12s
+[32mINFO[0m 11-26 15:41:19 [diffusion_sd3.py:194] Processing batch ['req186']: 1 request(s)
+[32mINFO[0m 11-26 15:41:24 [diffusion_sd3.py:230] Completed batch ['req186'] in 5.11s
+[32mINFO[0m 11-26 15:41:24 [diffusion_sd3.py:194] Processing batch ['req187']: 1 request(s)
+[32mINFO[0m 11-26 15:41:29 [diffusion_sd3.py:230] Completed batch ['req187'] in 5.10s
+[32mINFO[0m 11-26 15:41:29 [diffusion_sd3.py:194] Processing batch ['req188']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['motion 2']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['motion 2']
+[32mINFO[0m 11-26 15:41:34 [diffusion_sd3.py:230] Completed batch ['req188'] in 5.12s
+[32mINFO[0m 11-26 15:41:34 [diffusion_sd3.py:194] Processing batch ['req189']: 1 request(s)
+[32mINFO[0m 11-26 15:41:39 [diffusion_sd3.py:230] Completed batch ['req189'] in 5.11s
+[32mINFO[0m 11-26 15:41:39 [diffusion_sd3.py:194] Processing batch ['req190']: 1 request(s)
+[32mINFO[0m 11-26 15:41:44 [diffusion_sd3.py:230] Completed batch ['req190'] in 5.11s
+[32mINFO[0m 11-26 15:41:44 [diffusion_sd3.py:194] Processing batch ['req191']: 1 request(s)
+[32mINFO[0m 11-26 15:41:49 [diffusion_sd3.py:230] Completed batch ['req191'] in 5.13s
+[32mINFO[0m 11-26 15:41:49 [diffusion_sd3.py:194] Processing batch ['req192']: 1 request(s)
+[32mINFO[0m 11-26 15:41:54 [diffusion_sd3.py:230] Completed batch ['req192'] in 5.09s
+[32mINFO[0m 11-26 15:41:54 [diffusion_sd3.py:194] Processing batch ['req193']: 1 request(s)
+[32mINFO[0m 11-26 15:42:00 [diffusion_sd3.py:230] Completed batch ['req193'] in 5.11s
+[32mINFO[0m 11-26 15:42:00 [diffusion_sd3.py:194] Processing batch ['req194']: 1 request(s)
+[32mINFO[0m 11-26 15:42:05 [diffusion_sd3.py:230] Completed batch ['req194'] in 5.09s
+[32mINFO[0m 11-26 15:42:05 [diffusion_sd3.py:194] Processing batch ['req195']: 1 request(s)
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['- screen slow motion fast motion time - lapse montage flashback flash - forward whiplash cut crash zoom zoom in zoom out tilt up tilt down roll crane up']
+The following part of your input was truncated because CLIP can only handle sequences up to 77 tokens: ['- screen slow motion fast motion time - lapse montage flashback flash - forward whiplash cut crash zoom zoom in zoom out tilt up tilt down roll crane up']
+[32mINFO[0m 11-26 15:42:10 [diffusion_sd3.py:230] Completed batch ['req195'] in 5.12s
+[32mINFO[0m 11-26 15:42:10 [diffusion_sd3.py:194] Processing batch ['req196']: 1 request(s)
+[32mINFO[0m 11-26 15:42:15 [diffusion_sd3.py:230] Completed batch ['req196'] in 5.12s
+[32mINFO[0m 11-26 15:42:15 [diffusion_sd3.py:194] Processing batch ['req197']: 1 request(s)
+[33mWARNING[0m 11-26 15:42:19 [diffusion_sd3.py:279] 
+Received interrupt signal. Shutting down gracefully...
+[32mINFO[0m 11-26 15:42:19 [diffusion_sd3.py:280] Processed 196 requests so far.
+[32mINFO[0m 11-26 15:42:20 [diffusion_sd3.py:230] Completed batch ['req197'] in 5.09s
+[33mWARNING[0m 11-26 15:42:20 [diffusion_sd3.py:303] Shutdown requested. Stopping processing.
+[32mINFO[0m 11-26 15:42:20 [diffusion_sd3.py:314] 
+Processing completed. Saving log...
+[32mINFO[0m 11-26 15:42:20 [diffusion_sd3.py:267] Timing log saved to /root/gvm/data/overall/vllm+diffusion/diffusion-exclusive-be-20261126-152522.txt
+[32mINFO[0m 11-26 15:42:20 [diffusion_sd3.py:275] 197 requests processed
+[32mINFO[0m 11-26 15:42:20 [diffusion_sd3.py:276] Average inference time: 5.11s
+[32mINFO[0m 11-26 15:42:20 [diffusion_sd3.py:318] Server shutdown gracefully.
+ 16370MB
+total cuda memory allocated: 16466MB
+total cuda memory allocated: 16600MB
+total cuda memory allocated: 16734MB
+total cuda memory allocated: 16990MB
+total cuda memory allocated: 17246MB
+total cuda memory allocated: 17764MB
+total cuda memory allocated: 18152MB
+total cuda memory allocated: 18664MB
+total cuda memory allocated: 19690MB
+total cuda memory allocated: 20460MB

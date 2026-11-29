@@ -14,6 +14,9 @@
 >    Oops, then a GPU hang), seen in GVMAC.
 >
 > It also documents a precompiled build of `VllmACVenv` (see "Setup GVMAC").
+>
+> **Reproduction results** of the paper's Fig 11a (all seven configurations, data,
+> logs and the scripts used) are in [`reproduction/`](reproduction/README.md).
 
 GVM is a GPU sharing and scheduling research prototype for colocating a
 latency-critical (LC) vLLM service with a best-effort (BE) diffusion or
