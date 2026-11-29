@@ -67,8 +67,18 @@ warned=0
 while true; do
 	inst=$("$V" show instance "$ID" --raw 2>/dev/null)
 	if [ -z "$(field "$inst" id)" ]; then
-		sleep 20; inst=$("$V" show instance "$ID" --raw 2>/dev/null)   # one retry, in case of an API hiccup
-		[ -n "$(field "$inst" id)" ] || { log "instance $ID does not exist (or is gone); exiting"; exit 0; }
+		# The API sometimes returns nothing for a live instance. Only give up after
+		# 6 checks over ~3 minutes in which neither "show instance" nor the
+		# instance list knows the id; otherwise keep guarding.
+		gone=1
+		for try in 1 2 3 4 5 6; do
+			sleep 30
+			inst=$("$V" show instance "$ID" --raw 2>/dev/null)
+			listed=$("$V" show instances --raw 2>/dev/null | python3 -c "import json,sys; print(any(str(i.get('id'))=='$ID' for i in json.load(sys.stdin)))" 2>/dev/null)
+			if [ -n "$(field "$inst" id)" ] || [ "$listed" = True ]; then gone=0; break; fi
+		done
+		if [ "$gone" = 1 ]; then log "instance $ID does not exist (or is gone); exiting"; exit 0; fi
+		[ -n "$(field "$inst" id)" ] || { log "API returned no data for $ID but it is listed; retrying next round"; sleep 60; continue; }
 	fi
 	dph=$(field "$inst" dph_total); started=$(field "$inst" start_date); down=$(field "$inst" inet_down_cost)
 	credit=$(field "$("$V" show user --raw 2>/dev/null)" credit)

@@ -8,30 +8,33 @@ GPreempt, XSched, GVM, GVM-FT, GVM-AC).
 
 **Results: [RESULTS.md](RESULTS.md).**
 
-![Fig 11a: reproduced vs. original](figures/fig11a_compare_relative.png)
+![Fig 14 at the authors' load: published, recomputed from the authors' data, and ours](figures/speed142/fig14_slo_vs_throughput.png)
 
-![Fig 14: published, recomputed from the authors' data, and ours](figures/extra/fig14_slo_vs_throughput.png)
+![Fig 11a at the authors' load, ours in the paper's style](figures/speed142/vllm+diffusion_performance_bar.png)
 
 ## Summary
 
-- GVM, GVM-FT and GVM-AC keep vLLM at 1.06–1.16× of its single-tenant median
-  latency while diffusion keeps 0.25–0.30× of its solo throughput (paper: 0.31×).
-- TGS and XSched collapse as in the paper (45× and 1,906× median TTFT).
-- Fig 14 (SLO attainment vs. diffusion throughput): the paper's method on the authors' raw data reproduces the published points; ours puts GVM, GVM-FT and GVM-AC at 91–98% SLO attainment with 0.25–0.30× diffusion throughput.
-- GVM-AC's tail latency comes from one moment: raising vLLM's memory limit from 27 to 38 GB when the first burst arrives (`figures/extra/dynamic_policy_timeline.png`).
-- GPreempt stays near Exclusive (1.28×; paper: 66×) because our load was lighter
-  relative to the GPU; see finding 2 in RESULTS.md.
-- The reproduction found two bugs in GVM's driver, fixed in
+Main runs (trace replayed at speed 142, calibrated so vLLM alone is about as loaded as in the authors' run: 5.6% vs 8.8% of requests over 1 s TTFT):
+
+- **GVM-FT reproduces the paper's claim:** vLLM stays at 1.1× of its solo median TTFT with 96% SLO attainment while diffusion keeps 0.28× of its solo throughput.
+- **TGS and XSched collapse as in the paper** (TGS 190× median TTFT; paper 181×).
+- **GPreempt degrades 2.7×**, far less than the paper's 66×.
+- **Standard static GVM (priority 2/10) does not reproduce:** 2.2–2.7× median TTFT, about like GPreempt, against ~1.1× in the paper. A driver A/B test shows this is not caused by our driver fix, and the memory log shows vLLM is never swapped out under static GVM: the slowdown is compute sharing. Lowering diffusion's priority traces a latency/throughput curve as in the paper's Fig 14, but lower.
+- **GVM-AC is unstable:** one run collapsed (its scheduler switched vLLM's memory limit 10 times during bursts), the other was fine.
+- **Two bugs in GVM's driver** were found and fixed in
   [AureliusJustin/gvm-nvidia-driver-modules@repro-fixes](https://github.com/AureliusJustin/gvm-nvidia-driver-modules/tree/repro-fixes),
   which this fork's `gvm-gpu-kernel-modules` submodule points to. The first one
   crashed every baseline without memory limits.
+
+The first runs at a lighter load (speed 120) are kept in RESULTS.md and `figures/`, `figures/extra/`.
 
 ## Setup differences from the paper
 
 - GPU: RTX 6000 Ada 48 GB, limited to 40 GB to match the paper's A100-40GB
   (`minimal/ballast.py` holds the extra memory; vLLM's memory fraction is scaled).
-- Trace replayed at 120/200 of the artifact's speed over 1,000 s, covering the
-  same trace window (`GVM_TIME_SCALE=120`).
+- Trace replayed at 142/200 of the artifact's speed over 845 s, covering the
+  same trace window (`GVM_TIME_SCALE=142`; chosen with `minimal/calibrate_speed.sh`).
+  The first runs used 120/200 over 1,000 s, which left the GPU with spare capacity.
 - VM with 98 GB of host RAM.
 
 ## Layout
@@ -39,8 +42,8 @@ GPreempt, XSched, GVM, GVM-FT, GVM-AC).
 | Path | Contents |
 |---|---|
 | `RESULTS.md` | Results, setup differences and findings |
-| `figures/` | Comparison figure, paper-style figure, results table; `figures/extra/` has six more (Fig 14, timelines, CDFs, probes) |
-| `data/` | Run results used for the figures (slimmed) and the authors' published data |
+| `figures/` | `figures/speed142/`: the main runs (Fig 14, Fig 11a, timelines, CDFs); `figures/` and `figures/extra/`: the first runs (speed 120) |
+| `data/` | Run results (slimmed): `ours_speed142/` and `ours_speed142_repeats/` (main), `ours/` (speed 120), and the authors' published data |
 | `raw/` | Full vLLM benchmark output for every run (gzipped JSON) |
 | `logs/` | Queue summaries, per-run logs and kernel logs of each VM |
 | `minimal/` | Scripts that set up a VM and run the experiment (see `minimal/README.md`) |
@@ -56,7 +59,8 @@ git clone --recursive -b repro-fixes https://github.com/AureliusJustin/gvm ~/gvm
 cp BurstGPT_adjust.csv ~/   # the adjusted BurstGPT trace (analysis/make_burstgpt_adjust.py)
 bash ~/gvm/reproduction/minimal/setup_cpu_vm.sh      # needs a Hugging Face token with Llama-3.2 and SD3.5 access
 bash ~/gvm/reproduction/minimal/gpu_bringup.sh
-GVM_TIME_SCALE=120 DURATION=1000 bash ~/gvm/reproduction/minimal/run_fig11a.sh
+bash ~/gvm/reproduction/minimal/calibrate_speed.sh 142    # vLLM alone at speed 142 (Exclusive)
+bash ~/gvm/reproduction/minimal/run_rounds.sh 142           # all configurations, then repeats
 ```
 
 Regenerate the figures from the data in this folder:

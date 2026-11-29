@@ -1,0 +1,9 @@
+=== Fig 11a queue started Sun Nov 29 10:57:53 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+--- 10:58:01 exclusive-lc: ../run_all.sh --method=exclusive-lc --duration=800 --eval=overall --dataset=/root/BurstGPTDataset/burstgpt/BurstGPT_adjust.csv
+ok    exclusive-lc  (13 min)
+tar: fig11a_results: Cannot stat: No such file or directory
+tar: Exiting with failure status due to previous errors
+=== finished Sun Nov 29 11:11:56 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM

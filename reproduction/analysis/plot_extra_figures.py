@@ -124,6 +124,9 @@ class Trace:
 
     def place(self, j):
         """(trace index, ttft s) for requests placed uniquely; failed requests (ttft 0) dropped."""
+        s = j.get("scheduled_s") or []
+        if len(s) == len(j["ttfts"]) and all(a <= b for a, b in zip(s, s[1:])):
+            return self.in_order(j)  # fixed benchmark: results are already in arrival order
         out = []
         for a, b, t in zip(j["input_lens"], j["output_lens"], j["ttfts"]):
             c = self.by_in.get(a, [])
@@ -172,7 +175,7 @@ def fig14(args):
     else:
         axes = all_axes
     panels = [("(b) Authors' raw data, recomputed (A100-40GB)", args.authors_pareto + args.authors, True),
-              ("(c) Ours (RTX 6000 Ada, limited to 40 GB)", args.ours, False)]
+              (f"(c) Ours (RTX 6000 Ada, 40 GB, replay speed {args.ours_speed:g})", args.ours, False)]
     rows = []
     for ax, (title, dirs, authors) in zip(axes, panels):
         ex = vllm(dirs, "exclusive")
@@ -184,13 +187,33 @@ def fig14(args):
             if j is not None and d is not None:
                 pts[lab] = (100 * slo_attainment(j, slo), be / float(np.mean(d)))
         curve = []
-        if authors:  # static GVM configurations from the Pareto runs
-            for f in glob.glob(os.path.join(args.authors_pareto[0], "vllm-GVM-*.json*")):
+        sweep_dirs = args.authors_pareto if authors else dirs
+        for sd in sweep_dirs:  # static GVM configurations (priority / memory sweep)
+            files = glob.glob(os.path.join(sd, "vllm-GVM-*.json*"))
+            for f in files:
                 lab = re.sub(r"^vllm-|-\d{8}-\d{6}\.json(\.gz)?$", "", os.path.basename(f))
-                if gvm_static_system(lab):
-                    j, d = load_json(f), diffusion(args.authors_pareto, lab)
-                    if d is not None:
+                if gvm_static_system(lab) and lab not in [c[2] for c in curve]:
+                    j, d = vllm([sd], lab), diffusion([sd], lab)
+                    if j is not None and d is not None:
                         curve.append((100 * slo_attainment(j, slo), be / float(np.mean(d)), lab))
+            if files:
+                break
+        if not authors and len(curve) < 2:
+            curve = []
+        if curve and not authors:
+            for x, y, lab in curve:
+                pr = lab.split("-", 1)[1].replace("-", "/")
+                ax.annotate(pr, (x, y), xytext=(0, -13), textcoords="offset points", fontsize=8,
+                            color="#4b2a7a", ha="center")
+        if not authors and args.ours_repeats:
+            for lab in ["TGS", "GPreempt", "xsched", "GVM-2-10", "GVMFT-2-10", "GVMAC"]:
+                for rd in args.ours_repeats:
+                    j, d = vllm([rd], lab), diffusion([rd], lab)
+                    if j is not None and d is not None:
+                        x_, y_ = 100 * slo_attainment(j, slo), be / float(np.mean(d))
+                        ax.scatter([x_], [y_], facecolors="white", edgecolors=M[lab][1], marker=M[lab][2],
+                                   s=70, linewidths=1.6, zorder=3)
+                        rows.append((title, M[lab][0] + " (repeat)", x_, y_))
         if curve:
             c = sorted(curve)
             ax.plot([p[0] for p in c], [p[1] for p in c], color="tab:purple", lw=1.8, alpha=0.6, zorder=1)
@@ -199,10 +222,10 @@ def fig14(args):
         for lab, (x, y) in pts.items():
             name, col, mk = M[lab]
             rows.append((title, name, x, y))
-            if authors and lab == "GVM-2-10" and curve:
+            if lab == "GVM-2-10" and curve:
                 continue  # already on the static-GVM curve
             ax.scatter([x], [y], color=col, marker=mk, s=80, edgecolors="black", linewidths=0.9, zorder=3)
-            if not authors:  # our points cluster: label them directly
+            if not authors and lab in args.label_points:  # label only where points cluster
                 off = {"GVMAC": (-10, -6), "GPreempt": (-2, 16), "GVMFT-2-10": (8, 12), "GVM-2-10": (6, -14),
                        "TGS": (8, -4), "xsched": (8, -4)}.get(lab, (6, 6))
                 ax.annotate(f"{name}\n{x:.0f}%, {y:.2f}×", (x, y), xytext=off, textcoords="offset points",
@@ -216,12 +239,14 @@ def fig14(args):
         ax.grid(True, linestyle="--", alpha=0.6)
     handles = [Line2D([], [], color=M[k][1], marker=M[k][2], ls="None", ms=8, mec="black", label=M[k][0])
                for k in ["TGS", "GPreempt", "xsched", "GVM-2-10", "GVMFT-2-10", "GVMAC"]]
-    handles.append(Line2D([], [], color="tab:purple", lw=1.8, alpha=0.6, label="GVM, static limit sweep"))
-    fig.legend(handles=handles, loc="upper center", ncol=7, frameon=False, bbox_to_anchor=(0.5, 1.07))
+    handles.append(Line2D([], [], color="tab:purple", lw=1.8, alpha=0.6, label="GVM, static sweep"))
+    if args.ours_repeats:
+        handles.append(Line2D([], [], color=INK2, marker="o", mfc="white", ls="None", ms=8, label="repeat run (hollow)"))
+    fig.legend(handles=handles, loc="upper center", ncol=len(handles), frameon=False, bbox_to_anchor=(0.5, 1.07))
     footnote(fig, "Computed like the artifact's plots/draw_pareto.py: a request meets the SLO if its TTFT is at most "
              "vLLM-alone's P99 TTFT; failed requests count as misses; throughput is normalized to diffusion alone. "
-             "The authors' raw data has no GVM-FT/GVM-AC runs (only the paper's figure has them), and we ran only one static "
-             "GVM setting, so (c) has no curve. Paper figure: CC BY 4.0, Liu et al., ASPLOS '27.")
+             "The authors' raw data has no GVM-FT/GVM-AC runs (only the paper's figure has them). "
+             + args.fig14_note + " Paper figure: CC BY 4.0, Liu et al., ASPLOS '27.")
     fig.tight_layout()
     save(fig, args.out, "fig14_slo_vs_throughput")
     return rows
@@ -233,7 +258,7 @@ def ttft_over_trace(args, trace):
     nb = 20
     for ax, (title, dirs, authors, scale) in zip(axes, [
             ("Authors (A100, replay speed 200)", args.authors, True, 200.0),
-            ("Ours (RTX 6000 Ada, replay speed 120)", args.ours, False, 120.0)]):
+            (f"Ours (RTX 6000 Ada, replay speed {args.ours_speed:g})", args.ours, False, args.ours_speed)]):
         span = None
         for lab in ORDER:
             j = vllm(dirs, lab)
@@ -312,10 +337,11 @@ def policy_timeline(args, trace):
         if len(ch):
             tc = t[ch[0] + 1]
             ax.axvline(tc, color="tab:purple", lw=1, ls=":")
-            ax.annotate(f"vLLM limit raised {lim_[ch[0]] / 1e9:.0f} → {lim_[ch[0] + 1] / 1e9:.0f} GB\n"
-                        f"as the first burst arrives;\nTTFT spikes to {p[:, 1].max():.0f} s",
-                        (tc, p[:, 1].max() * 1000 * 0.8), xytext=(30, -5), textcoords="offset points",
+            ax.annotate(f"vLLM limit raised {lim_[ch[0]] / 1e9:.0f} → {lim_[ch[0] + 1] / 1e9:.0f} GB as the\n"
+                        f"first burst arrives, then switched {len(ch)} times;\nworst TTFT {p[:, 1].max():.0f} s",
+                        (tc, slo * 1.05), xytext=(0.52, 0.30), textcoords="axes fraction",
                         fontsize=9, color="#333333", va="top",
+                        bbox=dict(boxstyle="round,pad=0.3", fc="white", ec=GRID),
                         arrowprops=dict(arrowstyle="->", color=INK2, lw=0.8))
         # state band
         ax = axes[1, c]
@@ -345,8 +371,8 @@ def policy_timeline(args, trace):
     handles += [Patch(color=STATE_C[k], label=f"diffusion {k.lower()}") for k in STATE_C]
     fig.legend(handles=handles, loc="upper center", ncol=6, frameon=False, bbox_to_anchor=(0.5, 1.035))
     footnote(fig, "From the scheduler's own trace (exp/launch_scheduler.py, 10 Hz). vLLM requests are placed on the "
-             "scheduler's clock at the first kernel vLLM submitted after warm-up (alignment within a few seconds); "
-             "only requests matched to the trace are shown (87%).")
+             "scheduler's clock at the first kernel vLLM submitted after warm-up (alignment within a few seconds). "
+             + args.timeline_note)
     fig.tight_layout()
     save(fig, args.out, "dynamic_policy_timeline")
 
@@ -499,19 +525,33 @@ def main():
     ap.add_argument("--sched", required=True, help="dir with scheduler-<label>-<ts>.csv")
     ap.add_argument("--probes", required=True, help="phase2_report.json")
     ap.add_argument("--trace", required=True, help="BurstGPT_adjust.csv")
+    ap.add_argument("--ours-speed", type=float, default=120.0, help="our trace replay speed (for titles)")
+    ap.add_argument("--ours-repeats", nargs="*", default=[], help="dirs with repeat runs (hollow markers in Fig 14)")
+    ap.add_argument("--only", nargs="*", default=[], help="subset of figures to draw")
+    ap.add_argument("--timeline-note", default="Only requests matched to the trace are shown (87%).")
+    ap.add_argument("--label-points", nargs="*", default=["TGS", "GPreempt", "xsched", "GVM-2-10", "GVMFT-2-10", "GVMAC"],
+                    help="our Fig 14 points to label directly")
+    ap.add_argument("--fig14-note", default="We ran one static GVM setting, so (c) has no curve.",
+                    help="footnote text about our static-GVM points")
     ap.add_argument("--paper-fig14", default=None, help="crop of the paper's Figure 14 (optional panel)")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     trace = Trace(args.trace)
-    rows = fig14(args)
-    for r in rows:
-        print(f"  fig14 {r[0][:7]:8s} {r[1]:9s} SLO attainment {r[2]:5.1f}%  diffusion {r[3]:.2f}x")
-    ttft_over_trace(args, trace)
-    policy_timeline(args, trace)
-    latency_cdfs(args)
-    diffusion_times(args)
-    probes(args)
+    want = lambda name: not args.only or name in args.only
+    if want("fig14"):
+        for r in fig14(args):
+            print(f"  fig14 {r[0][:7]:8s} {r[1]:18s} SLO attainment {r[2]:5.1f}%  diffusion {r[3]:.2f}x")
+    if want("ttft_over_trace"):
+        ttft_over_trace(args, trace)
+    if want("timeline"):
+        policy_timeline(args, trace)
+    if want("cdfs"):
+        latency_cdfs(args)
+    if want("diffusion"):
+        diffusion_times(args)
+    if want("probes"):
+        probes(args)
 
 
 if __name__ == "__main__":

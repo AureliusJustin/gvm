@@ -1,0 +1,53 @@
+=== VM4 heavier-load rerun: replay speed 142 (calibrated: vLLM alone has 5.6% of requests over 1 s TTFT; authors 8.8%). Exclusive from calibration run.
+=== 11:51:41 round 1 at speed 142, duration 845 s
+=== Fig 11a queue started Sun Nov 29 11:51:43 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+ok    GPreempt  (15 min)
+ok    GVM  (15 min)
+ok    GVMAC  (15 min)
+ok    GVMFT  (15 min)
+ok    exclusive-be  (14 min)
+ok    TGS  (15 min)
+ok    xsched  (15 min)
+=== finished Sun Nov 29 13:38:14 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM
+=== 13:38:14 round 2 (repeats): exclusive-lc GPreempt GVM GVMAC
+=== Fig 11a queue started Sun Nov 29 13:38:14 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+skip  exclusive-lc (results exist)
+skip  GPreempt (results exist)
+skip  GVM (results exist)
+skip  GVMAC (results exist)
+=== finished Sun Nov 29 13:38:26 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM
+ROUNDS_DONE
+=== 13:38:42 driver now b2b6b181 uvm: don't dereference an ownerless chunk during eviction
+olddriver: ok    GVM  (15 min)
+=== 13:54:19 driver now 272f7d5f uvm: keep va_block_used_global free of stale root chunks
+=== 13:54:19 repeats on the fixed driver: GPreempt GVM GVMAC
+=== Fig 11a queue started Sun Nov 29 13:54:21 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+ok    GPreempt  (15 min)
+ok    GVM  (15 min)
+ok    GVMAC  (15 min)
+=== finished Sun Nov 29 14:40:05 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM
+ALL_DONE
+=== 14:40:12 extras: GVM-0-15 GVM-2-6 GVM-2-2, then Exclusive repeat
+=== Fig 11a queue started Sun Nov 29 14:40:12 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+ok    GVM-0-15  (15 min)
+ok    GVM-2-6  (15 min)
+ok    GVM-2-2  (15 min)
+=== finished Sun Nov 29 15:25:52 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM
+=== Fig 11a queue started Sun Nov 29 15:25:52 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+ok    exclusive-lc  (14 min)
+=== finished Sun Nov 29 15:40:55 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM
+EXTRAS_DONE

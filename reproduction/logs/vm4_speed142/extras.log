@@ -1,0 +1,18 @@
+=== Fig 11a queue started Sun Nov 29 14:40:12 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+--- 14:40:20 GVM-0-15: ../run_all.sh --method=GVM --lcpriority=0 --bepriority=15 --duration=845 --eval=overall --dataset=/root/BurstGPTDataset/burstgpt/BurstGPT_adjust.csv
+ok    GVM-0-15  (15 min)
+--- 14:55:25 GVM-2-6: ../run_all.sh --method=GVM --lcpriority=2 --bepriority=6 --duration=845 --eval=overall --dataset=/root/BurstGPTDataset/burstgpt/BurstGPT_adjust.csv
+ok    GVM-2-6  (15 min)
+--- 15:10:31 GVM-2-2: ../run_all.sh --method=GVM --lcpriority=2 --bepriority=2 --duration=845 --eval=overall --dataset=/root/BurstGPTDataset/burstgpt/BurstGPT_adjust.csv
+ok    GVM-2-2  (15 min)
+=== finished Sun Nov 29 15:25:52 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM
+=== Fig 11a queue started Sun Nov 29 15:25:52 UTC 2026 on NVIDIA RTX 6000 Ada Generation (49140 MiB)
+      imitating a 40960 MiB A100: vLLM memory fraction 0.8 -> 0.6668, 0.65 -> 0.5418, plus ballast
+      ballast: holding 6.95 GiB of 47.4 GiB; free now 40891 MiB (target 40960 MiB)
+--- 15:26:00 exclusive-lc: ../run_all.sh --method=exclusive-lc --duration=845 --eval=overall --dataset=/root/BurstGPTDataset/burstgpt/BurstGPT_adjust.csv
+ok    exclusive-lc  (14 min)
+=== finished Sun Nov 29 15:40:55 UTC 2026. Copy back with:
+  scp the file ~/fig11a_results.tgz to your laptop (vast_guard.sh does this on Vast), then DELETE the VM

@@ -63,7 +63,7 @@ start_ballast() {
 }
 gpu_apps() { nvidia-smi --query-compute-apps=pid --format=csv,noheader | grep -vx "${BALLAST_PID:-none}"; }
 
-label_of() { case $1 in GVM) echo GVM-2-10 ;; GVMFT) echo GVMFT-2-10 ;; *) echo "$1" ;; esac; }
+label_of() { case $1 in GVM) echo GVM-2-10 ;; GVMFT) echo GVMFT-2-10 ;; *) echo "$1" ;; esac; }  # GVM-<lc>-<be> = static GVM with those priorities
 
 done_already() {  # result files the plot needs for this method
 	local l; l=$(label_of "$1")
@@ -105,6 +105,9 @@ for m in $METHODS; do
 	gpu_idle
 	start_ballast
 	args=(--method="$m" --duration="$DURATION" --eval=overall)
+	if [[ $m =~ ^GVM-([0-9]+)-([0-9]+)$ ]]; then  # static GVM with other priorities (Fig 14 sweep)
+		args=(--method=GVM --lcpriority="${BASH_REMATCH[1]}" --bepriority="${BASH_REMATCH[2]}" --duration="$DURATION" --eval=overall)
+	fi
 	[ "$m" != exclusive-be ] && args+=(--dataset="$DATASET")
 	start=$(date +%s)
 	echo "--- $(date +%H:%M:%S) $m: ../run_all.sh ${args[*]}"

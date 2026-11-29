@@ -4,9 +4,63 @@
 - Code: the authors' artifact (easonycliu/gvm @ 303b59c), run through the scripts in `reproduction/minimal/`.
 - Fork with our fixes: [AureliusJustin/gvm@repro-fixes](https://github.com/AureliusJustin/gvm/tree/repro-fixes), which uses the fixed driver [AureliusJustin/gvm-nvidia-driver-modules@repro-fixes](https://github.com/AureliusJustin/gvm-nvidia-driver-modules/tree/repro-fixes).
 
-**Cloud cost:** under $8 on Vast.ai (three VMs).
+**Cloud cost:** about $13 on Vast.ai (four VMs; the speed-142 rerun cost $4.94).
 
-## Headline result
+## Main result: rerun at the authors' load (replay speed 142, 2026-11-29)
+
+The first runs (speed 120, later sections) left our GPU with spare capacity, which flattered every configuration. We reran everything on the same RTX 6000 Ada with the trace replayed at **142/200** of the artifact's speed (845 s, same 3,255-request window). Three full-window calibration runs of vLLM alone picked that speed:
+
+| Replay speed | Requests over 1 s TTFT | Median TTFT | P99 TTFT | Median ITL |
+|---|---|---|---|---|
+| 135 | 0.0% | 91 ms | 0.7 s | 20.9 ms |
+| **142 (used)** | **5.6%** | **119 ms** | **2.4 s** | **25.8 ms** |
+| 150 | 36.6% | 278 ms | 12.4 s | 46.5 ms |
+| Authors (A100) | 8.8% | 103 ms | 5.0 s | 26.1 ms |
+
+All runs use the fixed driver, and the benchmark now records requests in arrival order. Ratios are against Exclusive (119 ms median TTFT, 25.8 ms median ITL). SLO attainment is computed as in the artifact's Fig 14 script (TTFT at most vLLM-alone's P99, 2.45 s). Where a configuration ran twice, both runs are shown.
+
+| Configuration | Median TTFT | Requests over 1 s | Median ITL | Diffusion (× alone) | SLO attainment | Authors' median TTFT |
+|---|---|---|---|---|---|---|
+| Exclusive | 119 / 129 ms | 5.6 / 7.3% | 25.8 / 28.6 ms | n/a | n/a | 103 ms |
+| **GVM-FT** | **134 ms (1.1×)** | **10.4%** | **29.9 ms (1.2×)** | **0.28** | **96%** | n/a (paper figure only) |
+| GVM, priority 0/15 | 194 ms (1.6×) | 25.9% | 43.9 ms (1.7×) | 0.22 | 83% | n/a |
+| GVM, priority 2/10 (standard) | 325 / 262 ms (2.2–2.7×) | 38.4 / 36.0% | 50.7 / 50.5 ms (2.0×) | 0.24 / 0.23 | 63 / 68% | 116 ms (1.1×) |
+| GVM-AC | 13,684 / 185 ms | 70.3 / 23.4% | 52.9 / 40.7 ms | 0.27 / 0.29 | 31 / 80% | n/a |
+| GPreempt | 316 / 333 ms (2.7×) | 40.5 / 38.7% | 47.4 / 48.4 ms (1.8×) | 0.30 / 0.29 | 61 / 64% | 6,858 ms (66×) |
+| TGS | 22.6 s (190×) | 77.9% | 59.5 ms | 0.32 | 24% | 18.7 s (181×) |
+| XSched | 111 s (930×), 1,655 of 3,255 finished | 78.5% | 110 ms | 0.44 | 17% | 34.0 s (330×) |
+| GVM, priority 2/6 | 4.5 s | 55.4% | 64.7 ms | 0.30 | 47% | n/a |
+| GVM, priority 2/2 | 104 s | 77.4% | 176 ms | 0.44 | 19% | n/a |
+
+**What this shows**
+- **GVM-FT reproduces the paper's claim:** at the authors' load it keeps vLLM within 1.1× of running alone (96% SLO attainment) while diffusion gets 0.28× of its solo throughput. In the paper GVM-FT reaches 85% at 0.37×.
+- **TGS and XSched collapse, matching the paper:** TGS is 190× worse on median TTFT (paper: 181×).
+- **GPreempt now degrades (2.7×), but far less than the paper's 66×.**
+- **Standard static GVM (priority 2/10) does not reproduce:** it is about as slow as GPreempt (2.2–2.7×), while the paper has it near 1.1×. The stricter priority 0/15 helps (1.6×, 83% SLO) but doesn't close the gap. Lowering diffusion's priority further trades latency for throughput along a curve (see Fig 14), as in the paper, but the whole curve sits lower than the authors'.
+- **GVM-AC is unstable:** one run collapsed (13.7 s median), the other did fine (185 ms). Its scheduler switches vLLM's memory limit between 27 and 38 GB repeatedly during bursts (10 switches in the bad run, against 1 at the lighter load), and each switch makes vLLM resize its KV cache.
+
+**Why static GVM is slow here: compute sharing, not our driver fix, and not swapping.**
+- *Driver A/B test:* GVM 2/10 on the original driver (only the NULL-crash patch) gave 287 ms median TTFT, 37.2% over 1 s and 49.7 ms median ITL, the same as on the fixed driver (325 / 262 ms, 38.4 / 36.0%, 50.7 / 50.5 ms). The eviction fix does not change GVM's results.
+- *Memory:* a sampler logged each process's GPU memory every 15 s. Under static GVM (every priority setting, both drivers) vLLM had **0 GB swapped out**. vLLM was swapped out only in configurations that let diffusion grow: GPreempt (median 5.8 GB, up to 13.6 GB), GVM-AC (5.5 GB, up to 13.7 GB), TGS and XSched, and GVM-FT (11–12.5 GB in a live sample).
+- *So the slowdown is GPU time:* static GVM shares compute by timeslice priority, and diffusion still runs between vLLM's steps. vLLM's per-token time doubles at this load (1.3× at the lighter load). GVM-FT does better despite vLLM being partly swapped out, because it preempts diffusion entirely while vLLM is busy (its scheduler shows diffusion "preempted" through the bursts).
+- *Remaining explanation:* the GPU. On the A100 the paper's static GVM kept per-token time at 1.17× of vLLM alone at the same relative load. We can't test an A100, so this stays an open difference.
+
+**Figures (`figures/speed142/`)**
+- `fig14_slo_vs_throughput.png`: the paper's Fig 14, the authors' raw data recomputed, and ours with our static-GVM priority sweep and the repeats.
+- `vllm+diffusion_performance_bar.png`: our Fig 11a in the paper's style (first run of each configuration).
+- `fig11a_compare_relative.png`: ours beside the authors', as multiples of each side's Exclusive.
+- `dynamic_policy_timeline.png`: GVM-FT and GVM-AC over time (GVM-AC's memory limit flips 10 times).
+- `ttft_over_trace.png`, `latency_cdfs.png`, `diffusion_image_times.png`.
+
+**Data:** `data/ours_speed142/` (raw output in `raw/ours_speed142/`) (first run of each configuration plus the static sweep), `data/ours_speed142_repeats/` (repeats; `olddriver/` has the driver A/B run), `logs/vm4_speed142/` (run logs, calibration runs, scheduler logs, the memory sampler log `memlog.csv`, and the kernel log: 0 Xid).
+
+**Scripts:** `minimal/calibrate_speed.sh` (calibration), `minimal/run_rounds.sh` (all configurations, then repeats), `minimal/driver_test.sh` (driver A/B and repeats), `minimal/extras.sh` (priority sweep), `minimal/gpu_mem_sampler.py` (memory log); figures from `analysis/plot_extra_figures.py --ours-speed 142` and the two Fig 11a plot scripts.
+
+## Earlier runs at replay speed 120 (2026-11-26/27)
+
+The sections below are the first reproduction. Their latency numbers come from a lighter load than the authors' and should be read with that in mind; the driver bugs and their fixes are unchanged.
+
+### Headline result (speed 120)
 
 GVM keeps vLLM near its single-tenant latency while the background job still gets 25–30% of its solo throughput. Two of the three baselines without memory isolation, XSched and TGS, are 45–1,900× worse on median TTFT, as in the paper. GPreempt is the exception (see finding 2).
 
