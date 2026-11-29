@@ -10,11 +10,15 @@ GPreempt, XSched, GVM, GVM-FT, GVM-AC).
 
 ![Fig 11a: reproduced vs. original](figures/fig11a_compare_relative.png)
 
+![Fig 14: published, recomputed from the authors' data, and ours](figures/extra/fig14_slo_vs_throughput.png)
+
 ## Summary
 
 - GVM, GVM-FT and GVM-AC keep vLLM at 1.06–1.16× of its single-tenant median
   latency while diffusion keeps 0.25–0.30× of its solo throughput (paper: 0.31×).
 - TGS and XSched collapse as in the paper (45× and 1,906× median TTFT).
+- Fig 14 (SLO attainment vs. diffusion throughput): the paper's method on the authors' raw data reproduces the published points; ours puts GVM, GVM-FT and GVM-AC at 91–98% SLO attainment with 0.25–0.30× diffusion throughput.
+- GVM-AC's tail latency comes from one moment: raising vLLM's memory limit from 27 to 38 GB when the first burst arrives (`figures/extra/dynamic_policy_timeline.png`).
 - GPreempt stays near Exclusive (1.28×; paper: 66×) because our load was lighter
   relative to the GPU; see finding 2 in RESULTS.md.
 - The reproduction found two bugs in GVM's driver, fixed in
@@ -35,7 +39,7 @@ GPreempt, XSched, GVM, GVM-FT, GVM-AC).
 | Path | Contents |
 |---|---|
 | `RESULTS.md` | Results, setup differences and findings |
-| `figures/` | Comparison figure, paper-style figure, results table |
+| `figures/` | Comparison figure, paper-style figure, results table; `figures/extra/` has six more (Fig 14, timelines, CDFs, probes) |
 | `data/` | Run results used for the figures (slimmed) and the authors' published data |
 | `raw/` | Full vLLM benchmark output for every run (gzipped JSON) |
 | `logs/` | Queue summaries, per-run logs and kernel logs of each VM |
@@ -60,4 +64,12 @@ Regenerate the figures from the data in this folder:
 ```bash
 python3 analysis/plot_fig11a_compare.py --ours data/ours/vllm+diffusion --out figures/fig11a_compare_relative --relative
 python3 analysis/plot_fig11a_paper_style.py --input data/ours/vllm+diffusion --output figures/
+python3 analysis/plot_extra_figures.py \
+  --ours raw/ours/vllm+diffusion data/ours/vllm+diffusion \
+  --authors raw/authors_oct2025/vllm+diffusion data/authors_oct2025/vllm+diffusion \
+  --authors-pareto data/authors_oct2025/pareto/vllm+diffusion \
+  --sched logs/vm2_gvm_runs/scheduler_logs --probes logs/vm1_probes/phase2_report.json \
+  --trace BurstGPT_adjust.csv --paper-fig14 figures/extra/paper_fig14_published.png --out figures/extra
 ```
+
+`plot_extra_figures.py` needs the adjusted BurstGPT trace (`analysis/make_burstgpt_adjust.py`) to place requests on the trace.

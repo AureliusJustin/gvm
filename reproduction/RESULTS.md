@@ -63,7 +63,7 @@ Authors (A100), as multiples of their own Exclusive run:
    - The run itself is valid: priorities were applied (vLLM 0, diffusion 15), there was no memory limit, all requests completed, and diffusion thrashed (16.5 s/image).
    - The authors' Exclusive run was already near saturation in the busy middle of the trace: medians of 600–840 ms there, and 8.8% of all requests over 1 s.
    - GPreempt's extra paging pushed that section over the edge, and their median TTFT rose to 16–28 s from there on.
-   - Our Exclusive never goes above 85 ms median in any tenth of the trace, with 0% of requests over 1 s. So with strict priority, GPreempt only adds about 20 ms.
+   - Our Exclusive peaks at 90 ms median in the busiest tenth of the trace, with 0% of requests over 1 s. So with strict priority, GPreempt adds tens of milliseconds (its worst tenth: 184 ms). See `figures/extra/ttft_over_trace.png`.
    - XSched has no such priority protection, so it collapses anyway.
    - A fair GPreempt comparison needs a faster replay (around 140–160) with Exclusive, GPreempt and GVM rerun at that speed. That did not fit the budget.
    - So against GPreempt specifically, we do not reproduce GVM's latency advantage at our load. GVM still adds memory isolation, which this test does not stress.
@@ -71,6 +71,19 @@ Authors (A100), as multiples of their own Exclusive run:
    - Eviction dereferenced an allocated chunk with no owner. The result was a NULL Oops, a GPU hang and a locked-up VM.
    - Probably a symptom of the same stale list as finding 1. The crash log is in `logs/vm2_gvm_runs/kernel_prevboot.log`.
 4. **GVM-AC tail latency.** GVM-AC's P99 TTFT (7.8 s) is much worse than GVM-FT's (0.44 s), at equal diffusion throughput (0.30×). We don't reproduce the paper's claim that GVM-AC beats GVM-FT.
+   - Where the tail comes from (`figures/extra/dynamic_policy_timeline.png`): GVM-AC starts vLLM at a 27 GB limit and raises it to 38 GB when the first traffic burst arrives (~340 s into the run). The requests arriving at that moment wait up to 12 s; outside that window GVM-AC behaves like GVM-FT.
+   - GVM-FT keeps vLLM at 40 GB throughout and has no such spike. So the tail is the cost of growing vLLM's memory (and KV cache) only once the burst is already there.
+
+## Extra figures (`figures/extra/`)
+
+- `fig14_slo_vs_throughput.png`: the paper's Fig 14 (published), the same computation on the authors' raw data (matches the published points), and ours. Ours: GVM 97% SLO attainment at 0.25×, GVM-FT 98% at 0.30×, GVM-AC 91% at 0.30×, GPreempt 96% at 0.31×, TGS 41% at 0.16×, XSched 9% at 0.43×.
+- `ttft_over_trace.png`: median TTFT along the trace window, authors vs ours.
+- `dynamic_policy_timeline.png`: GVM-FT and GVM-AC scheduler state, vLLM's memory limit and per-request TTFT over time.
+- `latency_cdfs.png`: TTFT and inter-token latency distributions, authors vs ours.
+- `diffusion_image_times.png`: time per diffusion image per configuration.
+- `mechanism_probes.png`: the probe results below as a chart.
+
+Script: `analysis/plot_extra_figures.py`. Our benchmark stored per-request results in completion order, so for the time-resolved figures each request is placed on the trace by its prompt and output length (87% placed uniquely; XSched 62%).
 
 ## Also verified (mechanism probes, same GPU)
 
@@ -89,3 +102,6 @@ Report: `logs/vm1_probes/phase2_report.md`.
 - `logs/vm2_gvm_runs/`: Exclusive, GVM, GVM-FT and GVM-AC: queue summary, per-run logs, kernel logs (`kernel_prevboot.log` has the NULL-dereference Oops), and the failed baseline attempts.
 - `logs/vm3_baselines_fixed_driver/`: GPreempt, XSched, TGS and the GVM rerun on the fixed driver, with the kernel log (0 Xid).
 - `logs/vm1_probes/`: the mechanism-probe report.
+- `logs/vm2_gvm_runs/scheduler_logs/`: GVM-FT/GVM-AC scheduler traces (10 Hz).
+- `data/authors_oct2025/pareto/`: the authors' Pareto runs behind the paper's Fig 14 (summary metrics and per-request TTFTs).
+- `raw/authors_oct2025/`: the authors' full benchmark output for Fig 11a (gzipped), used for the latency CDFs.
