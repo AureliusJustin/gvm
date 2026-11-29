@@ -39,6 +39,7 @@ class RequestOutput:
     ttft: float = 0.0
     itl: list[float] = field(default_factory=list)
     error: str = ""
+    scheduled_s: float = 0.0  # request's send time in the trace replay (s from start)
 
 
 def load_burstgpt(
@@ -286,6 +287,17 @@ async def run_benchmark(args, requests):
                     task.cancel()
             await asyncio.gather(*pending, return_exceptions=True)
     progress.close()
+    # Report completed requests in arrival (trace) order, not completion
+    # order, and record when each was sent, so per-request metrics can be
+    # analysed over time.
+    ordered = []
+    for request, task in zip(requests, tasks):
+        if task.done() and not task.cancelled() and task.exception() is None:
+            output = task.result()
+            output.scheduled_s = request.timestamp
+            ordered.append(output)
+    if len(ordered) == len(outputs):
+        outputs = ordered
     return time.perf_counter() - started, outputs
 
 
@@ -344,6 +356,7 @@ def build_result(args, requests, duration, outputs):
         "itls": [output.itl for output in outputs],
         "generated_texts": [output.generated_text for output in outputs],
         "errors": [output.error for output in outputs],
+        "scheduled_s": [output.scheduled_s for output in outputs],
     }
     for name, values in (("ttft", ttfts), ("tpot", tpots), ("itl", itls_flat)):
         mean, median, std, p99 = metric_summary(values)
